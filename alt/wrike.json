@@ -16,7 +16,7 @@
     "best_for": "Operations, finance and PMO teams that think in rows and columns and want date-driven Gantt plans and roll-up reporting in a familiar grid."
   },
   "Jira": {
-    "lead": "Jira does not make the learning curve easier: it scores 6/10 for ease of use, below Wrike's 7/10, and needs a dedicated administrator as usage grows. Where it helps is pricing and scale for technical teams. The Free plan covers up to 10 users, Standard (about $7.91 per user/month on monthly billing for small teams) raises the limit to 100,000 users, and Premium adds Plans for cross-team planning and capacity at a published price rather than a quote.",
+    "lead": "Jira does not make the learning curve easier: it scores 6/10 for ease of use, below Wrike's 7/10, and needs a dedicated administrator as usage grows. Where it helps is pricing and scale for technical teams. The Free plan covers up to 10 users, Standard (about $7.91 per user/month on monthly billing for small teams) raises the limit to 100,000 users, and Premium (about $14.54 on the same basis) adds Plans for cross-team planning and capacity without a sales quote.",
     "best_for": "Software, IT and product teams leaving Wrike for dedicated Scrum and Kanban tooling who have someone to administer it."
   },
   "Microsoft Planner": {

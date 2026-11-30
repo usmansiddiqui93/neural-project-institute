@@ -29,7 +29,7 @@ def run(page):
             continue
         if name not in tools or name not in pdata:
             raise SystemExit(f"{page}: missing data for {name}")
-        pm = re.search(r'</div> <p>(<b>[^<]*</b> )?.*?</p>(<div class="tmeta">)', card, re.S)
+        pm = re.search(r'</div>\s*<p>(<b>[^<]*</b> )?.*?</p>\s*(<div class="tmeta">)', card, re.S)
         if not pm: raise SystemExit(f"{page}: card layout not recognised for {name}")
         new = card[:pm.start()] + "</div> " + body(pm.group(1) or "", tools[name], pdata[name]) + pm.group(2) + card[pm.end():]
         out.append(s[pos:m.start()] + new); pos = m.end(); done += 1

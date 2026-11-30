@@ -1,0 +1,38 @@
+{
+  "Wrike": {
+    "lead": "Wrike answers Planner's lighter feature set and its reporting gap most completely: it scores 10/10 for feature depth against Planner's 6/10, shareable dashboards and interactive Gantt charts with critical path and baselines start on the Team plan, and each team can define its own statuses and workflows. AI Essentials is included from Team, so writing help and comment summaries do not need a separate licence the way Copilot does in Planner. The trade-off is effort and cost: Wrike scores 7/10 for ease of use, advanced resource planning and BI sit on the quote-based Pinnacle plan, and it connects to Microsoft Teams through an integration rather than living inside Microsoft 365.",
+    "best_for": "Microsoft 365 organisations whose projects have outgrown Planner and need resource, approval and portfolio control in a dedicated platform."
+  },
+  "monday.com": {
+    "lead": "monday.com tackles Planner's customisation and reporting limits without making the tool harder to use: columns, boards and views can be shaped to almost any workflow, dashboards combine up to 5 boards on Standard and 20 on Pro, and built-in automation recipes replace the Power Automate work Planner relies on. AI credits are included on every paid plan rather than sold as a separate licence. Those credits and automation actions are capped by plan, though, and seats are sold in buckets with a three-seat minimum, so compare the total cost with Planner's included basic tier.",
+    "best_for": "Teams that find Planner too rigid and want highly customisable boards, dashboards and built-in automation that non-technical staff will still adopt."
+  },
+  "Asana": {
+    "lead": "Asana fills two of Planner's clearest gaps from its Starter plan ($10.99 per user/month, annual): reporting dashboards and a built-in rules engine with unlimited automations, so routine handoffs and status views do not need Power Automate or Power BI. AI Teammates and AI Studio are included on paid plans, and Asana integrates with Microsoft Teams and Outlook. Goals, portfolios, workload and approvals need the Advanced plan, and our review notes that Asana does not describe critical path analysis for its Gantt view, which Planner Plan 3 offers.",
+    "best_for": "Organisations coordinating work across several teams that want clearer reporting and automation than Planner without a heavy learning curve."
+  },
+  "Smartsheet": {
+    "lead": "Smartsheet answers the reporting and feature-depth complaints with cross-sheet reports and roll-up dashboards, Gantt charts with critical path on every plan, and enterprise portfolio tools through Portfolios and Control Center. It still fits a Microsoft environment, with Microsoft Teams and Outlook integrations and an optional Power BI connection for deeper analysis. Unlike basic Planner it has no free tier, Portfolios sit on the quote-based Enterprise plan, and add-ons such as Resource Management are sold separately.",
+    "best_for": "Spreadsheet-minded organisations that need governed project plans and want roll-up reporting built in rather than assembled in Power BI."
+  },
+  "Trello": {
+    "lead": "Trello is a sideways move rather than a step up from Planner: it scores 10/10 for ease of use, includes built-in no-code automation on every plan, and from Standard ($5 per user/month, annual) adds custom fields and AI features without a separate licence. That covers the customisation and Copilot complaints for simple work. It does not solve the lighter-feature-set problem, with no task dependencies, resource management or portfolio reporting, and its timeline, table and dashboard views need Premium.",
+    "best_for": "Small teams that want simple, visual boards with built-in automation and do not need Planner's premium scheduling."
+  },
+  "ClickUp": {
+    "lead": "ClickUp gives Planner users far more depth for a low per-user price: it scores 10/10 for feature depth, and the Unlimited plan ($7 per user/month, annual) includes unlimited custom fields, against Planner's ten per premium plan, plus native time tracking, Gantt charts with critical path and baselines, and Goals and Portfolios. Dashboards with advanced cards need Business at $12. The trade-off mirrors Planner's Copilot issue, because ClickUp's best AI features cost $9 to $28 per user/month extra, and the interface can overwhelm new users.",
+    "best_for": "Budget-conscious teams that have outgrown Planner's feature set and want docs, sprints, time tracking and dashboards in one workspace."
+  },
+  "Jira": {
+    "lead": "Jira answers the feature-depth and customisation complaints for software and IT teams: work types, fields and workflows are highly configurable, JQL drives boards, dashboards and automation rules, and standard Agile reports such as burndown and velocity are built in. Rovo AI is included on all paid plans rather than sold as a separate licence. It is a narrower fit than Planner for business teams, with a steeper learning curve (6/10 for ease of use against Planner's 8/10) and no built-in critical path or baselines.",
+    "best_for": "Software development and IT teams that have outgrown Planner's sprints and need full Scrum and Kanban tooling with developer integrations."
+  },
+  "Notion": {
+    "lead": "Notion addresses Planner's limited customisation by letting teams design their own databases, properties, relations and views, and it adds the docs and wikis that Planner covers only partly. Database automations handle routine notifications and updates on paid plans. Reporting still has to be assembled by hand, there is no native time tracking or resource management, and Notion AI needs the Business plan, so it does not escape the problem of the best features costing extra.",
+    "best_for": "Teams that want documentation, wikis and flexible, self-designed project tracking in one workspace instead of Planner's fixed structure."
+  },
+  "Basecamp": {
+    "lead": "Basecamp answers Planner's licensing confusion with one of the simplest pricing models in our review: a flat monthly price per account, with plans differing mainly by the number of active projects and storage. Each project brings its message board, to-dos, schedule, chat and docs together on one page, and clients can be invited at no cost on paid plans. It is lighter than Planner for scheduling, with no task dependencies or real Gantt chart, and it has no built-in AI features yet.",
+    "best_for": "Agencies and small businesses that want predictable flat pricing and simple, client-friendly projects rather than Microsoft 365 licensing tiers."
+  }
+}

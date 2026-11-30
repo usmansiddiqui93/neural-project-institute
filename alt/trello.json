@@ -8,7 +8,7 @@
     "best_for": "Trello teams that want to stay visual and easy but need timelines, Gantt charts, cross-board dashboards and stronger automation."
   },
   "Asana": {
-    "lead": "Asana adds the structure behind the dependency and Premium-views reasons: timeline and Gantt views with dependencies, forms, unlimited automations and reporting dashboards come with Starter at $10.99 per user/month (billed annually), and portfolios, goals and workload with Advanced at $24.99. It stays easy to learn, scoring 9/10 for ease of use. The free Personal plan, however, is limited to two seats against Trello's 10 collaborators, and Asana's app directory lists only a third-party tool for importing Trello boards.",
+    "lead": "Asana adds the structure behind the dependency and Premium-views reasons: timeline and Gantt views with dependencies, forms, unlimited automations and reporting dashboards come with Starter at $10.99 per user/month (billed annually), and portfolios, goals and workload with Advanced at $24.99. It stays easy to learn, scoring 9/10 for ease of use. The free Personal plan, however, is limited to two seats against Trello's 10 collaborators, and for importing Trello boards Asana's app directory points to a third-party tool, Migrator.xyz.",
     "best_for": "Teams coordinating projects across several departments that need dependencies, goals and portfolios without a steep learning curve."
   },
   "ClickUp": {
@@ -24,7 +24,7 @@
     "best_for": "Teams that have outgrown Trello because they need real schedules, roll-up reports and governance, and are comfortable working in spreadsheets."
   },
   "Jira": {
-    "lead": "Jira, also from Atlassian, adds what development teams miss in Trello: backlogs, sprints, story points, WIP limits on Kanban boards, configurable workflows and a timeline with basic dependencies on every plan. Its Free plan covers up to 10 users, and Jira Cloud can import directly from Trello. The trade-off is a steep learning curve and real administration effort, reflected in a 6/10 ease-of-use score, and it is a less natural fit for marketing, creative or operations teams.",
+    "lead": "Jira, also from Atlassian, adds what development teams miss in Trello: backlogs, sprints, story points, WIP limits on Kanban boards, configurable workflows and a timeline with basic dependencies on every plan. Its Free plan covers up to 10 users, and Jira Cloud can import directly from Trello. The trade-off is a steep learning curve and real administration effort, reflected in a 6/10 ease-of-use score, and it is a less natural fit for marketing, creative or other business teams.",
     "best_for": "Software and IT teams that started on Trello boards and now need full Scrum or Kanban tooling."
   },
   "Microsoft Planner": {

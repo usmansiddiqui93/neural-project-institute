@@ -1,0 +1,38 @@
+{
+  "Wrike": {
+    "lead": "Wrike closes the three gaps that most often pull project work out of Notion: its workload view and time tracking with approved timesheets cover resource management, its Gantt charts handle all four dependency types with critical path, float and baselines from the Team plan, and shareable dashboards replace reports assembled by hand. AI Essentials is included from Team at $10 per user/month (annual), whereas Notion AI starts on Business. Wrike's docs and wiki features are only partial and its setup takes time, so many teams keep Notion as their knowledge base alongside it.",
+    "best_for": "Agencies, PMOs and multi-project teams that need resource, time and schedule control, with the option of keeping Notion as their wiki."
+  },
+  "Asana": {
+    "lead": "Asana takes away the database design Notion demands, because tasks, projects, views, rules and reporting dashboards are ready to use from the Starter plan ($10.99 per user/month, annual), and AI Teammates are included on paid plans rather than reserved for a higher tier. Workload and time tracking with estimated versus actual effort need Advanced ($24.99), which also adds portfolios and goals. Asana does not describe critical path analysis for its Gantt view, so the scheduling gap closes only partly, and long-form documents remain better handled in Notion.",
+    "best_for": "Teams that want structured, ready-made task and goal management with little setup and are happy to keep long-form documents in Notion."
+  },
+  "ClickUp": {
+    "lead": "ClickUp lets a team leave Notion without losing its docs: Docs and wikis sit beside tasks, native time tracking, resource management and Gantt charts with critical path and baselines are included from Unlimited, and dashboards replace hand-built reports on Business ($12 per user/month, annual). The trade-off touches two of Notion's own weak spots, because lag is the most common user complaint about ClickUp and its setup also takes deliberate design. Its fuller AI features are paid add-ons from $9 per user/month.",
+    "best_for": "Docs-heavy teams that want to replace Notion entirely with one workspace that also handles time, workload and schedules."
+  },
+  "Trello": {
+    "lead": "Trello solves the build-it-yourself problem by removing it: boards, lists and cards work immediately, and Trello scores 10/10 for ease of use in our review. Built-in automation runs on every plan, and Standard costs $5 per user/month (annual), half the price of Notion Plus. It is a simplification rather than an upgrade, with no task dependencies, no resource management and only basic reporting, and its timeline, table and dashboard views need Premium.",
+    "best_for": "Small teams whose Notion workspace has become a maze of databases and whose work fits on simple Kanban boards."
+  },
+  "Basecamp": {
+    "lead": "Basecamp replaces Notion's do-it-yourself structure with a fixed project page that needs few configuration choices: message board, to-dos, Card Table, schedule, chat, automatic check-ins and Docs & Files. Hill Charts show progress without building reports, and from the Studio plan the flat price stays the same as you add people. It closes none of the scheduling gaps, with no dependencies, critical path or baselines, and it has no resource management or built-in AI features.",
+    "best_for": "Client-facing agencies and small businesses that want project communication, documents and to-dos in one calm place with flat pricing."
+  },
+  "monday.com": {
+    "lead": "monday.com gives Notion users ready-made structure without losing flexibility: boards are built from columns and more than 200 templates rather than designed from scratch, Pro adds time tracking, the workload view and the critical path, and dashboards turn board data into charts without manual assembly. The cost is plan-dependent, since portfolio and resource management are Enterprise features and AI usage draws on monthly credits, and Capterra reviewers report slower performance with very large boards, a concern Notion users will recognise.",
+    "best_for": "Teams that liked Notion's flexibility but want colourful, ready-to-use boards, dashboards and automations that non-technical colleagues adopt quickly."
+  },
+  "Smartsheet": {
+    "lead": "Smartsheet fills Notion's scheduling and reporting gaps for teams who think in grids: Gantt charts with dependencies and critical path are on every plan, cross-sheet reports and roll-up dashboards replace manual charts, and Business adds workload tracking and unlimited automations. Portfolios and Control Center, on quote-based plans, support standardised PMOs. There is no docs or wiki equivalent and no free plan, and users report performance concerns on very large, complex sheets.",
+    "best_for": "Operations teams and PMOs that need structured, date-driven plans and roll-up reporting, and can keep documentation elsewhere."
+  },
+  "Jira": {
+    "lead": "Jira answers the reporting gap for software teams with packaged sprint reports, burndown and burnup charts, velocity and cumulative flow, and Premium adds Plans for cross-team planning and capacity. Product teams often keep Notion for specs and roadmaps and move issue tracking to Jira, and Notion can bring Jira bug updates into its pages. It is not a general project tool: docs need Confluence, there is no built-in critical path or baseline tracking, and Jira scores 6/10 for ease of use.",
+    "best_for": "Product and engineering teams that have outgrown Notion's sprint boards and need real issue tracking alongside their Notion specs."
+  },
+  "Microsoft Planner": {
+    "lead": "Microsoft Planner closes the scheduling gap in steps that only some users need to buy: Plan 1 ($10 per user/month, paid yearly) adds a Timeline (Gantt) view with dependencies, milestones and sprints, and Plan 3 ($30) adds baselines, critical path and the Assignments view. Basic Planner is already included in most Microsoft 365 business subscriptions and works inside Teams and Outlook. Reporting beyond the built-in charts depends on Power BI, and AI requires a separate $30 Copilot licence, so two of Notion's frustrations remain.",
+    "best_for": "Microsoft 365 organisations that want to move project scheduling out of Notion into tools their staff already use every day."
+  }
+}

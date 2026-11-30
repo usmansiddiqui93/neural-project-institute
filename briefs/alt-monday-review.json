@@ -1,0 +1,27 @@
+{
+  "page": "monday",
+  "status": "PUBLISH",
+  "json_changes": [
+    "Basecamp lead: 'no resource, capacity or portfolio management or workflow rules' -> 'no resource or capacity management, no portfolio roll-ups and no built-in automation rules' (Basecamp review lists portfolio management as Partial, automations as No)."
+  ],
+  "html_changes": [
+    "Card first line: Jira 'if you value agile &amp; software teams' -> 'if you want backlogs, sprints and developer integrations built for software teams'",
+    "Card first line: Microsoft Planner 'if you value value for money' -> 'if you want task boards already included in your Microsoft 365 subscription'",
+    "Card first line: Notion 'if you value value for money' -> 'if you want docs, wikis and project databases in one low-cost workspace'",
+    "Card first line: Basecamp 'if you value value for money' -> 'if you want flat monthly pricing with no per-user fees'",
+    "Smartsheet card: 'lost its free plan in 2025' -> 'has no free plan'",
+    "FAQ 'easier alternative' (HTML + JSON-LD): removed monday.com as its own alternative; now Trello (10/10) then Asana and Basecamp (9/10, level with monday.com)",
+    "FAQ 'best for enterprises' (HTML + JSON-LD): removed monday.com; now Wrike and Smartsheet (10/10 scalability) then Asana and Jira (9/10)",
+    "FAQ 'best user ratings' (HTML + JSON-LD): removed monday.com (4.7); now ClickUp (4.6) and Notion (4.6) among the other top-10 tools"
+  ],
+  "claims_checked": [
+    "Category scores quoted in leads checked against each review's 'Our scores' block (ease of use, feature depth, value etc.)",
+    "Prices and plan names checked against review pricing tables: Wrike Team $10 (annual, 2-15 users); Asana Starter $10.99 / Advanced $24.99 (annual); ClickUp Unlimited $7 / Business $12 (annual), AI add-ons $9-$28; Smartsheet Business $19 per member billed yearly, 3-member minimum; Trello Standard $5 / Premium $10 (annual); Jira Standard about $7.91 monthly; Planner Plan 1 $10 / Plan 3 $30 paid yearly, Copilot $30; Notion Plus $10 / Business $20 yearly; Basecamp Studio $59 flat",
+    "Feature/plan placements checked: Wrike Gantt with critical path and baselines from Team, Sync add-on outside Apex; monday.com dashboard board limits (5 Standard, 20 Pro), time tracking/workload on Pro, portfolio and resource on Enterprise; Asana unlimited automations from Starter, approvals/proofing/workload/portfolios on Advanced, no critical path described; ClickUp importers (Jira, Confluence; no Notion), automation limits 1,000/5,000; Smartsheet proofing and workload on Business, Gantt with critical path on all plans, Portfolios on Enterprise; Trello views on Premium, no dependencies; Jira Rovo on paid plans, no critical path/baselines, Plans on Premium; Planner ten custom fields, Assignments/baselines/critical path on Plan 3, no rules engine; Notion AI on Business, no time tracking or resource management; Basecamp no dependencies, no built-in AI, project caps"
+  ],
+  "unresolved": [
+    "FAQ answer 'Why do teams look for monday.com alternatives?' (HTML and JSON-LD) has lower-case 'pro'; outside the brief's fix list, left unchanged.",
+    "Lark text not reviewed (out of scope)."
+  ],
+  "reviewer_note": "Automated review by an AI reviewer; not a human professional review."
+}

@@ -1,0 +1,38 @@
+{
+  "Wrike": {
+    "lead": "Wrike answers the resource and portfolio reason best: cross-project portfolio views, workload charts and time tracking with approved timesheets are part of the platform, and shareable dashboards and Gantt charts with critical path and baselines start on the Team plan at $10 per user/month (annual). Pricing is per user rather than in seat bundles, with Team covering 2 to 15 users. The deepest resource and capacity planning, budgeting and BI sit on the quote-based Pinnacle plan, and Wrike scores 7/10 for ease of use against monday.com's 9/10.",
+    "best_for": "Growing organisations, PMOs and agencies whose main reason for leaving monday.com is the need for deeper resource, portfolio and approval management."
+  },
+  "Asana": {
+    "lead": "Asana answers the automation cap most directly: every paid plan from Starter ($10.99 per user/month, annual) includes unlimited automations, alongside forms, dashboards and unlimited free guests. Time tracking, workload, portfolios and goals arrive together on Advanced ($24.99), so portfolio and workload management do not need an Enterprise contract, although universal resource management and capacity planning are Enterprise features. Like monday.com, Asana meters AI usage, with paid top-ups.",
+    "best_for": "Cross-team organisations that rely on automation and goal tracking and want portfolios and workload views without Enterprise pricing."
+  },
+  "ClickUp": {
+    "lead": "ClickUp addresses the plan-gating reason on price: native time tracking, Goals and Portfolios, resource management and unlimited Gantt charts are all on Unlimited at $7 per user/month (annual), below monday.com's $9 Basic seat. Automations are still capped, at 1,000 executions on Unlimited and 5,000 a month on Business, and ClickUp requires upgrades to apply to the whole Workspace. Expect more setup work too: ClickUp scores 7/10 for ease of use against monday.com's 9/10, and its best AI features cost $9 to $28 per user/month extra.",
+    "best_for": "Budget-conscious teams that want time tracking, workload and portfolio features on a low-cost plan and are willing to invest in setup."
+  },
+  "Smartsheet": {
+    "lead": "Smartsheet answers the automation cap on its Business plan ($19 per member/month, billed yearly), which includes unlimited automations, workload tracking, unlimited free Guests and proofing, with free Contributors for people who only view and comment. Gantt charts with dependencies and critical path are on every plan, including Pro. The trade-offs are no free plan, a three-member minimum on Business, Portfolios on the quote-based Enterprise plan and Resource Management sold as an add-on.",
+    "best_for": "Spreadsheet-minded operations and PMO teams that run heavy automation and want structured Gantt plans with roll-up reporting."
+  },
+  "Trello": {
+    "lead": "Trello answers the cost side of leaving monday.com: Standard is $5 per user/month (annual), and the Free plan allows up to 10 collaborators per Workspace, against monday.com's two free seats. Automation runs are capped on Free and Standard but unlimited on Premium ($10). It does not replace the features monday.com reserves for Pro and Enterprise, since Trello relies on Power-Ups for time tracking and has no native resource, capacity or portfolio management.",
+    "best_for": "Small teams whose work fits on Kanban boards and who want a cheaper, simpler tool than monday.com's seat buckets allow."
+  },
+  "Jira": {
+    "lead": "Jira answers the seat-bundle complaint for small software teams: the Free plan covers up to 10 users with Scrum and Kanban boards, backlogs, the timeline, reports and basic automation, and Standard is about $7.91 per user/month on monthly billing. Premium adds Plans for cross-team planning and capacity, so that work does not require an Enterprise contract. Automation allowances still vary by plan, fuller time tracking typically comes from Marketplace apps such as Tempo Timesheets, and Jira scores 6/10 for ease of use, so it is a poor swap for non-technical teams.",
+    "best_for": "Software and IT teams that want mature Scrum and Kanban tooling, with a free tier for up to 10 users, in place of monday.com boards."
+  },
+  "Microsoft Planner": {
+    "lead": "Microsoft Planner answers the cost reason for organisations already on Microsoft 365: basic Planner is included in most business subscriptions, and our review notes that usually only the people who build and manage schedules need Plan 3 ($30 per user/month, paid yearly). Plan 1 ($10) adds the Timeline (Gantt), dependencies and sprints, and Plan 3 adds the Assignments view, portfolio creation, baselines and critical path. It does not fix the automation complaint, because Planner has no built-in rules engine and relies on Power Automate, and its time tracking is limited.",
+    "best_for": "Microsoft 365 organisations that want everyday task boards at no extra cost and premium scheduling only for the people who need it."
+  },
+  "Notion": {
+    "lead": "Notion is a value-led answer to monday.com's pricing: Plus costs $10 per member/month on yearly billing, and Notion scores 9/10 for value in our review against monday.com's 7/10. Database automations are included on paid plans, and docs, wikis and projects share one workspace. It does not cover the Pro and Enterprise features that push teams away from monday.com, with no native time tracking, workload view or resource management, and Notion AI needs the $20 Business plan.",
+    "best_for": "Small teams that value documentation as much as task tracking and want flexible, low-cost project databases rather than ready-made boards."
+  },
+  "Basecamp": {
+    "lead": "Basecamp answers the seat-bundle reason outright: pricing is a flat monthly fee per account, so a 30-person company on Studio pays $59 a month in total, and clients can be invited at no cost on paid plans. Automatic check-ins and Hill Charts keep progress visible without configuring automations or dashboards. It has no resource or capacity management, no portfolio roll-ups and no built-in automation rules, and because every plan except Unlimited caps active projects, a small team running many projects can pay more than it would per user.",
+    "best_for": "Agencies and growing teams that want predictable flat pricing and simple, communication-centred projects with clients, rather than configurable boards."
+  }
+}

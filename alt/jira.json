@@ -1,0 +1,38 @@
+{
+  "Wrike": {
+    "lead": "Wrike tackles two of the reasons teams leave Jira, its poor fit for non-technical teams and its lack of proofing, with request forms, custom workflows for each department and formal approvals on tasks and files, while Wrike Sync can keep developers in Jira as marketing and product follow the same items in Wrike. It is not an escape from complexity: Wrike scores 7/10 for ease of use against Jira's 6/10, and our review warns that setup takes time and advanced workflows need training. Sync is an add-on outside the Apex plan, and docs and wikis are only partly covered, so a separate documentation tool may still be needed.",
+    "best_for": "Organisations where engineering, marketing, creative and operations teams need to share one platform with request intake, approvals and cross-project reporting, rather than a developer-centred tracker."
+  },
+  "monday.com": {
+    "lead": "monday.com addresses Jira's learning curve and its awkward fit for business teams directly: it scores 9/10 for ease of use against Jira's 6/10, and its colour-coded boards are a big part of why non-technical teams adopt it quickly. monday docs are built in, so briefs and meeting notes do not depend on a separate Confluence subscription, and software teams can use monday dev, a separate product for sprints, roadmaps and bug tracking. Proofing and approvals are only partly covered, and automation and integration actions are capped by plan, which matters if you plan a busy two-way Jira sync.",
+    "best_for": "Mixed business and software organisations that want an easy, visual platform most staff can pick up quickly, with monday dev available for engineering work."
+  },
+  "Asana": {
+    "lead": "Asana answers Jira's steep learning curve and its non-technical fit: it scores 9/10 for ease of use, and its Jira and GitHub integrations let developers stay in their tools while marketing and operations follow the same work in Asana. On the Advanced plan ($24.99 per user/month, annual), approval tasks and proofing let reviewers comment directly on images and creative assets, which Jira does not offer. Docs are only partly covered, and our review notes that teams needing backlogs, story points and Agile reporting will find dedicated tools stronger.",
+    "best_for": "Cross-functional organisations that want business teams on a clean, easy task tool while engineering keeps working in Jira through the integration."
+  },
+  "ClickUp": {
+    "lead": "ClickUp covers more of Jira's switching reasons in one product than most alternatives: Docs and wikis are built in, so specs do not need Confluence, proofing is unlimited on the Business plan, and its sprint reporting includes burndown, burnup, velocity and cumulative flow. It also imports from both Jira and Confluence, which simplifies migration. It does not remove complexity altogether, though: ClickUp scores 7/10 for ease of use, one point above Jira, and setup takes deliberate design to do well.",
+    "best_for": "Software and product teams that want sprints, documentation and business-team work in one lower-cost workspace instead of Jira plus Confluence."
+  },
+  "Trello": {
+    "lead": "Trello is the simplest answer to Jira's learning curve, scoring 10/10 for ease of use in our review, and because Atlassian owns both, the Jira Power-Up lets a marketing or support team work in Trello while engineering stays in Jira with issues linked on the card. That makes it a practical companion for non-technical teams rather than a full replacement. It has no docs or wiki of its own, no proofing or approvals, and no backlogs, sprint reports or velocity tracking, so it does not solve the Confluence or creative-workflow gaps.",
+    "best_for": "Business teams in Jira-using organisations that want a light, visual board linked to engineering work, with almost no setup."
+  },
+  "Smartsheet": {
+    "lead": "Smartsheet answers the non-technical-fit and proofing reasons for PMO, operations and business teams: its spreadsheet grid is something Excel users pick up quickly, and proofing on the Business plan lets reviewers pin comments to images and documents, with version control and approval workflows. Its Jira integration lets developers stay in Jira while a PMO tracks milestones in Smartsheet. It is not much easier overall, scoring 7/10 for ease of use, it has no docs or wiki equivalent, and our review lists limited Agile and sprint tooling compared with Jira.",
+    "best_for": "PMOs, operations and IT teams that think in spreadsheets and need structured plans and roll-up reporting alongside Jira rather than inside it."
+  },
+  "Microsoft Planner": {
+    "lead": "Microsoft Planner lowers the barrier that Jira's administration creates: basic Planner comes with most Microsoft 365 business subscriptions, works inside Teams and Outlook, and scores 8/10 for ease of use against Jira's 6/10. Plan 1 ($10 per user/month, paid yearly) adds backlogs, sprints, dependencies and a Timeline (Gantt) view, and plans can be embedded in Loop pages alongside shared notes. It does not fix the creative-workflow gap, as Planner has no built-in proofing or approvals, and organisations whose main tools include Jira will find it less connected than vendor-neutral platforms.",
+    "best_for": "Microsoft 365 organisations that want non-technical teams on familiar, included task boards, with scheduling added through Plan 1 where needed."
+  },
+  "Notion": {
+    "lead": "Notion is the strongest answer here to Jira's dependence on Confluence: docs and wikis are its core strength, so specs, decision logs and sprint boards can sit in one connected space, and it can bring Jira bug updates and GitHub pull requests into pages. Writing pages and managing simple task lists is easy for non-technical staff, although building full project systems from databases takes more learning. Its sprint features lack Jira's velocity and burndown reports and it has no proofing or approvals, so many product teams keep Notion for documentation and a dedicated tracker for engineering.",
+    "best_for": "Product and business teams that want specs, wikis and lightweight project tracking in one workspace, either replacing Jira for light work or sitting beside it."
+  },
+  "Basecamp": {
+    "lead": "Basecamp answers Jira's learning curve and admin load by doing much less: it scores 9/10 for ease of use, each project has one page with a message board, to-dos, a Card Table, schedule, chat and Docs & Files, and there are very few configuration choices to make. Because documents live inside each project, project write-ups do not need a separate wiki product. It has no backlogs, sprints or velocity reports and no formal proofing, so it suits teams leaving Jira's software focus behind rather than engineering teams.",
+    "best_for": "Agencies and small non-technical teams that want calm, communication-centred projects with client access and flat pricing instead of a configurable issue tracker."
+  }
+}

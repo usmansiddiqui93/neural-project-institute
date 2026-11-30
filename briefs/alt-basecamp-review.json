@@ -1,0 +1,27 @@
+{
+ "page": "basecamp",
+ "status": "PUBLISH",
+ "json_changes": [
+  "No changes to basecamp.json: all leads and best_for lines supported.",
+  "tools.json changes are recorded in alt-asana-review.json."
+ ],
+ "html_changes": [
+  "ClickUp card first line: 'if you value feature depth' -> 'if you want the most features for the money, including time tracking and sprints'.",
+  "Smartsheet card first line: 'if you value feature depth' -> 'if you want spreadsheet-style planning with Gantt charts and enterprise controls'.",
+  "Jira card first line: 'if you value feature depth' -> 'if you want Scrum and Kanban tooling for software teams'.",
+  "Microsoft Planner card first line: 'if you value feature depth' -> 'if you want task management inside Microsoft 365, Teams and Outlook'.",
+  "Smartsheet card: 'lost its free plan in 2025' -> 'has no free plan'.",
+  "Microsoft Planner section: Plan 3 'adds ... resource management' -> 'an Assignments view for basic resource allocation' (review: not a substitute for dedicated resource management).",
+  "Notion section: 'Notion AI adds writing and summarising help' now notes it is on the Business plan, with only a limited trial on Free and Plus."
+ ],
+ "claims_checked": [
+  "All 9 leads checked against the Basecamp page reasons (no Gantt dependencies, no workload planning, limited reporting, little custom structure, project caps, no built-in AI, no native Slack/Teams, not Agile) and the review pages, including Slack/Teams integrations for Wrike, monday.com, Asana, Trello, ClickUp, Smartsheet and Jira; Wrike 40-person Business cost ($1,000) matches the page's pricing table; Planner guest limitation and $30 Copilot confirmed.",
+  "FAQ answers checked: none names Basecamp as its own alternative."
+ ],
+ "unresolved": [
+  "FAQ question 'Is Basecamp still worth using in 2026?' reads '2027' in the FAQPage JSON-LD but '2026' in the visible HTML; title says 2027 (outside this brief's scope; left unchanged).",
+  "FAQ 'easiest alternative' says 'Trello and monday.com ... followed by Asana', but Asana and monday.com both score 9/10 for ease of use; minor, left unchanged.",
+  "FAQ 'free alternative' lists Notion's free plan as supporting more than Basecamp's Free plan, although Notion's Free plan limits blocks once a workspace has two or more members; left unchanged."
+ ],
+ "reviewer_note": "Automated review by an AI reviewer; not a human professional review."
+}

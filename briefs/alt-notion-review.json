@@ -1,0 +1,28 @@
+{
+  "page": "notion",
+  "status": "PUBLISH",
+  "json_changes": [],
+  "html_changes": [
+    "Card first line: monday.com 'if you value ease of use' -> 'if you want ready-made visual boards and dashboards with far less building'",
+    "Card first line: Smartsheet 'if you value planning &amp; resource management' -> 'if you want spreadsheet-style plans with Gantt charts, critical path and roll-up reports'",
+    "Card first line: Jira 'if you value planning &amp; resource management' -> 'if you want real issue tracking and sprint reporting for software teams'",
+    "Card first line: Microsoft Planner 'if you value ease of use' -> 'if you want project scheduling inside the Microsoft 365 tools your team already uses'",
+    "Smartsheet card: 'lost its free plan in 2025' -> 'has no free plan'",
+    "ClickUp brief: removed 'It also has a Notion importer' (ClickUp review lists importers for Asana, Trello, Jira, monday.com, Wrike, Basecamp, Confluence and Todoist, not Notion); now says to plan on CSV",
+    "Migration section: replaced the ClickUp Notion-importer paragraph with CSV guidance and a generic check for any direct importer",
+    "FAQ 'Can I import my Notion data...' (HTML + JSON-LD): removed the ClickUp Notion importer claim",
+    "Microsoft Planner brief: 'Plan 3 ($30) adds resource management and portfolios' -> 'adds baselines, critical path, portfolio creation and an Assignments view for basic resource allocation'",
+    "Plan-level note under the feature table: 'Planner's resource management needs Plan 3' -> 'Planner's Assignments view and portfolio creation need Plan 3'"
+  ],
+  "claims_checked": [
+    "Category scores quoted in leads checked against each review's 'Our scores' block (ease of use, feature depth, value etc.)",
+    "Prices and plan names checked against review pricing tables: Wrike Team $10 (annual, 2-15 users); Asana Starter $10.99 / Advanced $24.99 (annual); ClickUp Unlimited $7 / Business $12 (annual), AI add-ons $9-$28; Smartsheet Business $19 per member billed yearly, 3-member minimum; Trello Standard $5 / Premium $10 (annual); Jira Standard about $7.91 monthly; Planner Plan 1 $10 / Plan 3 $30 paid yearly, Copilot $30; Notion Plus $10 / Business $20 yearly; Basecamp Studio $59 flat",
+    "Feature/plan placements checked: Wrike Gantt with critical path and baselines from Team, Sync add-on outside Apex; monday.com dashboard board limits (5 Standard, 20 Pro), time tracking/workload on Pro, portfolio and resource on Enterprise; Asana unlimited automations from Starter, approvals/proofing/workload/portfolios on Advanced, no critical path described; ClickUp importers (Jira, Confluence; no Notion), automation limits 1,000/5,000; Smartsheet proofing and workload on Business, Gantt with critical path on all plans, Portfolios on Enterprise; Trello views on Premium, no dependencies; Jira Rovo on paid plans, no critical path/baselines, Plans on Premium; Planner ten custom fields, Assignments/baselines/critical path on Plan 3, no rules engine; Notion AI on Business, no time tracking or resource management; Basecamp no dependencies, no built-in AI, project caps"
+  ],
+  "unresolved": [
+    "If ClickUp's own help centre does document a Notion importer, the ClickUp review should be updated first before the claim is restored on this page.",
+    "Pre-existing date inconsistency: the quick-answer table and several briefs say prices 'checked 7 October 2026' while the page header and How-we-review note say 5 October 2026; left unchanged.",
+    "Feature table marks Microsoft Planner 'Resource and workload: Yes' (matches the Planner review checklist) although the review says its views are not a substitute for dedicated resource management; table left unchanged per brief."
+  ],
+  "reviewer_note": "Automated review by an AI reviewer; not a human professional review."
+}

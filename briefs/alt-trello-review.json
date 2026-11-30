@@ -1,0 +1,33 @@
+{
+  "page": "trello",
+  "status": "PUBLISH",
+  "json_changes": [
+    "Asana lead: 'Asana's app directory lists only a third-party tool for importing Trello boards' softened to 'for importing Trello boards Asana's app directory points to a third-party tool, Migrator.xyz' (the source does not say it is the only route).",
+    "Jira lead: 'less natural fit for marketing, creative or operations teams' -> 'marketing, creative or other business teams' (the Jira review says operations teams often use Jira Kanban)."
+  ],
+  "html_changes": [
+    "Card first lines rewritten: Smartsheet, Jira and Microsoft Planner (all 'value feature depth') and Basecamp ('value collaboration').",
+    "Smartsheet card description: 'lost its free plan in 2025' -> 'has no free plan'.",
+    "Microsoft Planner brief: Plan 3 'adds resource management and portfolios' -> 'adds baselines, critical path, portfolio creation and an Assignments view for basic resource allocation'.",
+    "Feature-table note: 'Planner's resource management needs Plan 3' -> 'Planner's People view needs Plan 1 and its Assignments view Plan 3'.",
+    "FAQ 'Does Microsoft 365 have a Trello equivalent?' and JSON-LD: 'resource management' -> 'views for basic resource allocation'.",
+    "Gantt use case and FAQ 'Is there a Trello alternative with Gantt charts?' (with JSON-LD): removed Smartsheet from the baselines claim (the Smartsheet review does not mention baselines); now says Smartsheet's Gantt charts include dependencies and critical path on every plan.",
+    "JSON-LD parsed with Python after editing."
+  ],
+  "claims_checked": [
+    "Trello: Free 10 collaborators/10 boards, Standard $5, Premium $10 with views, automation on every plan, no dependencies, ease 10/10, planning 4/10 (Trello review).",
+    "Wrike: Team Gantt with four dependency types, critical path, baselines; board view on Free; Team cap 15; Business $25; planning 10/10; ease 7/10.",
+    "monday.com: table/Kanban/timeline/Gantt/calendar, dependency column, Standard $12 dashboards up to 5 boards, free 2 seats and 3 boards, time tracking and workload on Pro $19; Trello importer (alternatives page).",
+    "Asana: Starter timeline/Gantt with dependencies, forms, unlimited automations, dashboards; Advanced portfolios, goals, workload; Personal plan 2 seats; Migrator.xyz (alternatives page).",
+    "ClickUp: Free Forever unlimited members, 60MB storage; Unlimited $7 features; Trello importer; ease 7/10.",
+    "Notion: views, blocking tasks, Plus $10; no time tracking, workload or portfolio reporting.",
+    "Smartsheet: Gantt with dependencies and critical path on every plan, board view, reports; Pro $9 capped at 10 members and 250 automations; Business $19 with workload and unlimited automations; no free plan; no baselines described.",
+    "Jira: timeline with basic dependencies on every plan, WIP limits, Free 10 users, ease 6/10; Trello import (alternatives page).",
+    "Microsoft Planner: Plan 1 timeline, dependencies, sprints, People view; Plan 3 baselines, critical path, create portfolios; no rules engine; Power BI.",
+    "Basecamp: Studio $59 unlimited users, Card Table, Hill Charts, client visibility, active-project caps on all plans except Unlimited."
+  ],
+  "unresolved": [
+    "'What each alternative adds over Trello' table marks Microsoft Planner 'Yes' for resource and workload; the Planner review describes only basic resource allocation. Left unchanged because the brief forbids editing comparison tables."
+  ],
+  "reviewer_note": "Automated review by an AI reviewer; not a human professional review."
+}

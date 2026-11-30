@@ -1,0 +1,29 @@
+{
+ "page": "clickup",
+ "status": "PUBLISH",
+ "json_changes": [
+  "No changes to clickup.json: all leads and best_for lines supported.",
+  "tools.json changes are recorded in alt-asana-review.json."
+ ],
+ "html_changes": [
+  "Smartsheet card first line: 'if you value planning & resource management' -> 'if you want a familiar spreadsheet grid with Gantt charts and roll-up reporting'.",
+  "Microsoft Planner card first line: 'if you value ease of use' -> 'if you want simple task boards inside Microsoft 365 and Teams'.",
+  "Trello card first line: 'if you value ease of use' -> 'if you want simple Kanban boards with almost no setup'.",
+  "Basecamp card first line: 'if you value ease of use' -> 'if you want projects organised around messages, to-dos and client access rather than configuration'.",
+  "Smartsheet card: 'lost its free plan in 2025' -> 'has no free plan'.",
+  "FAQ 'cheaper alternative' (HTML + JSON-LD): removed ClickUp as its own alternative; now Trello ($5) plus basic Microsoft Planner included with Microsoft 365 and Basecamp flat pricing.",
+  "FAQ 'software teams' (HTML + JSON-LD): replaced 'ClickUp is a flexible, lower-cost option' with Wrike, which scores 8/10 for Agile and software teams (highest after Jira).",
+  "FAQ 'best user ratings' (HTML + JSON-LD): removed ClickUp; now monday.com (4.7) and Notion (4.6).",
+  "FAQ 'why look for alternatives' (HTML + JSON-LD): 'best ai features' -> 'best AI features'."
+ ],
+ "claims_checked": [
+  "All 8 non-Lark leads checked against the ClickUp page reasons (overwhelming setup, performance lag, AI cost, frequent updates) and the review pages: Wrike AI Essentials/Elite and 'features change or are retired' complaint; monday.com 9/10 vs ClickUp 7/10 ease and AI credit pools; Asana metered AI and performance complaints; Jira Rovo and slowness at scale; Notion AI on Business and sluggishness; Smartsheet AI on all plans and limited sprint tooling; Planner setup in minutes, 4.5/5 Capterra ease, $30 Copilot, Power Automate; Trello 10/10 ease and AI from Standard; Basecamp no built-in AI as of October 2026.",
+  "No 'direct Notion importer' claim found on the page.",
+  "Lark cards and Lark text not touched."
+ ],
+ "unresolved": [
+  "Page title says 'Best ClickUp Alternatives in 2027' while today is 30 November 2026 (outside scope).",
+  "Lark-related FAQ text ('Choose Lark ... It depends on why you are switching.') reads awkwardly; Lark is out of scope, left unchanged."
+ ],
+ "reviewer_note": "Automated review by an AI reviewer; not a human professional review."
+}

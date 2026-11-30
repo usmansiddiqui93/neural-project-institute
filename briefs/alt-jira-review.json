@@ -1,0 +1,24 @@
+{
+  "page": "jira",
+  "status": "PUBLISH",
+  "json_changes": [
+    "Smartsheet lead: replaced the unclear opening 'suits teams leaving Jira because it was not built for them' with a sentence naming the switching reasons it answers (non-technical fit and proofing) and the teams it suits."
+  ],
+  "html_changes": [
+    "Card first line: Smartsheet 'if you value ease of use' -> 'if you want spreadsheet-style plans and roll-up reporting that business teams and PMOs can follow'",
+    "Card first line: Microsoft Planner 'if you value ease of use' -> 'if you want simple task boards that come with Microsoft 365 and work inside Teams'",
+    "Card first line: Notion 'if you value ease of use' -> 'if you want documentation and lightweight project tracking in one workspace'",
+    "Card first line: Basecamp 'if you value ease of use' -> 'if you want calm, communication-centred projects with almost no setup'",
+    "Smartsheet card: 'lost its free plan in 2025' -> 'has no free plan' (review gives no year)"
+  ],
+  "claims_checked": [
+    "Category scores quoted in leads checked against each review's 'Our scores' block (ease of use, feature depth, value etc.)",
+    "Prices and plan names checked against review pricing tables: Wrike Team $10 (annual, 2-15 users); Asana Starter $10.99 / Advanced $24.99 (annual); ClickUp Unlimited $7 / Business $12 (annual), AI add-ons $9-$28; Smartsheet Business $19 per member billed yearly, 3-member minimum; Trello Standard $5 / Premium $10 (annual); Jira Standard about $7.91 monthly; Planner Plan 1 $10 / Plan 3 $30 paid yearly, Copilot $30; Notion Plus $10 / Business $20 yearly; Basecamp Studio $59 flat",
+    "Feature/plan placements checked: Wrike Gantt with critical path and baselines from Team, Sync add-on outside Apex; monday.com dashboard board limits (5 Standard, 20 Pro), time tracking/workload on Pro, portfolio and resource on Enterprise; Asana unlimited automations from Starter, approvals/proofing/workload/portfolios on Advanced, no critical path described; ClickUp importers (Jira, Confluence; no Notion), automation limits 1,000/5,000; Smartsheet proofing and workload on Business, Gantt with critical path on all plans, Portfolios on Enterprise; Trello views on Premium, no dependencies; Jira Rovo on paid plans, no critical path/baselines, Plans on Premium; Planner ten custom fields, Assignments/baselines/critical path on Plan 3, no rules engine; Notion AI on Business, no time tracking or resource management; Basecamp no dependencies, no built-in AI, project caps"
+  ],
+  "unresolved": [
+    "FAQ answer 'Why do teams look for Jira alternatives?' (HTML and JSON-LD) has lower-case 'confluence'; outside the brief's fix list, left unchanged.",
+    "FAQ 'What is an easier alternative to Jira?' says Trello and monday.com are easiest 'followed by Asana and Basecamp', but monday.com, Asana and Basecamp all score 9/10; outside the brief's fix list, left unchanged."
+  ],
+  "reviewer_note": "Automated review by an AI reviewer; not a human professional review."
+}

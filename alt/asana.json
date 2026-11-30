@@ -16,7 +16,7 @@
   "best_for": "Docs-heavy product, content and start-up teams that want specs, wikis and lightweight project tracking together and do not rely on time tracking or workload views."
  },
  "Trello": {
-  "lead": "Trello answers Asana's free-plan and price reasons rather than its feature ones: the Free plan supports up to 10 collaborators per Workspace with unlimited cards and Power-Ups, and Standard costs $5 per user/month billed annually. It has no native task dependencies, workload, portfolio or resource management, so teams leaving Asana for deeper resource tracking will find less, not more. Timeline, table, calendar and dashboard views also need Premium at $10 per user/month.",
+  "lead": "Trello answers Asana's free-plan and price reasons rather than its feature ones: the Free plan supports up to 10 collaborators per Workspace with unlimited cards and unlimited Power-Ups per board, and Standard costs $5 per user/month billed annually. It has no native task dependencies, workload, portfolio or resource management, so teams leaving Asana for deeper resource tracking will find less, not more. Timeline, table, calendar and dashboard views also need Premium at $10 per user/month.",
   "best_for": "Small teams whose work fits on a Kanban board and who want a larger free plan and lower paid prices than Asana offers."
  },
  "Smartsheet": {
@@ -24,7 +24,7 @@
   "best_for": "Spreadsheet-minded operations, finance and PMO teams that need more scheduling, roll-up reporting and resource control than Asana provides."
  },
  "Jira": {
-  "lead": "Jira answers the free-plan reason for software teams: its Free plan covers up to 10 users with Scrum and Kanban boards, backlogs, the timeline, reports and basic automation, against Asana Personal's limit of two seats per project and team. Premium adds Plans for cross-team dependencies and capacity, but Jira has no classic Gantt chart with critical path and no built-in financial tracking, so it is not a stronger choice for resource or budget control. Notifications can also become noisy on busy spaces, and non-technical staff usually find it harder to learn than Asana.",
+  "lead": "Jira answers the free-plan reason for software teams: its Free plan covers up to 10 users with Scrum and Kanban boards, backlogs, the timeline, reports and basic automation, against Asana Personal's limit of two seats per project and team. Premium adds Plans for cross-team dependencies and capacity, but Jira has no classic Gantt chart with critical path or baselines, and it scores 7/10 for planning and resource management in our reviews against Asana's 8/10, so it is not a stronger choice for resource control. Notifications can also become noisy on busy spaces, and non-technical staff usually find it harder to learn than Asana.",
   "best_for": "Software, IT and product teams that coordinate in Asana today but need full Scrum and Kanban tooling linked to their code."
  },
  "Microsoft Planner": {

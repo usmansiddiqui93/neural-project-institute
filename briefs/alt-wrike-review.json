@@ -1,0 +1,30 @@
+{
+  "page": "wrike",
+  "status": "PUBLISH",
+  "json_changes": [
+    "Jira lead: 'Premium adds Plans ... at a published price rather than a quote' made precise: 'Premium (about $14.54 on the same basis) adds Plans for cross-team planning and capacity without a sales quote', matching the Jira review's indicative pricing."
+  ],
+  "html_changes": [
+    "Card first lines rewritten: Microsoft Planner, Trello and Basecamp ('value ease of use') and Notion ('value value for money').",
+    "Smartsheet card description: 'lost its free plan in 2025' -> 'has no free plan'.",
+    "No FAQ on this page names Wrike as an alternative to itself; JSON-LD parsed with Python after editing."
+  ],
+  "claims_checked": [
+    "Wrike: ease 7/10; Team capped at 15 users; Pinnacle and Apex quote-based; advanced resource, budgeting and BI on Pinnacle (Wrike review and page reasons).",
+    "monday.com: ease 9/10; colour-coded status labels; Standard $12 timeline/Gantt; Pro $19 time tracking and workload; portfolio and resource on Enterprise; 3-seat minimum.",
+    "Asana: ease 9/10; no user seat limits on paid plans; Advanced $24.99; capacity planning and universal resource management on Enterprise; lighter resource/financial management than Wrike; no critical path described.",
+    "ClickUp: Unlimited $7 with Gantt, time tracking, Goals and Portfolios, resource management; Business $12 dashboards and portfolio workload; ease 7/10; lag and bugs.",
+    "Smartsheet: Excel-like sheets; Gantt with dependencies and critical path on every plan; Pro $9 capped at 10 members; Business $19 with timeline, workload, unlimited automations; Resource Management add-on; Enterprise/AWM quote-based.",
+    "Jira: ease 6/10; dedicated administrator; Free 10 users; Standard about $7.91 up to 100,000 users; Premium about $14.54 with Plans.",
+    "Microsoft Planner: Teams, Outlook, To Do; ease 8/10; Plan 1 $10; Plan 3 $30 baselines, critical path, Assignments view; basic reporting without Power BI; no rules engine; basic resource allocation only.",
+    "Notion: Plus $10, Business $20 with Notion AI, SAML SSO, private teamspaces; no time tracking, workload or portfolio reporting; ease 7/10.",
+    "Trello: only 10/10 ease-of-use score (Trello alternatives page); Standard $5, Premium $10; Premium for teams up to 100; no dependencies, critical path, resource or portfolio features.",
+    "Basecamp: Studio $59 unlimited users; ease 9/10; client visibility without per-user fees; no dependencies, Gantt, resource or budget management; active-project caps."
+  ],
+  "unresolved": [
+    "Intro line 'Wrike is best all-in-one work management platform' is missing 'the'; not in the brief's list of permitted HTML fixes.",
+    "FAQ 'Why do teams look for Wrike alternatives?' (and its JSON-LD) has 'bi features' in lower case; should read 'BI features'. Not in the brief's list of permitted fixes.",
+    "This page is much thinner than the other alternatives pages (no 'Last updated' date, no per-tool sections or migration guidance); outside this review's scope."
+  ],
+  "reviewer_note": "Automated review by an AI reviewer; not a human professional review."
+}

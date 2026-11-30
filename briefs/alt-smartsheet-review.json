@@ -1,0 +1,37 @@
+{
+  "page": "smartsheet",
+  "status": "PUBLISH",
+  "json_changes": [
+    "Asana lead: corrected the claim that Smartsheet holds back Gantt views until Business (Gantt is on every Smartsheet plan); now says Starter includes Gantt views plus timeline view, unlimited automations and unlimited free guests, which Smartsheet reserves for Business.",
+    "Asana lead: reworded the critical-path limit to 'Asana does not describe critical path analysis for its Gantt view'.",
+    "ClickUp lead: 'less mature portfolio and financial controls than Smartsheet' changed to 'enterprise portfolio and governance controls', matching the alternatives page; split a run-on sentence.",
+    "Varied repeated openings ('X answers the ... reasons') in the ClickUp, Microsoft Planner, Jira, Notion, Trello and Basecamp leads; content unchanged apart from the fixes above."
+  ],
+  "html_changes": [
+    "Card first lines rewritten: Jira ('value agile &amp; software teams'), Notion ('value collaboration'), Trello and Basecamp (both 'value ease of use').",
+    "Key takeaway 'no free plan since 2025' -> 'has no free plan'.",
+    "Reasons list 'removed its free plan in 2025' -> 'does not offer a free plan'.",
+    "FAQ 'Does Smartsheet still have a free plan?' and its JSON-LD: 'discontinued its free plan in 2025' -> 'does not offer a free plan'.",
+    "Microsoft Planner section: Plan 3 'adds resource management' -> 'an Assignments view that supports basic resource allocation'.",
+    "'Best for Microsoft 365' use case: Plan 3 'resource management' -> 'basic resource allocation'.",
+    "FAQ 'Is Microsoft Planner a good alternative to Smartsheet?' and its JSON-LD: same Plan 3 correction.",
+    "JSON-LD parsed with Python after editing."
+  ],
+  "claims_checked": [
+    "Smartsheet: no free plan; Pro $9 (1-10 members, 250 automations), Business $19 (3-member minimum) adds timeline, workload, unlimited automations, proofing, free Guests; Gantt with critical path on every plan; Resource Management add-on; scores ease 7, Agile 6 (Smartsheet review).",
+    "Wrike: Free plan board and table views; Team $10, 2-15 users, Gantt with dependencies, critical path, baselines; Pinnacle advanced resource/budgeting/BI; ease 7/10 (Wrike review); built-in proofing (alternatives page).",
+    "monday.com: tables with typed columns, formula columns on Pro, free 2 seats, Standard $12 with 250 automation and 250 integration actions, 3-seat minimum, portfolio/resource on Enterprise, ease 9/10.",
+    "Asana: Starter $10.99 with timeline/Gantt, unlimited automations, unlimited free guests; Advanced $24.99 workload/portfolios/goals/approvals; no critical path described; ease 9/10.",
+    "ClickUp: Unlimited $7 with Gantt, custom fields, time tracking, resource management; Business $12 sprint points and reporting; Free Forever unlimited members; lag and bugs most common complaints.",
+    "Microsoft Planner: basic included with most M365 subscriptions; Plan 1 $10 timeline, dependencies, backlogs, sprints; Plan 3 $30 baselines, critical path, create portfolios; ten custom fields; Power BI; Power Automate.",
+    "Jira: Free up to 10 users; Agile 10/10, ease 6/10; WIP limits; backlogs, story points, velocity, burndown.",
+    "Notion: Free plan, Plus $10 yearly; databases with formulas; no baselines/critical path; no time tracking or resource management; sluggish large databases.",
+    "Trello: free up to 10 collaborators per Workspace, Standard $5, Premium $10 adds views, ease 10/10, no dependencies/critical path/resource/portfolio.",
+    "Basecamp: Studio $59 flat, unlimited users, 10 active projects; ease 9/10; clients without per-user fees; no dependencies, critical path, Gantt, custom dashboards or custom fields."
+  ],
+  "unresolved": [
+    "Smartsheet review page gives two G2 review counts (22,766 in the quick verdict and prose, 22,768 in the ratings widget); tools.json and the alternatives cards use 22,768. Not edited; the review page owner should pick one figure.",
+    "Smartsheet alternatives section 5 still says Microsoft 'retired Project for the web in 2025'; the Planner review supports this (folded into Planner in 2025), so it was left as is."
+  ],
+  "reviewer_note": "Automated review by an AI reviewer; not a human professional review."
+}

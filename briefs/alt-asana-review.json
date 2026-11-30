@@ -1,0 +1,30 @@
+{
+ "page": "asana",
+ "status": "PUBLISH",
+ "json_changes": [
+  "tools.json monday.com feature 1: replaced 'status, people, date, timeline, dependency, formula and many other column types' with columns the review names (owner, status, date, budget, dependency) and noted formula/advanced columns are on Pro.",
+  "tools.json monday.com pricing: clarified seat buckets ('sold in groups that start at 3 and then rise in multiples of 5').",
+  "tools.json Basecamp pro 1: added that Studio, Pro and Unlimited allow unlimited users and Freelancer is capped at 20, so 'adding staff does not raise the bill' is not overstated.",
+  "tools.json source_notes updated for monday.com, Basecamp and Smartsheet (reviewer notes).",
+  "asana.json Jira lead: removed unsupported 'no built-in financial tracking' claim; replaced with baselines gap and planning/resource scores (Jira 7/10 vs Asana 8/10).",
+  "asana.json Trello lead: 'unlimited Power-Ups' corrected to 'unlimited Power-Ups per board' (review wording)."
+ ],
+ "html_changes": [
+  "Smartsheet card first line: 'if you value planning & resource management' -> 'if you want spreadsheet-style planning with Gantt charts on every plan and roll-up reporting'.",
+  "Jira card first line: 'if you value agile & software teams' -> 'if you want full Scrum and Kanban tooling for software teams'.",
+  "Microsoft Planner card first line: 'if you value value for money' -> 'if you want task boards and scheduling inside Microsoft 365 and Teams'.",
+  "Basecamp card first line: 'if you value value for money' -> 'if you want flat-priced, communication-centred projects with clients'.",
+  "Smartsheet card: 'lost its free plan in 2025' -> 'has no free plan'.",
+  "FAQ 'easier alternative' (HTML + JSON-LD): removed Asana as an alternative to itself; now 'Trello is the easiest tool to learn in our reviews, followed by monday.com and Basecamp' (ease scores 10/9/9).",
+  "FAQ 'why look for alternatives' (HTML + JSON-LD): fixed lower-case 'advanced'/'wrike' to 'Advanced'/'Wrike'."
+ ],
+ "claims_checked": [
+  "tools.json: every about/feature/pro/pricing claim for all 10 tools checked against the review pages (prices, plan names, limits, trial terms, G2/Capterra ratings and counts, check dates); all other claims supported.",
+  "All 9 leads and best_for lines checked against the Asana page reasons (Advanced-tier features, limited free plan, resource/financial tracking, notification volume) and the review pages: Wrike (Pinnacle, Team $10 Gantt, notifications), monday.com (Pro $19 time tracking/workload, 2-seat free, notification overload), ClickUp ($7 Unlimited time tracking/Goals/Portfolios, Business $12, 60MB, notification complaints), Notion, Trello, Smartsheet (Business workload, Resource Management add-on, Portfolios on Enterprise), Jira, Microsoft Planner (People/Assignments views), Basecamp."
+ ],
+ "unresolved": [
+  "Page title/H1 says 'Best Asana Alternatives in 2027' while today is 30 November 2026 (not in this brief's scope; left unchanged).",
+  "Smartsheet G2 review count conflict on the Smartsheet review page (22,766 in text vs 22,768 in widget and cards); cards left at 22,768."
+ ],
+ "reviewer_note": "Automated review by an AI reviewer; not a human professional review."
+}
