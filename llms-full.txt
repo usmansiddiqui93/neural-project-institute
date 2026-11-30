@@ -1778,7 +1778,7 @@ They manage most change through backlog prioritisation, but still apply formal c
 Change Management vs Change Control: Differences
 Change management vs change control explained: definitions, comparison table, step-by-step processes, a worked example and how to run both on one project.
 Configuration Management in Project Management Explained
-What configuration management is, its four core activities, items and baselines, a configuration register template, and how it links to change control.
+Configuration management explained: configuration items, the five activities, audits, baselines, how it differs from change control, with a worked example.
 Scope Creep: Causes, Examples and How to Prevent It
 Scope creep explained: what it is, why it happens, warning signs, real examples and a step-by-step way to prevent and control it on any project.
 Project Integration Management: Processes and Examples
@@ -2074,7 +2074,7 @@ Who project stakeholders are, how to identify and analyse them with a power/inte
 Project Communication Plan: How to Write One (With Examples)
 How to write a project communication plan: what to include, 8 steps, a column-by-column template, filled-in examples, escalation rules and common mistakes.
 Configuration Management in Project Management Explained
-What configuration management is, its four core activities, items and baselines, a configuration register template, and how it links to change control.
+Configuration management explained: configuration items, the five activities, audits, baselines, how it differs from change control, with a worked example.
 
 
 ---
@@ -2374,60 +2374,180 @@ How to write a project status report: what to include, RAG status rules, a step-
 
 URL: https://neuralprojectinstitute.com/project-management/configuration-management/
 Section: Project management guides
-Summary: What configuration management is, its four core activities, items and baselines, a configuration register template, and how it links to change control.
+Summary: Configuration management explained: configuration items, the five activities, audits, baselines, how it differs from change control, with a worked example.
 
 
 ## Configuration Management in Project Management Explained
-Configuration management is the discipline of identifying the items that make up a project's products and documents, controlling their versions, recording their status and verifying that what exists matches what was approved. It ensures everyone works from the right version.
+Configuration management is the discipline of identifying the items that make up a project's products and documents, controlling changes to them, recording their status and versions, and checking that what exists matches what was approved. It makes sure that everyone designs, builds, tests and hands over the right version of every item. This guide explains the five activities as recognised standards describe them, how configuration management differs from change control and version control, and how to run it, with a worked example that follows one change through a project.
 - Published 2 October 2026
-- 3 min read
+- Last updated 30 November 2026
+- 17 min read
 
 ### Key takeaways
-- Configuration management ensures everyone uses the right version of every item.
-- Its core activities are identification, control, status accounting and audit.
-- Baselines provide agreed reference points.
-- It works hand in hand with change control.
+- Configuration management keeps a project's products, and the information that describes them, consistent with each other and with what was approved.
+- ISO 10007:2017, APM, PMI's practice standard and NASA's systems engineering handbook all describe the same five activities: planning, identification, control, status accounting, and verification and audit.
+- Change control decides whether a change should happen. Configuration management identifies every item the change touches, controls the new versions and proves the change ended up where it should.
+- Configuration audits compare the real product with its records. A functional audit checks performance against requirements; a physical audit checks the as-built item against its documentation.
+- Scale it to the project: a small internal project may need only a controlled document library and a register, while regulated engineering work needs formal baselines, boards and audits.
 
-### Why it matters
-- Stops people building or testing against out-of-date designs or documents.
-- Makes it possible to know exactly what was delivered in each release.
-- Lets the team roll back to a known good version.
-- Supports audits, regulatory compliance and handover.
-- Ensures approved changes from [change control](https://neuralprojectinstitute.com/project-management/change-control/) are reflected everywhere they should be.
+### What is configuration management?
+**Configuration management (CM)** is the set of technical and administrative activities that identify a project's configuration items, control changes to them, record and report their status, and verify that the delivered product matches its approved configuration. Its purpose is that the product, its documentation and its records always agree.
+ISO 10007:2017, *Quality management: Guidelines for configuration management*, describes it as "a management activity that applies technical and administrative direction over the life cycle of a product and service", covering its configuration identification and status and the related configuration information. ISO lists the standard as current (last reviewed and confirmed in 2023) and marked for revision. APM's own definition, which it attributes to the APM Body of Knowledge 8th edition, says configuration management "encompasses the technical and administrative activities concerned with the creation, maintenance, controlled change and quality control of the scope of work".
+Three clarifications prevent common confusion:
+- **It is not only version control.** Version control stores successive versions of files. Configuration management also decides which items to control, records how they relate, reports their status and audits them.
+- **It is not the same as change control.** The two depend on each other but answer different questions (see the comparison below).
+- **It is not only for software.** It applies to drawings, specifications, contracts, plans, physical assets and data, and is long established in defence, aerospace, construction and manufacturing as well as in IT.
 
-### Key terms
-| Term | Meaning | Example |
+### Why projects need configuration management
+Configuration failures are rarely dramatic at first. They show up as rework, disputes and delays that are hard to trace back to their cause. Typical examples:
+- A contractor builds from revision B of a drawing after revision C was issued, and the error is found only when the work is inspected.
+- Testers sign off a build that is not the one deployed, because a late fix was released without a new version number.
+- A user guide describes screens that changed in the last sprint, so training materials contradict the live system.
+- At handover, nobody can show which version of each specification the client approved, which weakens any contractual claim.
+NASA's Systems Engineering Handbook, quoting the SAE/EIA 649B standard, warns that improper configuration management may result in "incorrect, ineffective, and/or unsafe products being released". On a project, CM also supports audit and regulatory compliance, makes rollback to a known good state possible, and gives [change control](https://neuralprojectinstitute.com/project-management/change-control/) the information it needs to assess impact.
+
+### Key configuration management terms
+| Term | Meaning | Project example |
 | --- | --- | --- |
-| Configuration item (CI) | Any item placed under configuration control | A requirements document, a drawing, a software module, a server build |
-| Version | A specific, identified state of a CI | Design spec v2.3 |
-| Baseline | An agreed set of CI versions that serves as a reference point | Release 1.0 baseline; see [project baseline](https://neuralprojectinstitute.com/project-management/project-baseline/) |
-| Release | A set of CIs delivered together | Portal release 1.2 |
-| Configuration record | Information held about a CI | Owner, version, status, location |
+| Configuration item (CI) | Any product, component or document placed under configuration control. ISO 10007 defines it as an "entity within a configuration that satisfies an end use function". | Functional specification, integration interface, database schema, site drawing |
+| Configuration information | The requirements, design, verification and support information that define a product | Specifications, drawings, test procedures, manuals |
+| Version or revision | A uniquely identified state of a CI | Specification v2.1; drawing revision C; software build 1.4.2 |
+| Configuration baseline | Approved configuration information that establishes a product's characteristics at a point in time and serves as a reference (ISO 10007) | Design baseline at design approval; release R1.0 baseline at go-live |
+| Configuration item record | The information held about a CI: identifier, version, status, owner, location, relationships and history | One row in the configuration register |
+| Release | A set of CI versions delivered or deployed together | Release R1.0 of the repairs system |
+| Configuration control board (CCB) | The group that decides on changes to controlled items; it may be the same body as the project's change control board | Product owner, lead engineer, configuration manager, client representative |
 
-### The four core activities
-1. **Identification:** decide which items are CIs, how they are named and numbered, and how they relate.
-2. **Control:** make sure CIs change only through an approved process, and that versions are stored securely.
-3. **Status accounting:** record and report the current and historical state of each CI.
-4. **Verification and audit:** check that CIs match their records and that the delivered product matches the approved baseline.
-Many organisations also add a planning step, documented in a configuration management plan.
+### The five configuration management activities
+Different standards use slightly different names, but they describe the same five activities. The table maps them so you can recognise each one whichever source your organisation follows.
+| Activity | ISO 10007:2017 clause | APM | PMI Practice Standard (2007) chapter | NASA SE Handbook 6.5 |
+| --- | --- | --- | --- | --- |
+| Planning | 5.2 Configuration management planning | Configuration management planning | Configuration management planning | Configuration planning and management |
+| Identification | 5.3 Configuration identification | Configuration identification | Configuration identification | Configuration identification |
+| Control | 5.4 Change control | Configuration control | Configuration change management | Configuration change management |
+| Status accounting | 5.5 Configuration status accounting | Configuration status accounting | Configuration status accounting and metrics | Configuration status accounting |
+| Verification and audit | 5.6 Configuration audit | Configuration verification audit | Configuration verification and audits | Configuration verification |
+Many introductions list only four activities and treat planning as a preliminary step. All four sources above include planning, and in practice skipping it is what makes CM either bureaucratic or ineffective.
 
-### Configuration register template
-| CI ID | Name | Type | Version | Status | Owner | Location | Related CIs |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| CI-012 | Functional specification | Document | 2.3 | Approved | Business analyst | Project SharePoint | CI-020, CI-021 |
-| CI-020 | Payments module | Software | 1.4.0 | In test | Dev lead | Git repository | CI-012 |
-| CI-031 | Floor plan level 2 | Drawing | C | Issued for construction | Architect | Document control system | CI-030 |
-| CI-040 | Test plan | Document | 1.1 | Draft | QA lead | Project SharePoint | CI-012, CI-020 |
+#### 1. Planning
+Planning decides how much configuration management the project needs and records it in a **configuration management plan**, usually part of the [project management plan](https://neuralprojectinstitute.com/project-management/project-management-plan/). ISO 10007 includes an informative annex on the structure and content of such a plan. At minimum the plan should state which items will be controlled, the naming and version rules, the repositories and tools, who may approve changes to which items, what status reports are produced, and when audits take place.
 
-### Configuration management and change control
-Change control decides **whether** a change happens. Configuration management makes sure the change is **applied consistently** and recorded. For example, if change request CR-04 adds single sign-on, configuration management identifies every affected CI (requirements, design, code modules, test cases, user guide), tracks their new versions and confirms the next release baseline contains them all.
+#### 2. Identification
+Identification selects the configuration items, gives each a unique identifier and records how they relate. Good candidates are items that other work depends on, items a client or regulator must approve, items that will be changed more than once, and items that must be supported after handover. Most projects derive candidates from the [work breakdown structure](https://neuralprojectinstitute.com/project-management/work-breakdown-structure/) and the list of [project deliverables](https://neuralprojectinstitute.com/project-management/project-deliverables/).
+Choose a version scheme that suits each item type. Documents often use v0.x for drafts and v1.0 for the first approved issue; drawings often use revision letters; software commonly uses semantic versioning, in which the MAJOR number changes for incompatible changes, MINOR for backward-compatible functionality and PATCH for backward-compatible fixes. Whatever the scheme, record the relationships ("test plan v1.1 verifies specification v2.0"), because impact analysis depends on them.
 
-### Tips
-- Only put items under control that need it; too many CIs creates bureaucracy.
-- Use consistent naming and version numbering rules.
-- Use tools that keep history automatically, such as version control systems and document management systems.
-- Make baselines at meaningful points, such as design approval or release.
-- Run a configuration audit before go-live and at [project closure](https://neuralprojectinstitute.com/project-management/project-closure/).
+#### 3. Control
+Control ensures that a CI changes only through an agreed route and that every approved change produces a new, identified version. The guidance from Northern Ireland's Department of Finance puts the core rule simply: "only one person should have the ability to update a controlled item" at any one time, with items checked out for update and checked back in when work is complete. Before baselining, owners can revise drafts freely; after baselining, changes need a decision from the right authority through change control.
+
+#### 4. Status accounting
+Status accounting is the record-keeping and reporting side. ISO 10007 describes it as the "formalized recording and reporting of configuration information", including the status of proposed changes and the implementation of approved ones. In practice it answers: which version of each item is current, which are under change, which change requests affect which items, and what was in each release. Earlier PRINCE2 editions call the equivalent report a product status account.
+
+#### 5. Verification and audit
+Verification confirms two things: each CI agrees with its record, and the product being handed over is the configuration that was approved. Audits typically happen before a baseline is set, before a release or handover, and at [project closure](https://neuralprojectinstitute.com/project-management/project-closure/).
+
+### Functional and physical configuration audits
+Defence and aerospace practice, described in the US military handbook MIL-HDBK-61A, separates two kinds of formal audit. Project teams outside those sectors can borrow the distinction even if they run lighter checks.
+| Audit | What it checks | Evidence used | Project equivalent |
+| --- | --- | --- | --- |
+| Functional configuration audit (FCA) | That the actual performance of the CI meets the requirements in its performance specification | Test results, analyses, verification records | Requirements traceability check before acceptance: every requirement traced to a passed test |
+| Physical configuration audit (PCA) | That the actual configuration of the CI matches its design documentation | The as-built or as-deployed item compared with drawings, build lists and records | Pre-release check that deployed versions match the release baseline record |
+According to the US Defense Acquisition University, when a physical configuration audit concludes, the final product baseline is established and all later changes go through formal engineering change action. On an ordinary project the same logic applies at go-live: once the release is audited, the next change is a controlled change to that release.
+
+### Configuration baselines versus project baselines
+The word "baseline" means two related things, and mixing them up causes confusion in hybrid and engineering projects.
+- **Project baselines** are the approved scope, schedule and cost plans used to measure project performance. See [project baseline](https://neuralprojectinstitute.com/project-management/project-baseline/).
+- **Configuration baselines** are approved sets of configuration information that define the product at a point in time.
+NASA's Systems Engineering Handbook describes typical configuration baselines in sequence: a **functional baseline** of system performance requirements, an **allocated baseline** that assigns requirements to configuration items, a **product baseline** of technical documentation used for production and support, and an as-deployed baseline. Most business projects use fewer: for example, a requirements baseline at sign-off, a design baseline at design approval, and a release baseline at go-live.
+The two kinds connect through the scope baseline. When an approved change alters a configuration baseline, the project's scope, schedule and cost baselines usually need updating too.
+
+### Configuration management vs change control and version control
+| Discipline | Main question | Typical outputs | Owner |
+| --- | --- | --- | --- |
+| Change control | Should this change be made, given its impact on scope, time, cost, quality and risk? | Change requests, change log, decisions | Change authority or change control board |
+| Configuration management | Which items are affected, which versions are current, and does the product match its approved configuration? | Configuration register, baselines, status reports, audit findings | Configuration manager or project support, under the project manager |
+| Version control | What changed in this file, when and by whom? | Version history, branches, tags | Each item's author, through the repository tool |
+| IT service configuration management (ITIL) | What configuration items make up live IT services, and how do they relate? | Configuration management database (CMDB) | Service management or operations team |
+The PMI Lexicon defines a **configuration management system** as "a collection of procedures used to track project artifacts and monitor and control changes to these artifacts". In practice change control sits inside that system as the decision step. Read [change management vs change control](https://neuralprojectinstitute.com/project-management/change-management-vs-change-control/) for how both differ from the people side of organisational change.
+At the end of a project, configuration records for delivered IT components often transfer into the organisation's CMDB, so agree the handover format with the operations team early.
+
+### Worked example: one change through the configuration
+This is an illustrative, hypothetical example. A housing association is replacing its repairs management system. The same project appears in our [project baseline](https://neuralprojectinstitute.com/project-management/project-baseline/) guide, where change request CR-07 (a mobile app for repair operatives) is approved and the cost and schedule baselines are revised. Here we follow the same change through configuration management.
+
+#### Step 1: the configuration register before the change
+The project controls 46 configuration items. An excerpt of the register:
+| CI ID | Item | Type | Version | Status | Owner | Related CIs |
+| --- | --- | --- | --- | --- | --- | --- |
+| CI-003 | Functional specification | Document | 2.0 | Baselined | Business analyst | CI-010, CI-030, CI-031, CI-040 |
+| CI-010 | Solution design | Document | 1.2 | Baselined | Solution architect | CI-003, CI-014 |
+| CI-014 | Contractor scheduling interface | Software | 1.1.2 | Baselined | Integration lead | CI-010, CI-030 |
+| CI-030 | System test plan | Document | 1.1 | Baselined | Test lead | CI-003, CI-014, CI-031 |
+| CI-031 | User acceptance test scripts | Document | 1.0 | Baselined | Test lead | CI-003, CI-030 |
+| CI-040 | Operative training pack | Document | 0.4 | Draft | Training lead | CI-003 |
+
+#### Step 2: trace the impact of CR-07
+Before the change authority decides, the configuration manager follows the relationships from the functional specification outwards. CR-07 requires new versions of six existing items (CI-003, CI-010, CI-014, CI-030, CI-031 and CI-040) and creates two new items: the mobile app build (CI-047) and the mobile device configuration profile (CI-048). The impact assessment therefore lists 6 + 2 = 8 affected items, and the register will grow from 46 to 48 CIs.
+This list is what makes the cost and schedule estimate in the change request credible. An estimate that names only the app build, and forgets the test scripts and training pack, understates the change.
+
+#### Step 3: report status after approval
+Two weeks after CR-07 is approved, the status account for the original 46 items reads:
+| Status | Count | Share of register |
+| --- | --- | --- |
+| Baselined | 28 | 60.9% |
+| Under change | 5 | 10.9% |
+| In review | 6 | 13.0% |
+| Draft | 7 | 15.2% |
+| Total | 46 | 100% |
+Share of register = count ÷ 46 × 100. For example, 28 ÷ 46 × 100 = 60.9%. The five items "under change" are the baselined CIs that CR-07 has reopened (CI-003, CI-010, CI-014, CI-030 and CI-031); CI-040 was still a draft, so its status is unchanged. The two new items will be added to the register when their first versions are created. The figure the project manager watches is the movement of items from "under change" back to "baselined": any item still open near the release date puts the go-live at risk.
+
+#### Step 4: audit the release before go-live
+Release R1.0 contains 21 release-critical CIs. The pre-release physical audit compares each deployed or issued item with its record. Nineteen match; two do not:
+- The contractor scheduling interface is deployed at version 1.2.1, but the register shows 1.2.0, the version created for CR-07. A hotfix was released without updating the record or passing through change control.
+- The user acceptance test scripts were executed at v1.1, but there is no approval record for v1.1.
+Audit conformance = matching CIs ÷ CIs audited × 100 = 19 ÷ 21 × 100 = **90.5%**. The percentage is useful for trend reporting across releases, but it is not a pass mark. For release-critical items the go-live criterion should be zero unresolved discrepancies. The project manager logs both findings in the [issue log](https://neuralprojectinstitute.com/project-management/issue-log/), has the interface hotfix assessed retrospectively (and regression-tested if needed), obtains the missing approval, updates the records and re-audits the two items before go-live.
+A functional check runs alongside it. Of 64 requirements in the requirements baseline, 62 trace to passed tests: 62 ÷ 64 × 100 = **96.9%** coverage. The two untraced requirements belong to a change request deferred to phase 2, so the requirements baseline must show them as deferred; otherwise the acceptance record will claim a scope that was never tested.
+Tip
+Keep audit findings separate from the conformance percentage in reports. One discrepancy in a safety-related or contractual item matters more than several in internal working documents.
+
+### Who does configuration management?
+The project manager is accountable for ensuring configuration management happens, but rarely runs it day to day. Typical responsibilities:
+| Role | Configuration management responsibilities |
+| --- | --- |
+| Sponsor or project board | Approves the CM approach and acts as, or delegates, the change authority |
+| Project manager | Ensures the CM plan is followed, uses status reports in decisions, escalates audit findings |
+| Configuration manager, librarian or project support | Maintains the register, issues and receives controlled items, produces status reports, organises audits |
+| Item owners (authors, engineers, analysts) | Create and update their CIs through the agreed route; never bypass the repository |
+| Configuration or change control board | Decides on changes to baselined items within its delegated limits |
+| Quality assurance | Checks that the CM process is being followed and audits are independent |
+The Northern Ireland Department of Finance guidance describes the same split: a configuration manager oversees the process, while a project or programme office supports monitoring, control and record-keeping. On smaller projects, one project coordinator often covers the configuration manager and librarian roles. See the [project management office (PMO)](https://neuralprojectinstitute.com/project-management/project-management-office-pmo/) guide for how support functions are organised.
+
+### Configuration management in PRINCE2
+[PRINCE2](https://neuralprojectinstitute.com/project-management/prince2/) treats configuration management as part of controlling change. In PRINCE2 7, the issue management approach (one of the method's baseline management products) sets out how products are identified and controlled, including status accounting and verification, and the product register, part of the project log, identifies the products the project will deliver and records their acceptance. The method's issue and change control procedure handles the decisions, with a change authority and optional change budget delegated by the project board.
+We based this summary on training-provider summaries of the 7th edition rather than the official manual, so check the manual's wording if you are preparing for a PRINCE2 exam. Earlier editions used separate configuration item records and a product status account; you may still meet those terms in organisations that adopted PRINCE2 before 2023.
+
+### Configuration management in Agile and DevOps
+The 2020 Scrum Guide does not mention configuration management, and Agile teams rarely run a separate CM function. The activities still happen; they are built into engineering practice:
+- **Identification and control** happen in the version control system: every change is a commit, merged through peer review, and releases are tagged.
+- **Status accounting** comes from the repository, the pipeline and the backlog tool, which together show what is in each build and which backlog items it delivers.
+- **Verification** is largely automated. Each build is tested in the pipeline, and infrastructure defined as code can be compared with what is actually running. The [Definition of Done](https://neuralprojectinstitute.com/project-management/agile/definition-of-done/) often includes CM criteria such as "merged to main, tagged, release notes updated".
+[Continuous delivery](https://neuralprojectinstitute.com/project-management/kanban/continuous-delivery/) depends on this discipline: a team can release on demand only if every deployable version is identified and reproducible. Formal CM remains necessary where the product is regulated, where hardware and software must stay in step, or where a contract requires configuration audits. The [DevOps](https://neuralprojectinstitute.com/project-management/kanban/devops/) guide covers the practices in more depth.
+
+### Scaling configuration management to the project
+Too little control causes the failures described above; too much creates a register nobody keeps up to date. Match the effort to the consequences of getting a version wrong.
+| Project type | Typical CI scope | Practical setup |
+| --- | --- | --- |
+| Small internal project | Charter, plan, requirements, key deliverables | Controlled document library with version history; a simple register built from the [project deliverables template](https://neuralprojectinstitute.com/templates/project-deliverables-template/) with version and location columns added |
+| IT or software project | Requirements, designs, code, environments, test assets, release notes | Version control and pipeline for code; document management for specifications; release baselines audited before go-live |
+| Construction or engineering project | Drawings, specifications, models, submittals, as-built records | Document control system with revision letters and transmittals; formal design and as-built baselines; see [construction project management](https://neuralprojectinstitute.com/project-management/industries/construction-project-management/) |
+| Regulated or safety-critical project | All design, verification and support information | Written CM plan, CCB, formal FCA and PCA, full traceability; follow sector standards such as ISO 10007 or SAE EIA-649 |
+Requirements traceability is often the first configuration control a project needs. The [business requirements document template](https://neuralprojectinstitute.com/templates/business-requirements-document-template/) gives every requirement an ID and a source, which is the starting point for the trace in the worked example.
+
+### Common configuration management mistakes
+- **Controlling everything.** Putting every meeting note under formal control buries the items that matter. Select CIs by dependency, approval and support needs.
+- **Identifying items but not their relationships.** Without relationships, impact analysis relies on memory, and changes miss affected items.
+- **Letting tools replace the process.** A repository with version history does not show which version was approved or deployed unless the team records it.
+- **Hotfixes outside the process.** Emergency fixes are sometimes necessary, but they must be recorded and assessed retrospectively, as the interface hotfix in the worked example shows.
+- **Auditing only at the end.** A single audit at handover finds problems when they are most expensive to fix. Audit at each baseline and release.
+- **Not planning the handover of records.** Operations teams and clients need the final configuration records. Agree their format and destination before closure.
+Read [project quality management](https://neuralprojectinstitute.com/project-management/project-quality-management/) for how configuration audits fit into quality control and assurance.
 
 ### Free templates for this topic
 Change Request Template
@@ -2444,43 +2564,40 @@ Beginner · Advanced · Expert
 ### Frequently asked questions
 
 **Q: What is configuration management in project management?**
-The process of identifying, controlling, recording and verifying the versions of a project's products and documents.
+It is the discipline of identifying a project's products and documents as configuration items, controlling changes to them, recording their versions and status, and checking before handover that what is delivered is what was approved.
 
-**Q: What is a configuration item in configuration management?**
-Any component, document or product placed under configuration control, such as a specification, drawing or software module.
+**Q: What is a configuration item?**
+Any product, component or document placed under configuration control, such as a specification, drawing, software module, test plan or server build. Each has a unique identifier, a version and a record of its relationships.
 
-**Q: What are the four activities of configuration management?**
-Identification, control, status accounting, and verification and audit.
+**Q: What are the activities of configuration management?**
+Planning, identification, control (change control), status accounting, and verification and audit. Some sources list four, treating planning as a preliminary step.
 
 **Q: What is the difference between configuration management and change control?**
-Change control decides whether to make a change; configuration management tracks versions and ensures the approved change is applied and recorded correctly.
-
-**Q: What is a configuration baseline in configuration management?**
-An agreed, recorded set of configuration item versions used as a reference point for further work.
-
-**Q: What is status accounting in configuration management?**
-Recording and reporting the current and past status of configuration items and changes to them.
-
-**Q: What is a configuration audit in configuration management?**
-A check that configuration items and records match each other and that the product matches its approved baseline.
+Change control decides whether a proposed change should be made. Configuration management identifies every item the change affects, controls their new versions, and verifies that the approved change was applied consistently.
 
 **Q: Is version control the same as configuration management?**
-Version control is one part of it. Configuration management also covers identification, relationships, status reporting and audits.
+No. Version control is a tool-supported part of configuration control. Configuration management also selects which items to control, records relationships, reports status and audits the product against its records.
 
-**Q: Who is responsible for configuration management?**
-The project manager is accountable, but on larger projects a configuration manager or project support office often runs it.
+**Q: What is a configuration audit?**
+A check that configuration items and their records agree and that the product matches its approved baseline. A functional configuration audit checks performance against requirements; a physical configuration audit checks the as-built item against its documentation.
 
-**Q: Does PRINCE2 include configuration management?**
-Yes. PRINCE2 includes configuration management as part of how it handles change and issues.
+**Q: What is configuration status accounting?**
+The recording and reporting of configuration information: current versions, items under change, the status of change requests, and the contents of each release.
 
-**Q: Is configuration management only for software?**
-No. It is used in engineering, construction, defence and many other fields wherever versions of designs and products must be controlled.
+**Q: Who is responsible for configuration management on a project?**
+The project manager is accountable. Day-to-day work is usually done by a configuration manager, librarian or project support office, with item owners updating their own items through the agreed process.
+
+**Q: Which standard covers configuration management?**
+ISO 10007:2017 gives guidance on configuration management in quality management. SAE EIA-649 is widely used in defence and aerospace, and PMI publishes a Practice Standard for Project Configuration Management.
+
+**Q: Is configuration management only for software projects?**
+No. It is used wherever versions of designs, documents or products must be controlled, including defence, aerospace, construction, manufacturing and other regulated industries.
 
 ### Related guides
 Change Control in Project Management: Process and Template
 How the change control process works, from change request to impact analysis and approval, with a change request template, change log, worked example and tips.
 What Is a Project Baseline? Scope, Schedule and Cost
-What a project baseline is, the scope, schedule and cost baselines, how to set and re-baseline, and how baselines are used to measure performance.
+What a project baseline is, the scope, schedule and cost baselines, how reserves fit, how to set and re-baseline, with a worked example and BEI check.
 Project Integration Management: Processes and Examples
 Project integration management explained: the 7 PMBOK processes, inputs and outputs, integrated change control steps, worked examples and Agile tips.
 Project Closure: Steps, Checklist and Report Example
@@ -14320,40 +14437,184 @@ What is project management? A clear definition, the 5 phases, the triple constra
 
 URL: https://neuralprojectinstitute.com/project-management/project-baseline/
 Section: Project management guides
-Summary: What a project baseline is, the scope, schedule and cost baselines, how to set and re-baseline, and how baselines are used to measure performance.
+Summary: What a project baseline is, the scope, schedule and cost baselines, how reserves fit, how to set and re-baseline, with a worked example and BEI check.
 
 
 ## What Is a Project Baseline? Scope, Schedule and Cost
-A baseline is the approved version of a plan, frozen so that actual performance can be compared against it. Projects usually have three: scope, schedule and cost.
+A project baseline is the approved version of a project's scope, schedule or cost plan, fixed so that actual performance can be measured against it and changed only through formal change control. Most predictive projects keep three baselines (scope, schedule and cost), and together they form the performance measurement baseline used in earned value management. This guide explains what goes into each baseline, how reserves relate to the cost baseline, how to set one, and when re-baselining is legitimate, using a worked example with every figure calculated.
 - Published 21 September 2026
-- 3 min read
+- Last updated 30 November 2026
+- 19 min read
 
 ### Key takeaways
-- Baselines are approved plans used to measure performance.
-- Projects have scope, schedule and cost baselines.
-- Change them only through change control.
+- A baseline is an approved reference point, not the current plan or the latest forecast. The plan and forecast move every reporting period; the baseline moves only when a change is approved.
+- Scope, schedule and cost baselines together make up the performance measurement baseline (PMB). Contingency reserve sits inside the cost baseline; management reserve sits outside it, in the wider project budget.
+- Set a baseline only when the plan is complete enough to measure against: scope decomposed into work packages, a logic-driven schedule, estimates with reserves, and sponsor approval.
+- An approved change updates the baseline for future work. It should not erase the variance already earned, because that variance is evidence of how the project has performed.
+- Re-baselining to make variances disappear destroys the record the baseline exists to keep. Keep every version, record why it changed and who approved it.
 
-### The three baselines
-| Baseline | Contents |
+### What is a project baseline?
+A **project baseline** is the approved version of a project plan component (scope, schedule or cost) that is saved as a fixed reference, used as the basis for comparing actual results, and changed only through formal change control. It answers the question "compared with what?" whenever someone reports that a project is late or over budget.
+The PMI Lexicon of Project Management Terms (version 4.0, 2024) defines a baseline as "the approved version of a work product that can be changed using formal change control procedures and is used as the basis for comparison to actual results". Three parts of that definition matter in practice:
+- **Approved.** A draft schedule saved in a tool is not a baseline until the person with authority (usually the sponsor, sometimes a project board or client) has accepted it.
+- **Changed only through change control.** The baseline does not drift as the team updates the plan. Any change to it is a recorded decision, normally through the [change control](https://neuralprojectinstitute.com/project-management/change-control/) process.
+- **Used for comparison.** The baseline is a measuring stick. [Schedule variance](https://neuralprojectinstitute.com/project-management/schedule-variance/), [cost variance](https://neuralprojectinstitute.com/project-management/cost-variance/) and every earned value index depend on it, so a weak baseline produces misleading numbers however carefully progress is recorded.
+A baseline is not a promise that nothing will change, and it is not the same as the project management plan. It is the subset of the plan that the organisation has agreed to measure against. The wider [project management plan](https://neuralprojectinstitute.com/project-management/project-management-plan/) also contains subsidiary plans (risk, quality, communications and so on) that explain how the project will be run.
+
+### The scope, schedule and cost baselines
+Predictive projects normally keep three baselines. Each one controls a different question about performance.
+| Baseline | Typical contents | Question it answers | Main measures |
+| --- | --- | --- | --- |
+| Scope baseline | Approved scope statement, [work breakdown structure](https://neuralprojectinstitute.com/project-management/work-breakdown-structure/) (WBS) and WBS dictionary | Are we delivering the agreed work, and only the agreed work? | Deliverable acceptance, unapproved additions ([scope creep](https://neuralprojectinstitute.com/project-management/scope-creep/)) |
+| Schedule baseline | Approved start and finish dates for activities and milestones, from a logic-linked schedule model | Are we finishing work when we said we would? | Baseline vs forecast dates, schedule variance, SPI, baseline execution index |
+| Cost baseline | Approved time-phased budget for the work, including contingency reserve, excluding management reserve | Are we spending what we planned for the work done? | Cost variance, CPI, estimate at completion |
+The scope components listed above (scope statement, WBS and WBS dictionary) come from the PMBOK Guide 6th edition. The 2024 PMI Lexicon uses a broader wording, "the approved version of formal scope documents", which also fits projects whose scope is described in other forms, such as a product specification or contract statement of work.
+
+#### The performance measurement baseline
+The PMI Lexicon defines the **performance measurement baseline (PMB)** as the "integrated scope, schedule, and cost baselines used for comparison to manage, measure, and control project execution". Integration is the point: every work package has an agreed scope, a planned time window and a budget, so earned value can compare the value of work done (EV) with the value of work planned (PV) and the cost incurred (AC). The [earned value management](https://neuralprojectinstitute.com/project-management/earned-value-management/) guide covers those formulas in full.
+Formal earned value management systems used on US government contracts define the PMB slightly differently. The US Department of Defense EVM glossary describes it as a time-phased, resourced plan made up of all distributed budget plus undistributed budget, with management reserve held outside it. The idea is the same; the vocabulary is more detailed because contracts need it.
+
+### Baseline, current plan, forecast and target compared
+Baseline reports often mislead because these four terms are confused. A schedule tool typically shows several of them side by side.
+| Term | What it is | How often it changes | Who changes it |
+| --- | --- | --- | --- |
+| Baseline | Approved reference plan used to measure performance | Only when a change is approved | Change authority (sponsor, board or delegated PM) |
+| Current plan (working schedule) | The latest version of how the team intends to do the remaining work | Every update cycle, often weekly | Project manager and team |
+| Forecast | The expected outcome if current performance and plans continue, such as a forecast finish date or [estimate at completion](https://neuralprojectinstitute.com/project-management/estimate-at-completion/) | Every reporting period | Project manager, using actuals and estimates to complete |
+| Target or constraint | A date or amount imposed from outside, such as a contract completion date or funding cap | Rarely; set by the business or contract | Sponsor, client or contract |
+A healthy project shows all four. If the forecast finish date is later than the baseline finish, the project is predicted to finish late. If the baseline itself is later than the contract target, the plan never met the constraint, which is a governance problem rather than a performance one. Reporting only the current plan hides both conditions.
+
+### How reserves relate to the cost baseline
+Reserves are a frequent source of cost baseline errors. The PMI Lexicon distinguishes two kinds:
+- **Contingency reserve** is "time or money allocated in the schedule or cost baseline for known risks with active response strategies". Because it is inside the baseline, the project manager can normally use it within agreed rules without changing the baseline total.
+- **Management reserve** is "time or money that management sets aside in addition to the schedule or cost baseline" for unforeseen work within scope. It sits outside the baseline, so releasing it increases the cost baseline and needs an approved change.
+The layers stack up as follows: work package estimates plus contingency reserve make the cost baseline, and the cost baseline plus management reserve makes the project budget. The [project budget](https://neuralprojectinstitute.com/project-management/project-budget/) guide shows how each layer is built and who controls it.
+One practical decision is often left unstated: whether contingency is time-phased into the planned value curve. Some organisations phase it with the risky work packages, so budget at completion equals the full cost baseline. Others hold it as an unassigned line and move it into a work package only when a risk occurs, so the PV curve covers the planned work alone. Either convention works if it is written into the [cost management plan](https://neuralprojectinstitute.com/project-management/cost-management-plan/) and applied consistently; switching mid-project distorts every index.
+Tip
+Management reserve can be time as well as money. A schedule buffer held by the sponsor outside the baseline finish date behaves in the same way: using it moves the baseline and needs approval.
+
+### How to set a project baseline
+Baselining too early produces a measuring stick nobody believes; baselining too late leaves the first months of work unmeasured. These steps, with their entry criteria, keep the timing honest.
+1. **Confirm the scope is decomposed.** Every deliverable should trace to a work package with an owner and acceptance criteria. Gaps in the WBS become unbudgeted work later.
+2. **Build a logic-driven schedule.** Link activities with dependencies, estimate durations, and identify the [critical path](https://neuralprojectinstitute.com/project-management/critical-path-method/). A schedule with hard-coded dates and no logic cannot show the effect of a slip. The [project scheduling](https://neuralprojectinstitute.com/project-management/project-scheduling/) guide covers the method.
+3. **Estimate costs and time-phase them.** Use the method that suits the information available (see [cost estimation](https://neuralprojectinstitute.com/project-management/cost-estimation/)), then spread each work package's budget across the periods in which the work is scheduled.
+4. **Size reserves from the risk register.** Base contingency on identified risks in the [risk register](https://neuralprojectinstitute.com/project-management/risk-register/), for example by expected value, and agree the management reserve with the sponsor.
+5. **Check the plan against constraints.** Compare the baseline finish date and budget with contract dates and funding limits. Resolve conflicts now, before they become variances.
+6. **Obtain formal approval.** Record who approved the baseline, on what date, and which version of each document it covers.
+7. **Save and freeze it in the tools.** Save the baseline in the scheduling tool, store the approved scope and cost documents under [configuration management](https://neuralprojectinstitute.com/project-management/configuration-management/), and label everything with the same version number.
+8. **Communicate the baseline and the change rules.** The team and stakeholders need to know what was approved and how to request a change to it.
+A [project schedule template](https://neuralprojectinstitute.com/templates/project-schedule-template/) and [project cost estimate template](https://neuralprojectinstitute.com/templates/project-cost-estimate-template/) cover the planning inputs; neither replaces saving the baseline in your scheduling tool, which keeps baseline and current dates side by side.
+
+### Worked example: baselining a repairs system replacement
+This is an illustrative, hypothetical project. A housing association is replacing its repairs management system over six months, January to June 2027. Amounts are in thousands of pounds (£k).
+
+#### Step 1: build the cost baseline
+The team decomposes the work into five work packages and time-phases each budget by month:
+| Work package | Jan | Feb | Mar | Apr | May | Jun | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| WP1 Requirements and design | 25 | 15 |  |  |  |  | 40 |
+| WP2 Configuration and integration |  | 20 | 40 | 40 | 20 |  | 120 |
+| WP3 Data migration |  |  | 15 | 20 | 15 |  | 50 |
+| WP4 Testing |  |  |  | 10 | 25 | 10 | 45 |
+| WP5 Training and go-live |  |  |  |  | 10 | 25 | 35 |
+| Planned value in month | 25 | 35 | 55 | 70 | 70 | 35 | 290 |
+| Cumulative planned value | 25 | 60 | 115 | 185 | 255 | 290 |  |
+Contingency is sized from two risks in the register using expected value, EMV = P × I, where P is the probability (a value from 0 to 1) and I is the cost impact in £k:
+- Integration with the contractors' scheduling system takes longer than planned: P = 0.40, I = £50k, so EMV = 0.40 × 50 = £20k.
+- Legacy data quality is worse than assumed: P = 0.25, I = £40k, so EMV = 0.25 × 40 = £10k.
+Contingency reserve = 20 + 10 = **£30k**. Cost baseline = 290 + 30 = **£320k**. The sponsor's policy sets management reserve at 5% of the cost baseline: 0.05 × 320 = **£16k**. Project budget = 320 + 16 = **£336k**.
+In this example contingency is held as a project-level line and not phased into planned value, so the PV curve totals £290k. Expected value is a reasonable sizing method for a portfolio of independent risks, but it does not cover the full impact if one large risk occurs (the integration risk alone could cost £50k against £30k of contingency). Organisations that want more cover size contingency at a higher confidence level, for example from a Monte Carlo analysis. Management reserve is not a top-up for identified risks; it is for unforeseen work.
+
+#### Step 2: fix the schedule baseline
+| Milestone | Baseline date (v1.0) |
 | --- | --- |
-| Scope baseline | Scope statement, WBS and WBS dictionary |
-| Schedule baseline | Approved start and finish dates for activities and milestones |
-| Cost baseline | Time-phased budget, excluding management reserve |
-Together they form the performance measurement baseline, used for [earned value management](https://neuralprojectinstitute.com/project-management/earned-value-management/).
+| Project start | Monday 4 January 2027 |
+| Design approved | Friday 12 February 2027 |
+| Integration complete | Friday 14 May 2027 |
+| User acceptance testing complete | Friday 11 June 2027 |
+| Go-live | Friday 25 June 2027 |
+The sponsor approves baseline v1.0 (scope, schedule and cost) on 23 December 2026, and the project manager saves it in the scheduling tool.
 
-### Setting a baseline
-1. Complete planning and get the plan approved.
-2. Save the baseline in your scheduling tool.
-3. Communicate it to the team and stakeholders.
+#### Step 3: measure against the baseline at the end of March
+At the status date, Wednesday 31 March 2027, the cumulative baseline planned value is PV = £115k. The team has earned EV = £106k of work and incurred actual cost AC = £121k.
+| Measure | Formula | Substitution | Result |
+| --- | --- | --- | --- |
+| Schedule variance (SV) | EV − PV | 106 − 115 | −£9k |
+| Cost variance (CV) | EV − AC | 106 − 121 | −£15k |
+| Schedule performance index (SPI) | EV ÷ PV | 106 ÷ 115 | 0.92 |
+| Cost performance index (CPI) | EV ÷ AC | 106 ÷ 121 | 0.88 |
+| SV% | SV ÷ PV × 100 | −9 ÷ 115 × 100 | −7.8% |
+| CV% | CV ÷ EV × 100 | −15 ÷ 106 × 100 | −14.2% |
+By the end of March the team had earned about £0.92 of planned value for every £1 scheduled, and £0.88 of earned value for every £1 spent. With a reporting threshold of ±10% (an assumption for this example), the cost variance breaches the threshold and the schedule variance does not. The project manager should analyse the cost variance by work package, decide on corrective action, and update the forecast. None of these measures would exist without a fixed baseline.
 
-### Using the baseline
-- Compare actual progress with baseline dates.
-- Calculate schedule and cost variance; see [schedule variance](https://neuralprojectinstitute.com/project-management/schedule-variance/) and [cost variance](https://neuralprojectinstitute.com/project-management/cost-variance/).
-- Show baseline bars on Gantt charts.
-- Plot planned vs actual on an [S-curve](https://neuralprojectinstitute.com/project-management/s-curve/).
+#### Step 4: check schedule baseline execution
+Earned value aggregates money; it does not show whether the tasks due to finish actually finished. The **baseline execution index (BEI)**, defined in the US Department of Defense EVM glossary, fills that gap:
+BEI = number of baseline tasks with an actual finish date ÷ number of baseline tasks scheduled to finish on or before the status date. The numerator counts every completed baseline task, including any finished ahead of a baseline date after the status date, so early work can offset late work. Milestones and level-of-effort tasks are usually excluded; the result is a ratio with no unit.
+In the repairs system schedule, 24 baseline tasks were due to finish by 31 March and 21 of them have actual finish dates; no task baselined to finish after 31 March has finished early. BEI = 21 ÷ 24 = **0.875**. A value of 1.0 means tasks are completing at the baselined rate. Schedule assessment tools often flag values below 0.95; Elecosoft Powerproject, for example, suggests 1.00 as its pass boundary and 0.95 as its fail boundary. Here BEI agrees with the SPI of 0.92 that work is falling behind, and the three overdue tasks tell the project manager exactly where to look.
 
-### Re-baselining
-Change the baseline only through formal [change control](https://neuralprojectinstitute.com/project-management/change-control/), for example after a major approved scope change. Keep earlier baselines so the history remains visible.
+### Changing a baseline: approved changes, replanning and re-baselining
+A baseline is fixed, not frozen forever. What matters is why it changes and whether the change is recorded.
+
+#### Changes that legitimately update the baseline
+- **An approved change to scope**, such as a new deliverable. Update the scope, schedule and cost baselines together so they stay integrated.
+- **Release of management reserve** for unforeseen in-scope work. The released amount moves into the cost baseline.
+- **A formal re-baseline** when the existing baseline no longer supports meaningful measurement (see below).
+Some events should **not** change the baseline: a cost overrun, a slipped task, a late supplier, or using contingency reserve for an identified risk. These are performance or risk events. They belong in the forecast, the variance analysis and the contingency log.
+
+#### Replanning versus re-baselining
+The US Department of Defense EVM glossary separates **internal replanning**, which reorganises remaining work within the authorised scope, budget and contract dates, from **formal reprogramming**, a comprehensive replan whose budget or schedule exceeds the contract. Formal reprogramming produces an **over target baseline (OTB)**, described as "a new baseline for management when the original objectives cannot be met", and/or an **over target schedule (OTS)**, a schedule baseline extending beyond contract dates.
+The US Government Accountability Office (GAO) Cost Estimating and Assessment Guide states that an over target baseline or schedule "should rarely be necessary" and that an OTB "normally eliminates historical variances". It also notes that repeated requests suggest severe underlying management problems. The same logic applies outside government work: replan freely within the baseline; re-baseline rarely, formally and visibly.
+
+#### What a quiet re-baseline does to the numbers
+Suppose that, instead of reporting the March position, someone resets the repairs system baseline so that the planned value to date and the budgeted value of the completed work both equal the actual cost to date (PV = EV = AC = £121k).
+| Measure at 31 March | Against baseline v1.0 | After a quiet re-baseline |
+| --- | --- | --- |
+| SV | −£9k | £0k |
+| CV | −£15k | £0k |
+| SPI | 0.92 | 1.00 |
+| CPI | 0.88 | 1.00 |
+The project's performance has not changed; only the record of it has. The sponsor loses the early warning, and every future index starts from a figure that hides £15k of overspend. If a re-baseline is genuinely needed, approve it formally, keep the previous version, and report cumulative variance against the original baseline alongside the new one.
+
+#### Keeping a baseline log
+Continuing the example, three events occur after the March review:
+- Change request CR-07, adding a mobile app for repair operatives, is approved on 6 April: +£24k (phased into April to July) and +2 weeks to go-live.
+- In April part of the legacy data quality risk occurs: extra cleansing work costs £10k, and the project manager transfers £10k of contingency into WP3. The cost baseline total does not change.
+- In May an unforeseen incompatibility with the association's single sign-on platform, not in the risk register but within scope, needs £8k. The sponsor releases it from management reserve.
+| Version | Date | Reason | Cost baseline | Contingency | Management reserve | Project budget | Go-live |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| v1.0 | 23 Dec 2026 | Initial approval | £320k | £30k | £16k | £336k | 25 Jun 2027 |
+| v1.1 | 6 Apr 2027 | CR-07 approved | £344k | £30k | £16k | £360k | 9 Jul 2027 |
+| (no new version) | Apr 2027 | Contingency transfer to WP3 | £344k | £20k | £16k | £360k | 9 Jul 2027 |
+| v1.2 | May 2027 | Management reserve release | £352k | £20k | £8k | £360k | 9 Jul 2027 |
+Check the arithmetic in each row: 320 + 24 = 344; 344 + 8 = 352; 16 − 8 = 8; and 352 + 8 = 360, so releasing management reserve moves money into the baseline without changing the overall project budget. The March variances remain on record against v1.0, because CR-07 affects only future work. The change log in the [change request template](https://neuralprojectinstitute.com/templates/change-request-template/) captures each decision; the baseline log adds the resulting totals and version numbers.
+See [cost control](https://neuralprojectinstitute.com/project-management/cost-control/) for how to analyse the variances that remain after a baseline change.
+
+### Baselines in Agile and hybrid projects
+Scrum and other Agile approaches do not use a scope, schedule and cost baseline in the predictive sense, and the 2020 Scrum Guide does not mention baselines. Scope is expected to evolve through the Product Backlog, so fixing a detailed scope baseline months in advance would work against the approach.
+Many organisations still need something to measure against, especially for funding and contracts. Common equivalents are:
+- **A fixed budget and timebox with flexible scope**, often expressed as team cost per Sprint multiplied by the number of Sprints.
+- **A release plan** that records the scope expected in a release, measured with a burn-up chart whose scope line shows each change. See [Agile release planning](https://neuralprojectinstitute.com/project-management/agile/agile-release-planning/).
+- **Milestone or product goal dates** agreed with stakeholders, with the content inside them reprioritised by the Product Owner.
+Hybrid projects often baseline the predictive parts (procurement, infrastructure, regulatory milestones) and manage the software scope through a backlog. The key is to state which parts are baselined, so nobody reads a backlog change as a baseline breach.
+
+### Baselines in PRINCE2
+[PRINCE2](https://neuralprojectinstitute.com/project-management/prince2/) uses "baseline" more broadly than PMI. Knowledge Train's summary of the PRINCE2 7th edition glossary defines a baseline as "the reference points against which an entity is monitored and managed", and groups 16 of its management products as **baseline management products**: documents that define aspects of the project and, once approved, are subject to change control. They include the business case, plans, product descriptions and the issue management approach, which describes how changes to the project baseline will be controlled.
+In practice this means a PRINCE2 project baselines its plans and product descriptions as well as its time and cost targets, and uses tolerances set by the project board to decide when a forecast deviation must be escalated. We relied on a training provider's summary for the 7th edition wording; check the official PRINCE2 manual for exam use.
+
+### Baselines in scheduling tools
+Scheduling tools store baseline dates, durations, work and cost alongside the current plan and show the difference as a variance field or a second bar on the [Gantt chart](https://neuralprojectinstitute.com/project-management/gantt-chart/). Microsoft's support documentation for Project Online and Project Server states that you can save up to 11 baseline data sets, including the unnumbered Baseline, which lets you keep v1.0 and later versions in the same file.
+Among the tools we review, Wrike includes baselines from its Team plan, ClickUp offers them on paid plans, Microsoft Planner includes them on Planner and Project Plan 3, and monday.com's Gantt feature page lists them. Basecamp, Trello and Notion do not offer baselines natively, and Jira has no built-in baseline tracking. Whatever the tool, set a naming convention so that a saved baseline is always traceable to the approval that created it.
+Read [Gantt chart software](https://neuralprojectinstitute.com/project-management/gantt-chart-software/) for a fuller comparison of scheduling features.
+
+### Common project baseline mistakes
+- **Baselining an unfinished plan.** A schedule without logic, or a budget without risk-based contingency, creates variances that reflect planning gaps rather than performance.
+- **Re-baselining to clear variances.** It removes the evidence of what went wrong. Record the original variance and report against both versions.
+- **Updating one baseline but not the others.** Adding scope without adding budget and time breaks the integration that earned value relies on.
+- **Treating contingency drawdown as a baseline change.** Contingency is already inside the cost baseline; using it changes the contingency balance, not the total.
+- **Releasing management reserve without approval.** Because it sits outside the baseline, using it needs a recorded decision by whoever holds it, usually the sponsor.
+- **Ignoring task-level execution.** A healthy SPI can hide many late tasks offset by early ones. Check BEI and the critical path, not just the aggregate index.
+- **Losing the history.** Overwriting the baseline in the tool, rather than saving a new version, makes later lessons learned impossible to reconstruct.
+See [project forecasting](https://neuralprojectinstitute.com/project-management/project-forecasting/) for how to turn variances against the baseline into a credible finish date and final cost.
 
 ### Free templates for this topic
 Change Request Template
@@ -14370,34 +14631,34 @@ Beginner · Advanced · Expert
 ### Frequently asked questions
 
 **Q: What is a baseline in project management?**
-The approved version of the scope, schedule or cost plan used to measure performance.
+A baseline is the approved version of a project's scope, schedule or cost plan that is used as the reference for measuring performance and can only be changed through formal change control.
 
-**Q: Why is a project baseline important?**
-Without it you cannot measure variance or progress objectively.
+**Q: What are the three project baselines?**
+The scope baseline (scope statement, WBS and WBS dictionary), the schedule baseline (approved activity and milestone dates) and the cost baseline (approved time-phased budget including contingency reserve but excluding management reserve). Together they form the performance measurement baseline.
 
-**Q: When is the project baseline set?**
-At the end of planning, once the plan is approved.
+**Q: When should a project baseline be set?**
+At the end of planning, once scope is decomposed into work packages, the schedule is logic-linked, costs are time-phased with reserves, and the sponsor has approved the plan. On phased projects, each phase or stage may be baselined when it is planned in detail.
 
-**Q: What does re-baselining mean for a project baseline?**
-Formally changing the project baseline after an approved change.
+**Q: Is management reserve part of the cost baseline?**
+No. Management reserve sits outside the cost baseline but inside the project budget. When it is released for unforeseen in-scope work, the released amount is added to the cost baseline through an approved change.
 
-**Q: Should you change the project baseline often?**
-No. Frequent re-baselining hides performance problems.
+**Q: What is the difference between a baseline and a forecast?**
+The baseline is the approved plan you measure against and changes only through change control. The forecast is your current prediction of the finish date or final cost and changes every reporting period.
 
-**Q: How does the performance measurement baseline relate to the project baseline?**
-It is the integrated scope, schedule and cost baselines, the part of the project baseline used to measure performance.
+**Q: What is re-baselining?**
+Re-baselining is formally replacing the current baseline with a new approved version, usually because the old one no longer supports meaningful measurement. It should be rare, approved and documented, with the previous version kept for reference.
 
-**Q: Is management reserve part of the project baseline?**
-No. It sits outside the cost baseline, in the overall budget.
+**Q: Does an approved change request erase earlier variances?**
+It should not. An approved change normally adjusts the baseline for future work only. Variances already incurred stay on record so stakeholders can see how the project performed before the change.
 
-**Q: How is a project baseline shown on a Gantt chart?**
-As a second, usually grey, bar beneath each task.
+**Q: What is the baseline execution index?**
+BEI is the number of baseline tasks completed divided by the number of baseline tasks scheduled to finish by the status date. A value below 1.0 means tasks are finishing more slowly than the baseline planned.
 
-**Q: Do Agile projects use a project baseline?**
-Not in the classic sense; release plans and burnup charts play a similar role.
+**Q: Do Agile projects have baselines?**
+Not in the predictive sense, and the Scrum Guide does not mention them. Agile teams often use a fixed budget and timebox, a release plan or burn-up chart, or agreed goal dates as the reference instead.
 
-**Q: What tools support project baselines?**
-Most scheduling tools such as Wrike, Smartsheet and Microsoft Planner premium plans.
+**Q: How many baselines can Microsoft Project store?**
+Microsoft's support documentation for Project Online and Project Server says you can save up to 11 baseline data sets, including the unnumbered Baseline.
 
 ### Related guides
 Earned Value Management (EVM): Formulas and Worked Example
@@ -18680,7 +18941,7 @@ What a project charter is, why it matters, what to include, a ready-to-use templ
 Work Breakdown Structure (WBS): Examples and How-To
 Learn what a work breakdown structure (WBS) is, the 100% rule, levels and work packages, with examples, a WBS dictionary and step-by-step instructions.
 What Is a Project Baseline? Scope, Schedule and Cost
-What a project baseline is, the scope, schedule and cost baselines, how to set and re-baseline, and how baselines are used to measure performance.
+What a project baseline is, the scope, schedule and cost baselines, how reserves fit, how to set and re-baseline, with a worked example and BEI check.
 Project Scheduling: Steps, Techniques and Example
 Learn project scheduling step by step: what a schedule includes, techniques such as CPM and PERT, a worked example, tools and common mistakes.
 
@@ -65877,7 +66138,7 @@ Manufacturing project management explained: NPI and APQP phases, line installati
 Technical Project Manager: Role, Skills and Career Path
 What a technical project manager does, how the role differs from IT PMs and tech leads, the skills and certifications you need, and how to become one.
 Configuration Management in Project Management Explained
-What configuration management is, its four core activities, items and baselines, a configuration register template, and how it links to change control.
+Configuration management explained: configuration items, the five activities, audits, baselines, how it differs from change control, with a worked example.
 
 
 ---
