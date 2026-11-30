@@ -1,0 +1,38 @@
+{
+  "Wrike": {
+    "lead": "Wrike fills the planning gaps behind most of this page's reasons: the Team plan adds interactive Gantt charts with all four dependency types, critical path and baselines, and Wrike adds workload views, time tracking and cross-project portfolio views, while board view stays available on every plan, including Free. Our review scores it 10/10 for planning and resource management against Trello's 4/10. The cost is a steeper learning curve (7/10 for ease of use against Trello's 10/10), and Team is limited to 15 users, so larger teams start on Business at $25 per user/month billed annually.",
+    "best_for": "Teams that have outgrown boards and now run several projects with shared people, dependencies and portfolio reporting."
+  },
+  "monday.com": {
+    "lead": "monday.com keeps much of Trello's visual ease, with a 9/10 ease-of-use score, while answering the views, dependency and clutter reasons: boards switch between table, Kanban, timeline, Gantt and calendar views, a dependency column links items, and Standard ($12 per seat/month, billed annually) adds timeline and Gantt with dashboards that combine up to five boards. A built-in Trello importer shortens the move. Its Free plan is smaller than Trello's, at two seats and three boards, paid seats come in buckets with a three-seat minimum, and time tracking and workload need Pro at $19.",
+    "best_for": "Trello teams that want to stay visual and easy but need timelines, Gantt charts, cross-board dashboards and stronger automation."
+  },
+  "Asana": {
+    "lead": "Asana adds the structure behind the dependency and Premium-views reasons: timeline and Gantt views with dependencies, forms, unlimited automations and reporting dashboards come with Starter at $10.99 per user/month (billed annually), and portfolios, goals and workload with Advanced at $24.99. It stays easy to learn, scoring 9/10 for ease of use. The free Personal plan, however, is limited to two seats against Trello's 10 collaborators, and Asana's app directory lists only a third-party tool for importing Trello boards.",
+    "best_for": "Teams coordinating projects across several departments that need dependencies, goals and portfolios without a steep learning curve."
+  },
+  "ClickUp": {
+    "lead": "ClickUp answers the Free-plan cap directly, because Free Forever has no member limit, and Unlimited, at $7 per user/month billed annually, adds unlimited Gantt charts, custom fields, native time tracking, Goals and Portfolios and resource management, many of the gaps Trello teams fill with Power-Ups. A direct Trello importer is included. The trade-off is complexity: ClickUp scores 7/10 for ease of use against Trello's 10/10, and Free Forever's 60MB storage limit means most working teams soon need a paid plan.",
+    "best_for": "Growing teams that want to replace Trello and its Power-Ups with one low-cost workspace and will invest time in the setup."
+  },
+  "Notion": {
+    "lead": "Notion answers the cluttered-board reason by putting the documents behind each card in the same workspace: any database can be shown as a board, table, timeline or calendar, and tasks can be marked as blocking one another. Plus costs $10 per member/month on yearly billing, against Trello Standard's $5. It does not answer the resource and portfolio reasons, since there is no native time tracking, workload view or portfolio reporting, and the team designs the project structure itself.",
+    "best_for": "Small product, content and start-up teams whose Trello cards point to documents stored somewhere else."
+  },
+  "Smartsheet": {
+    "lead": "Smartsheet answers the dependency and reporting reasons: Gantt charts with task dependencies and critical path are on every plan, rows can be shown as cards in a board view, and reports roll up rows across many sheets. Pro costs $9 per member/month billed yearly, and Business ($19, three-member minimum) adds workload tracking and unlimited automations. It has no free plan, Pro is capped at 10 members and 250 automations a month, and the grid-first interface is less visual than the boards Trello teams are used to.",
+    "best_for": "Teams that have outgrown Trello because they need real schedules, roll-up reports and governance, and are comfortable working in spreadsheets."
+  },
+  "Jira": {
+    "lead": "Jira, also from Atlassian, adds what development teams miss in Trello: backlogs, sprints, story points, WIP limits on Kanban boards, configurable workflows and a timeline with basic dependencies on every plan. Its Free plan covers up to 10 users, and Jira Cloud can import directly from Trello. The trade-off is a steep learning curve and real administration effort, reflected in a 6/10 ease-of-use score, and it is a less natural fit for marketing, creative or operations teams.",
+    "best_for": "Software and IT teams that started on Trello boards and now need full Scrum or Kanban tooling."
+  },
+  "Microsoft Planner": {
+    "lead": "Microsoft Planner gives Microsoft 365 organisations Trello-style boards inside Teams and Outlook at no extra cost, and its paid tiers answer the dependency and resource reasons: Plan 1 ($10 per user/month, paid yearly) adds timeline (Gantt) views, dependencies, sprints and a People view of how work is distributed, and Planner and Project Plan 3 ($30) adds baselines, critical path and portfolio creation. Unlike Trello, which has no-code automation on every plan, Planner has no built-in rules engine and relies on Power Automate, and its reporting is basic without Power BI.",
+    "best_for": "Organisations already working in Microsoft 365 and Teams that want boards plus scheduled projects without adding another vendor."
+  },
+  "Basecamp": {
+    "lead": "Basecamp answers the collaborator cap and Power-Up sprawl by keeping message boards, to-dos, a Kanban-style Card Table, schedules, docs and chat on one page per project, with flat pricing: Studio costs $59 per month for unlimited users. Hill Charts show progress, and clients can be invited and shown only what they should see. It does not add planning depth, as there are no task dependencies or real Gantt chart and no resource management, and every plan except Unlimited caps active projects.",
+    "best_for": "Agencies and small businesses whose Trello boards have become a substitute for project and client communication."
+  }
+}

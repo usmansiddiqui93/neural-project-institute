@@ -1,0 +1,38 @@
+{
+  "Wrike": {
+    "lead": "Wrike answers the free-plan, plan-limit and add-on reasons together. Its Free plan includes board and table views, the Team plan ($10 per user/month billed annually, for 2 to 15 users) adds interactive Gantt charts with dependencies, critical path and baselines, and workload charts and built-in proofing cover ground that Smartsheet splits between Business and its Resource Management add-on. It does not shorten the learning curve, as it scores 7/10 for ease of use, the same as Smartsheet, and its advanced resource, budgeting and BI features start on the quote-based Pinnacle plan.",
+    "best_for": "Growing teams and PMOs that want Smartsheet-level planning and enterprise scale, plus proofing, approvals and workload management in one platform."
+  },
+  "monday.com": {
+    "lead": "monday.com is the strongest answer to the grid-first complaint: every board is still a table with typed columns, with formula columns from Pro, but colour-coded statuses and Kanban, timeline and calendar views make it more approachable, and it scores 9/10 for ease of use against Smartsheet's 7/10. It also has a free plan for two seats. Some of its limits echo Smartsheet's, though: Standard ($12 per seat/month, billed annually) caps automation and integration actions at 250 a month each, seats are sold in buckets with a three-seat minimum, and portfolio and resource management are on Enterprise.",
+    "best_for": "Spreadsheet-minded teams that want to keep rows and columns but need an interface that creative and non-technical colleagues will adopt."
+  },
+  "Asana": {
+    "lead": "Asana answers the plan-limit and ease-of-use reasons: Starter, at $10.99 per user/month billed annually, includes timeline and Gantt views, unlimited automations and unlimited free guests, three things Smartsheet holds back until Business, and Asana scores 9/10 for ease of use. Workload, portfolios, goals and approvals arrive on Advanced at $24.99. It is less suited than Smartsheet to formula-heavy trackers and detailed financial tracking, and its Gantt view has no described critical path analysis.",
+    "best_for": "Departments that used Smartsheet mainly to track who is doing what by when, and want simpler cross-team coordination tied to goals."
+  },
+  "ClickUp": {
+    "lead": "ClickUp answers the cost and Agile reasons. Unlimited, at $7 per user/month billed annually, includes unlimited Gantt charts, custom fields, native time tracking and resource management, and Business at $12 adds sprint points and sprint reporting while staying well below Smartsheet Business at $19 per member, and there is a Free Forever plan with unlimited members. The trade-offs are complexity and the lag and bugs users report most often, which matters if large-sheet performance is your reason for leaving, plus less mature portfolio and financial controls than Smartsheet.",
+    "best_for": "Cost-conscious teams, including those running sprints, that want table and Gantt views alongside docs, sprints and time tracking in one tool."
+  },
+  "Microsoft Planner": {
+    "lead": "Microsoft Planner answers the no-free-plan reason for Microsoft 365 organisations, because basic Planner is included with most Microsoft 365 subscriptions. Plan 1 ($10 per user/month, paid yearly) adds timeline (Gantt) views, dependencies, backlogs and sprints, and Planner and Project Plan 3 ($30) adds baselines, critical path and portfolio creation, without separate add-ons for those scheduling features. Spreadsheet-heavy teams should note the limits: premium plans allow only ten custom fields, reporting is basic without Power BI, and automation needs Power Automate.",
+    "best_for": "Organisations that run Smartsheet alongside Excel and Teams and would rather keep project planning inside Microsoft 365."
+  },
+  "Jira": {
+    "lead": "Jira answers Smartsheet's limited Agile tooling: backlogs, sprints, story points, velocity and burndown reports, WIP limits on Kanban boards and deep developer integrations are all mature, and it scores 10/10 for Agile and software teams in our review against Smartsheet's 6/10. The Free plan covers up to 10 users. It is not a like-for-like replacement for spreadsheet-style trackers or business teams, and with a 6/10 ease-of-use score it does not ease the learning curve.",
+    "best_for": "Software and IT teams that have been running sprints in Smartsheet sheets and need native Scrum and Kanban tooling."
+  },
+  "Notion": {
+    "lead": "Notion answers the no-free-plan and cost reasons with a Free plan and Plus at $10 per member/month on yearly billing, and its databases, with properties and formulas shown as tables, boards, timelines or calendars, feel familiar to spreadsheet users. They also sit next to the specs, wikis and meeting notes that Smartsheet does not handle. Its timeline lacks the baselines and critical path that Smartsheet's Gantt view offers, there is no native time tracking or resource management, and large databases can feel sluggish.",
+    "best_for": "Small teams whose Smartsheet trackers live alongside documents and wikis, and who want both in one low-cost workspace."
+  },
+  "Trello": {
+    "lead": "Trello answers the cost, learning-curve and grid-first reasons: it has a free plan for up to 10 collaborators per Workspace, Standard costs $5 per user/month (billed annually), and its card-based boards score 10/10 for ease of use. Premium ($10) adds table, timeline, calendar and dashboard views. Teams leaving Smartsheet give up a great deal of planning, though, as Trello has no task dependencies or critical path and no resource or portfolio management.",
+    "best_for": "Teams that find Smartsheet more than they need and whose work fits on simple, visual Kanban boards."
+  },
+  "Basecamp": {
+    "lead": "Basecamp answers the per-member cost and the grid-first interface: Studio costs a flat $59 per month for unlimited users and up to 10 active projects, and its message boards, to-dos and Card Table earn a 9/10 ease-of-use score. Clients can join projects without paid seats. It removes most of what Smartsheet is bought for, with no task dependencies, critical path or real Gantt chart, limited reporting with no custom dashboards, and no custom fields.",
+    "best_for": "Agencies and small businesses whose priority is project and client communication rather than detailed schedules and roll-up reports."
+  }
+}
