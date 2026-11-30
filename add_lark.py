@@ -61,6 +61,22 @@ CFG = {
              "Wrike is second for the full project and resource management depth it leads on."),
     takeaway="Choose Lark if you want Notion-style docs and wikis plus ready-made project tracking, chat and meetings in one AI workspace.",
  ),
+ "clickup": dict(
+    path="/project-management-tools/clickup/clickup-alternatives/",
+    list_id="list", compare_marker="ClickUp alternatives compared</h2>",
+    h2="Best ClickUp alternatives: 10 Tools Compared (2026)",
+    intro=("ClickUp is best value for feature-rich teams, and the reasons teams look elsewhere are specific: it can feel overwhelming and setup takes effort, some users "
+           "report performance lags, the best AI features cost extra, and frequent updates change familiar workflows. This comparison scores ten alternatives on "
+           "features, pricing, ease of use and published G2 and Capterra ratings."),
+    lead=("Lark answers the setup-fatigue problem rather than adding to it: Base ships with ready-made project, CRM and ticket structures, so a team starts from a "
+          "working board instead of building one, and the messaging, documents and meeting notes that explain each status change sit in the same workspace. "
+          "AI features such as translation and summaries are built into the suite, although some, such as AI Meeting Notes, are add-ons depending on the plan, "
+          "so compare the AI you need on each plan with ClickUp's paid AI add-on."),
+    best_for="Teams that want ClickUp-level scope without the configuration load, with automation and dashboards included and AI built into the suite.",
+    ranking=("Lark takes the top slot because it holds the feature breadth this article values without ClickUp's setup cost, and keeps the conversation attached to "
+             "the work; Wrike is second on enterprise resource and portfolio maturity and monday.com third on interface polish."),
+    takeaway="Choose Lark if you want broad features with ready-made structures, chat and meetings in one AI workspace, with a free plan for up to 20 users.",
+ ),
 }
 
 e = lambda t: html.escape(t, quote=False)
@@ -105,7 +121,8 @@ def main(key):
     for pat in (r"(<title>[^<]*?)\b9 (PM )?Tools", r'(<meta property="og:title" content="[^"]*?)\b9 (PM )?Tools'):
         s = re.sub(pat, lambda m: m.group(1) + "10 " + (m.group(2) or "") + "Tools", s, count=1)
     s = re.sub(r'(<meta (?:name="description"|property="og:description") content="[^"]*?)Compare 9 ', r"\g<1>Compare 10 ", s)
-    s = s.replace("We compared the other nine tools in our top 10", "We compared the other nine tools in our top 10, plus Lark,")
+    note = " Lark was added in November 2026; it is not part of our top 10 scoring, so it has no score."
+    s = re.sub(r'(We compared the (?:other nine|nine other) tools in our top 10[^<"]*?\.)(</p>|")', lambda m: m.group(1) + note + m.group(2), s)
     # FAQ: best alternative + free alternatives
     s = re.sub(r"(<summary>What is the best alternative to [^<]+</summary><p>)", lambda m: m.group(1) + e(c["takeaway"]) + " ", s, count=1)
     s = re.sub(r"(<summary>Is there a free alternative to [^<]+</summary><p>Yes: )", r"\g<1>Lark (free for up to 20 users), ", s, count=1)
@@ -137,7 +154,6 @@ def main(key):
                 if q["name"].startswith("What is the best alternative to"): q["acceptedAnswer"]["text"] = c["takeaway"] + " " + q["acceptedAnswer"]["text"]
                 if q["name"].startswith("Is there a free alternative to") and q["acceptedAnswer"]["text"].startswith("Yes: "):
                     q["acceptedAnswer"]["text"] = "Yes: Lark (free for up to 20 users), " + q["acceptedAnswer"]["text"][5:]
-                q["acceptedAnswer"]["text"] = q["acceptedAnswer"]["text"].replace("We compared the other nine tools in our top 10", "We compared the other nine tools in our top 10, plus Lark,")
     s = s[:m.start(1)] + json.dumps(d, ensure_ascii=False) + s[m.end(1):]
     open(f, "w", encoding="utf-8").write(s)
     print(key, "done:", len(rows) + 1, "tools")

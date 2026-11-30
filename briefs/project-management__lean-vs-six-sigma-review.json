@@ -1,0 +1,241 @@
+{
+ "url": "/project-management/lean-vs-six-sigma/",
+ "status": "PUBLISH",
+ "publication_eligible": true,
+ "gates": {
+  "definitions_accurate": true,
+  "framework_requirements_verified": true,
+  "calculations_correct": true,
+  "variables_units_defined": true,
+  "examples_consistent_and_labelled": true,
+  "claims_supported": true,
+  "sources_authentic": true,
+  "educational_value": true,
+  "no_duplicate_intent": true,
+  "internal_links_valid": true,
+  "certification_claims_accurate": true,
+  "disclosures_included": true,
+  "metadata_valid": true,
+  "no_fabricated_experience": true
+ },
+ "scores": {
+  "technical_accuracy_25": 23,
+  "sources_15": 14,
+  "educational_usefulness_15": 14,
+  "examples_10": 9,
+  "information_gain_10": 9,
+  "precision_readability_10": 9,
+  "search_intent_5": 5,
+  "internal_linking_5": 5,
+  "technical_seo_5": 4,
+  "total": 92
+ },
+ "claims_checked": [
+  {
+   "claim": "Kaizen and value stream mapping events typically 2 to 5 days",
+   "source": "https://epa.gov/sustainability/environmental-professionals-guide-lean-and-six-sigma-chapter-2",
+   "result": "confirmed"
+  },
+  {
+   "claim": "Six Sigma projects take several months up to a year or more vs week-long kaizen events; Lean methods (5S, mistake-proofing, TPM) identified as Improve-phase solutions",
+   "source": "https://epa.gov/sustainability/environmental-professionals-guide-lean-and-six-sigma-chapter-3",
+   "result": "confirmed"
+  },
+  {
+   "claim": "ASQ: distinction between Six Sigma and lean has blurred; lean targets waste, Six Sigma variation; lean first, then Six Sigma statistical tools if problems remain",
+   "source": "https://asq.org/quality-resources/six-sigma",
+   "result": "confirmed"
+  },
+  {
+   "claim": "ASQ 2022 CSSGB BoK includes lean concepts, VSM, pull, kanban, 5S, standard work, poka-yoke, SMED, kaizen, TPM, visual factory",
+   "source": "https://asq.org/cert/resource/pdf/certification/2022-SSGB-BoK.pdf",
+   "result": "confirmed"
+  },
+  {
+   "claim": "LEI definition of lean (creating needed value with fewer resources and less waste; continuous experimentation)",
+   "source": "https://www.lean.org/explore-lean/what-is-lean/",
+   "result": "corrected (removed unsupported 'by the people doing the work'; replaced with LEI's 'respect for people')"
+  },
+  {
+   "claim": "ISO 13053-1:2011 DMAIC methodology, current (confirmed 2022)",
+   "source": "https://www.iso.org/standard/52901.html",
+   "result": "confirmed"
+  },
+  {
+   "claim": "ISO 18404:2015 competencies for Six Sigma and Lean implementation (current, confirmed 2025)",
+   "source": "https://www.iso.org/standard/62405.html",
+   "result": "confirmed"
+  },
+  {
+   "claim": "IASSC Green Belt via PeopleCert: no formal prerequisites, 100 questions, 180 minutes, 70% pass mark",
+   "source": "https://www.peoplecert.org/Organizations/browse-certifications/Lean-Six-Sigma/IASSC-Lean-Six-Sigma-43/peoplecert-lean-six-sigma-iassc-certified-green-belt-icgb-3117",
+   "result": "confirmed"
+  },
+  {
+   "claim": "Michael George, Lean Six Sigma: Combining Six Sigma Quality with Lean Speed, McGraw-Hill 2002",
+   "source": "https://oreilly.com/library/view/lean-six-sigma/9780071385213",
+   "result": "confirmed (popularising role hedged to 'helped popularise' / 'in particular')"
+  },
+  {
+   "claim": "Krafcik coined 'lean' in 1988",
+   "source": "https://www.leanblog.org/2013/09/evolution-of-lean-production-25-years/",
+   "result": "confirmed"
+  },
+  {
+   "claim": "Six Sigma introduced at Motorola 1986; GE from 1995",
+   "source": "https://www.isixsigma.com/history/history-six-sigma/ ; reviewed /project-management/six-sigma/",
+   "result": "confirmed"
+  },
+  {
+   "claim": "Mean-or-spread choosing rule presented as general",
+   "source": "Cpk definition (min distance of mean to spec limit / 3 sigma)",
+   "result": "corrected (limited to time-based requirements; defect-rate requirements noted as a Six Sigma starting point)"
+  }
+ ],
+ "calculations_rechecked": [
+  {
+   "item": "Touch time 120 min = 0.25 days; waits 11.75; lead time 12.0 days",
+   "result": "correct"
+  },
+  {
+   "item": "Little's Law WIP 480 / 220 / 449.6 / 189.6",
+   "result": "correct"
+  },
+  {
+   "item": "PCE 0.25/12 = 2.08% (2.1%)",
+   "result": "correct"
+  },
+  {
+   "item": "Pareto 59.5/21.4/11.4/7.6%, cumulative 59.5/81.0/92.4/100",
+   "result": "correct"
+  },
+  {
+   "item": "DPMO 52,500 and 28,750",
+   "result": "correct"
+  },
+  {
+   "item": "Sigma level 3.121 and 3.399 (NormalDist, 1.5 shift; 3.4 DPMO -> 6.0 check)",
+   "result": "correct"
+  },
+  {
+   "item": "FPY 85%",
+   "result": "correct"
+  },
+  {
+   "item": "Rework 270 min/day -> 99 min/day; saving 171 min = 0.356 FTE-day",
+   "result": "correct"
+  },
+  {
+   "item": "Average evidence wait 3.0 -> 2.24 days",
+   "result": "correct"
+  },
+  {
+   "item": "Option lead times 5.5 / 11.24 / 4.74; complete vs second-request 4.5/12.5 and 11.0/19.0",
+   "result": "correct"
+  },
+  {
+   "item": "On-time shares 0% / 87.5% / 0% / 97.0%",
+   "result": "correct"
+  }
+ ],
+ "changes_made": [
+  "Takeaway: mean-or-spread rule restricted to time-based requirements such as lead time",
+  "Mean-or-spread section: replaced defect-rate example ('1% of orders shipped wrong') with a time-based one; added caveat that defect-rate requirements usually start with Six Sigma root cause analysis",
+  "LEI definition: replaced unsupported 'by the people doing the work' with LEI's 'guided by respect for people'",
+  "Michael George attribution hedged ('helped popularise', 'in particular') in takeaway, body and FAQ",
+  "Condensed the sector-context paragraph (manufacturing/healthcare) to one sentence, keeping both links",
+  "Removed the 'People and roles' subsection (repeated the at-a-glance table and the control-phase point)",
+  "Removed generic FAQ 'Is Lean Six Sigma useful for project managers?' (unsupported sector list)"
+ ],
+ "statistical_text_measurements": {
+  "url": "/project-management/lean-vs-six-sigma/",
+  "word_count": 4541,
+  "unique_words": 1100,
+  "type_token_ratio": 0.2422,
+  "mattr_100": 0.7221,
+  "shannon_word_entropy_bits": 8.611,
+  "normalised_entropy": 0.8523,
+  "sentences": 161,
+  "avg_sentence_length": 20.28,
+  "sentence_length_sd": 11.3,
+  "sentence_length_cv": 0.557,
+  "paragraph_length_mean": 45.3,
+  "paragraph_length_sd": 26.8,
+  "bigram_repetition_rate": 0.3725,
+  "trigram_repetition_rate": 0.139,
+  "top_repeated_4grams": [
+   [
+    "lean and six sigma",
+    12
+   ],
+   [
+    "such as lead time",
+    4
+   ],
+   [
+    "lean or six sigma",
+    4
+   ],
+   [
+    "claims needing a second",
+    4
+   ],
+   [
+    "needing a second request",
+    4
+   ],
+   [
+    "so that work flows",
+    3
+   ],
+   [
+    "of claims needing a",
+    3
+   ],
+   [
+    "and six sigma tools",
+    3
+   ]
+  ],
+  "most_common_sentence_openers": [
+   [
+    "six sigma",
+    10
+   ],
+   [
+    "lean six",
+    4
+   ]
+  ],
+  "formulaic_phrases_found": [],
+  "watch_phrases_counts": {},
+  "most_similar_existing_guides": [
+   [
+    0.734,
+    "/project-management/six-sigma/"
+   ],
+   [
+    0.425,
+    "/project-management/scrum/scrum-vs-lean/"
+   ],
+   [
+    0.399,
+    "/project-management/kanban/lean-manufacturing/"
+   ],
+   [
+    0.264,
+    "/project-management/kanban/lean-kanban/"
+   ],
+   [
+    0.242,
+    "/project-management/kanban/value-stream-mapping/"
+   ]
+  ],
+  "note": "Descriptive editorial diagnostics only. No AI-detection probability is calculated."
+ },
+ "unresolved_issues": [
+  "TF-IDF similarity 0.734 with /project-management/six-sigma/ reflects shared vocabulary. Intents differ: six-sigma is the method guide and already hands off the comparison to this page; this page does not re-derive DMAIC or DPMO, and its worked example (claims) differs from the invoice example. Accepted.",
+  "About 4,540 words, still above the usual range; the length comes from the worked example and tables, which earn their place."
+ ],
+ "reviewer_note": "Automated review by an AI reviewer; not a human professional review. Review completed 30 November 2026."
+}

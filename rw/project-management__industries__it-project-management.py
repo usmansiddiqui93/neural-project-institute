@@ -8,7 +8,7 @@ RW = dict(
     intro=(
         "IT project management is the planning, delivery and control of technology changes, such as system implementations, migrations, integrations and infrastructure upgrades, so that they land safely in live environments and deliver the benefits that justified them. "
         "What sets it apart from other project work is that most IT projects change systems people already depend on, so data migration, testing, cutover, rollback and handover to operations decide success as much as scope, schedule and budget do. "
-        "This guide covers the life cycle, delivery approaches, ITIL, roles and the IT-specific workstreams, then works through a CRM replacement with real calculations for migration rehearsals, the cutover window and post-go-live KPIs."
+        "This guide covers the life cycle, delivery approaches, ITIL, roles and the IT-specific workstreams, then works through an illustrative CRM replacement with step-by-step calculations for migration rehearsals, the cutover window and post-go-live KPIs."
     ),
     takeaways=[
         "IT projects change live services, so plan cutover, rollback, hypercare and operational acceptance as deliverables, not as afterthoughts.",
@@ -103,7 +103,7 @@ RW = dict(
         S(
             "Planning the IT-specific workstreams",
             H3("Environments and release windows"),
-            "Plan which environments exist (development, test, pre-production, production), who controls them and when they are available. Environment shortages are a common cause of slipped test cycles. Find out early when the organisation allows production changes, which periods are frozen (for example financial year-end) and how far ahead the change authority needs requests. These windows become hard constraints in the schedule.",
+            "Plan which environments exist (development, test, pre-production, production), who controls them and when they are available. Environment shortages are a common cause of slipped test cycles. Find out early when the organisation allows production changes, which periods are frozen (for example financial year-end) and how far ahead the change authority needs requests. These windows become hard constraints in the schedule. The same engineers often run live services as well, so agree their project commitments with operational managers and protect them in a [capacity plan](/project-management/capacity-planning/).",
             H3("Data migration"),
             "Treat migration as a workstream with its own plan: profile the source data, agree mappings and cleansing rules with data owners, build repeatable scripts, then rehearse the full migration several times. Each rehearsal should measure three things: whether every extracted record is accounted for (loaded or rejected with a reason), the reject rate by data type and the elapsed load time. The worked example below shows how those measures feed the cutover plan.",
             H3("Testing"),
@@ -204,33 +204,20 @@ RW = dict(
                 ["Document", "Purpose", "Template"],
                 ["Business case and charter", "Why the project exists, its benefits and who owns it", "[Business case template](/templates/business-case-template/), [project charter template](/templates/project-charter-template/)"],
                 ["Requirements", "What the solution must do, prioritised", "[Business requirements document template](/templates/business-requirements-document-template/)"],
-                ["Project plan and schedule", "Phases, milestones, dependencies and release windows", "[Project plan template](/templates/project-plan-template/), Gantt chart template"],
+                ["Project plan and schedule", "Phases, milestones, dependencies and release windows", "[Project plan template](/templates/project-plan-template/), [Gantt chart template](/templates/gantt-chart-template/)"],
                 ["RAID log", "Risks, assumptions, issues and dependencies", "[RAID log template](/templates/raid-log-template/)"],
                 ["Responsibility matrix", "Who is responsible, accountable, consulted and informed, including go-live and rollback decisions", "[RACI matrix template](/templates/raci-matrix-template/)"],
                 ["Change requests", "Controlled changes to scope, design or budget", "[Change request template](/templates/change-request-template/)"],
                 ["Release plan", "What goes live when, in which release", "[Release plan template](/templates/release-plan-template/)"],
-                ["Communication and training plans", "Preparing and informing users and stakeholders", "[Communication plan template](/templates/communication-plan-template/), training plan template"],
-                ["Work intake", "How teams request IT work", "Work request template"],
+                ["Communication and training plans", "Preparing and informing users and stakeholders", "[Communication plan template](/templates/communication-plan-template/), [training plan template](/templates/training-plan-template/)"],
+                ["Work intake", "How teams request IT work", "[Work request template](/templates/work-request-template/)"],
             ),
             "Add four IT-specific documents for any system going live: a data migration plan with rehearsal thresholds, a test strategy, a cutover runbook with go/no-go criteria and rollback steps, and an operational acceptance checklist signed by the service owner.",
         ),
         S(
-            "Common challenges and how to handle them",
-            L(
-                "**Unclear or changing requirements.** Involve real users early, show working configuration every few weeks and keep a prioritised backlog; route agreed scope changes through change control.",
-                "**Data migration surprises.** Profile and cleanse data from the design phase, agree thresholds before rehearsing, and run at least one full-volume dress rehearsal.",
-                "**Integration failures found late.** Test integrations with realistic data as soon as both ends exist, and include the owners of connected systems in the plan.",
-                "**Environment bottlenecks.** Book environments as resources in the schedule and agree who can change them.",
-                "**Vendor dependency.** Define deliverables, acceptance criteria and service levels in the contract and review supplier performance at a regular cadence.",
-                "**Security review at the last minute.** Start the security and data protection assessments in the design phase; late findings can block go-live outright.",
-                "**Competing priorities with operations.** The same engineers often run live services; agree commitments with operational managers and protect them in a capacity plan.",
-                "**Resistance to change.** Plan communication and training from the start, map who is affected and how, and give super users time to support colleagues.",
-            ),
-        ),
-        S(
             "Software for IT project management",
             "IT organisations usually combine three kinds of tool: an IT service management (ITSM) platform for incidents, requests and change records; a developer tool for code, issues and releases; and a project or portfolio platform to plan projects, manage resources across teams and report to leadership.",
-            "For the project and portfolio layer, look for request intake forms, Gantt and board views of the same work, dependencies and milestones, resource planning across projects, portfolio dashboards and integrations with ITSM and developer tools. [Wrike](/project-management-tools/wrike/) is the strongest all-in-one option in [our tool rankings](/project-management-tools/) for this role, with request forms, Gantt charts, resource planning and two-way sync with tools such as Jira and GitHub. Engineering-heavy teams often run development work in [Jira](/project-management-tools/jira/), which suits Scrum and Kanban but lacks a classic Gantt chart with critical path and baselines, so plan-driven IT projects usually pair it with a planning tool.",
+            "For the project and portfolio layer, look for request intake forms, Gantt and board views of the same work, dependencies and milestones, resource planning across projects, portfolio dashboards and integrations with ITSM and developer tools. [Wrike](/project-management-tools/wrike/) is the strongest all-in-one option in [our tool rankings](/project-management-tools/) for this role, with request forms, Gantt charts, resource planning and two-way sync with tools such as Jira and GitHub (Wrike Sync, included in the Apex plan and otherwise an add-on). Engineering-heavy teams often run development work in [Jira](/project-management-tools/jira/), which suits Scrum and Kanban but lacks a classic Gantt chart with critical path and baselines, so plan-driven IT projects usually pair it with a planning tool.",
             "Read the [IT project manager guide](/project-management/it-project-manager/) next for the skills, certifications and day-to-day work of the people who run these projects.",
         ),
     ],

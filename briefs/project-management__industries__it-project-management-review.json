@@ -1,0 +1,224 @@
+{
+ "url": "/project-management/industries/it-project-management/",
+ "status": "PUBLISH",
+ "publication_eligible": true,
+ "gates": {
+  "definitions_accurate": true,
+  "framework_requirements_verified": true,
+  "calculations_correct": true,
+  "variables_units_defined": true,
+  "examples_consistent_and_labelled": true,
+  "claims_supported": true,
+  "sources_authentic": true,
+  "educational_value": true,
+  "no_duplicate_intent": true,
+  "internal_links_valid": true,
+  "certification_claims_accurate": true,
+  "disclosures_included": true,
+  "metadata_valid": true,
+  "no_fabricated_experience": true
+ },
+ "scores": {
+  "technical_accuracy_25": 23,
+  "sources_15": 13,
+  "educational_usefulness_15": 14,
+  "examples_10": 10,
+  "information_gain_10": 9,
+  "precision_readability_10": 9,
+  "search_intent_5": 5,
+  "internal_linking_5": 5,
+  "technical_seo_5": 4,
+  "total": 92
+ },
+ "claims_checked": [
+  {
+   "claim": "ITIL 4 practice purposes (change enablement, release, deployment, service validation and testing, service level management, project management as a general management practice)",
+   "source": "https://itsm.tools/34-itil-4-management-practices/ ; https://docs.aws.amazon.com/wellarchitected/latest/change-enablement-in-the-cloud/change-enablement-in-itil4.html (quotes the PeopleCert practice guide)",
+   "result": "confirmed"
+  },
+  {
+   "claim": "PeopleCert introducing ITIL (Version 5) in phases; ITIL 4 remains available",
+   "source": "https://peoplecert.org/news-and-announcements/itil-version-5-explained",
+   "result": "confirmed"
+  },
+  {
+   "claim": "GOV.UK discovery: around 4 to 8 weeks typical; do not start building in discovery",
+   "source": "https://www.gov.uk/service-manual/phases/discovery",
+   "result": "confirmed"
+  },
+  {
+   "claim": "UK GDPR Art. 35: DPIA before high-risk processing, in particular new technologies; ICO advises doing one if unsure; guidance under review for the Data (Use and Access) Act",
+   "source": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/accountability-and-governance/data-protection-impact-assessments-dpias/when-do-we-need-to-do-a-dpia",
+   "result": "confirmed (page dated 13 Oct 2025, review notice still shown)"
+  },
+  {
+   "claim": "Wrike #1 (9.4) with request forms, Gantt, resource planning, two-way sync with Jira/GitHub",
+   "source": "/project-management-tools/wrike/",
+   "result": "corrected (added that Wrike Sync is included in Apex and otherwise an add-on)"
+  },
+  {
+   "claim": "Jira lacks a classic Gantt chart with critical path and baselines",
+   "source": "/project-management-tools/jira/",
+   "result": "confirmed"
+  },
+  {
+   "claim": "PMBOK Guide distinguishes predictive, adaptive and hybrid approaches",
+   "source": "Site-established PMBOK 8th edition facts",
+   "result": "confirmed"
+  },
+  {
+   "claim": "Intro said the example used 'real calculations'",
+   "source": "n/a",
+   "result": "corrected (illustrative example, step-by-step calculations)"
+  }
+ ],
+ "calculations_rechecked": [
+  {
+   "item": "Reject rates 3.083% / 0.508% / 0.070%; loaded counts reconcile to 1,200,000",
+   "result": "correct"
+  },
+  {
+   "item": "Threshold 0.1% = 1,200 records",
+   "result": "correct"
+  },
+  {
+   "item": "Manual fix 840 x 4 min = 56 h; / 24 h per day = 2.33 days",
+   "result": "correct"
+  },
+  {
+   "item": "Load rate 126,316 records/h; 1,230,000 records -> 9.74 h; x1.3 = 12.66 h (12.7)",
+   "result": "correct"
+  },
+  {
+   "item": "Window Fri 18:00-Mon 07:00 = 61 h; latest go/no-go Sun 23:00",
+   "result": "correct"
+  },
+  {
+   "item": "Cutover forward pass finishes Sat 21:42; total 27.7 h; buffer 25.3 h",
+   "result": "correct"
+  },
+  {
+   "item": "Backward trigger: Sun 23:00 - 12 h = Sun 11:00",
+   "result": "correct"
+  },
+  {
+   "item": "Mid-load forecast: 95,000/h (24.8% slower), 8.95 h remaining, finish Sat 09:57, 15 min late, buffer about 25.05 h",
+   "result": "correct"
+  },
+  {
+   "item": "Change success 45/48 = 93.75%",
+   "result": "correct"
+  },
+  {
+   "item": "Tickets per user 1.53/0.93/0.50/0.25; week 4 = 38 < 40 exit threshold",
+   "result": "correct"
+  },
+  {
+   "item": "Adoption 132/150 = 88%; 18 x 65 x 12 = GBP 14,040",
+   "result": "correct"
+  }
+ ],
+ "changes_made": [
+  "Removed the 'Common challenges and how to handle them' section: it repeated this page's own workstream advice and the risk table on /project-management/it-project-manager/",
+  "Kept its one unique point (operations engineers' competing commitments) as a sentence in 'Environments and release windows' with a link to /project-management/capacity-planning/",
+  "Intro: 'real calculations' changed to 'an illustrative CRM replacement with step-by-step calculations'",
+  "Software section: noted that Wrike Sync is included in Apex and otherwise an add-on (per site's Wrike review)",
+  "Documents table: linked the existing Gantt chart, training plan and work request templates"
+ ],
+ "statistical_text_measurements": {
+  "url": "/project-management/industries/it-project-management/",
+  "word_count": 4611,
+  "unique_words": 1140,
+  "type_token_ratio": 0.2472,
+  "mattr_100": 0.7364,
+  "shannon_word_entropy_bits": 8.801,
+  "normalised_entropy": 0.8667,
+  "sentences": 132,
+  "avg_sentence_length": 22.26,
+  "sentence_length_sd": 12.53,
+  "sentence_length_cv": 0.563,
+  "paragraph_length_mean": 50.7,
+  "paragraph_length_sd": 28.7,
+  "bigram_repetition_rate": 0.3369,
+  "trigram_repetition_rate": 0.11,
+  "top_repeated_4grams": [
+   [
+    "latest go no-go time",
+    5
+   ],
+   [
+    "it project management is",
+    4
+   ],
+   [
+    "the latest go no-go",
+    4
+   ],
+   [
+    "it project management it",
+    4
+   ],
+   [
+    "security and data protection",
+    4
+   ],
+   [
+    "1 200 000 1",
+    4
+   ],
+   [
+    "project management is the",
+    3
+   ],
+   [
+    "it project manager guide",
+    3
+   ]
+  ],
+  "most_common_sentence_openers": [
+   [
+    "the project",
+    6
+   ],
+   [
+    "it project",
+    4
+   ],
+   [
+    "for the",
+    3
+   ]
+  ],
+  "formulaic_phrases_found": [],
+  "watch_phrases_counts": {},
+  "most_similar_existing_guides": [
+   [
+    0.531,
+    "/project-management/it-project-manager/"
+   ],
+   [
+    0.375,
+    "/project-management/waterfall-project-management/"
+   ],
+   [
+    0.375,
+    "/project-management/industries/business-project-management/"
+   ],
+   [
+    0.344,
+    "/project-management/project-integration-management/"
+   ],
+   [
+    0.341,
+    "/project-management/what-is-project-management/"
+   ]
+  ],
+  "note": "Descriptive editorial diagnostics only. No AI-detection probability is calculated."
+ },
+ "unresolved_issues": [
+  "The 'Choosing a delivery approach' table covers similar ground to the 'Types of IT projects' table on /project-management/it-project-manager/ (same approach per work type). Framing differs (requirement stability and rationale), and approach selection belongs to this discipline page; consider trimming the role page's table at its next update.",
+  "ITIL 4 practice purposes verified through secondary sources quoting the PeopleCert practice guides (paywalled).",
+  "About 4,600 words; the worked example carries most of the length."
+ ],
+ "reviewer_note": "Automated review by an AI reviewer; not a human professional review. Review completed 30 November 2026."
+}
