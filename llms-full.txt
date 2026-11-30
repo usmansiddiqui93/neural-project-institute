@@ -11087,8 +11087,8 @@ Map how work currently flows, identify the biggest delays and waste, limit work 
 ### Related guides
 Six Sigma in Project Management: DMAIC, Belts and Tools
 Six Sigma explained: what 3.4 DPMO means, DMAIC step by step with a worked example, DMADV, belts, tools and how to calculate sigma level.
-Lean vs Six Sigma (and Lean Six Sigma) Explained
-Lean vs Six Sigma compared: focus, methods, tools and results, plus how Lean Six Sigma combines them and when to use each.
+Lean vs Six Sigma: Key Differences and When to Use Each
+Lean vs Six Sigma compared: waste vs variation, tools, metrics and Lean Six Sigma, with a worked claims example and a simple rule for choosing.
 Lean Kanban: How Lean Thinking Shapes the Kanban Method
 How Lean principles underpin Kanban: value, flow, pull and continuous improvement, the history of Lean Kanban, and how to apply both together.
 What Is Project Management? Definition, Process, Examples
@@ -11097,75 +11097,221 @@ What is project management? A clear definition, the 5 phases, the triple constra
 
 ---
 
-# Lean vs Six Sigma (and Lean Six Sigma) Explained
+# Lean vs Six Sigma: Key Differences and When to Use Each
 
 URL: https://neuralprojectinstitute.com/project-management/lean-vs-six-sigma/
 Section: Project management guides
-Summary: Lean vs Six Sigma compared: focus, methods, tools and results, plus how Lean Six Sigma combines them and when to use each.
+Summary: Lean vs Six Sigma compared: waste vs variation, tools, metrics and Lean Six Sigma, with a worked claims example and a simple rule for choosing.
 
 
-## Lean vs Six Sigma (and Lean Six Sigma) Explained
-Lean and Six Sigma are both process improvement approaches, but they attack different problems. Lean removes waste to make work flow faster; Six Sigma reduces variation to make results more consistent. Lean Six Sigma combines them.
+## Lean vs Six Sigma: Key Differences and When to Use Each
+Lean and Six Sigma both improve processes, but they attack different problems: Lean removes waste and waiting so that work flows to the customer faster, while Six Sigma uses data and statistics to reduce variation and defects so that results are consistent. Lean Six Sigma combines the two, usually inside the five DMAIC phases. This guide compares them side by side, gives you a simple rule for choosing, and works through one process with both lenses so you can see what each one finds and misses.
 - Published 11 September 2026
-- 3 min read
+- Last updated 30 November 2026
+- 21 min read
 
 ### Key takeaways
-- Lean removes waste; Six Sigma reduces variation.
-- Lean Six Sigma combines both, usually through DMAIC.
-- Choose based on whether the problem is speed or consistency.
+- Lean asks where time and effort are wasted; Six Sigma asks why results vary. Lean mainly shortens lead time, Six Sigma mainly cuts defects.
+- A practical rule for time-based requirements such as lead time: if the average misses the customer's limit, start with Lean to move the average; if the average is fine but too many cases fall outside the limit, use Six Sigma to reduce the spread.
+- Lean measures flow (lead time, work in progress, process cycle efficiency); Six Sigma measures capability (DPMO, sigma level, first-pass yield, Cpk).
+- Lean Six Sigma usually runs as a DMAIC project with Lean tools such as value stream mapping, pull and 5S used inside the phases. Michael George's 2002 book helped popularise the combined name.
+- Neither is universally better. Defect-driven rework is waste in Lean terms and variation in Six Sigma terms, which is why the combination is common.
 
-### Side by side
-|  | Lean | Six Sigma |
+### Lean vs Six Sigma: the short answer
+**The difference between Lean and Six Sigma** is the problem each one targets. Lean improves a process by removing activities and delays that add no value for the customer, so that work flows faster with less effort. Six Sigma improves a process by measuring and reducing variation, so that its output meets the customer's requirements consistently and defects become rare.
+**Lean** is a management philosophy and collection of practices that grew out of the Toyota Production System. The Lean Enterprise Institute describes it as a way of thinking about creating needed value with fewer resources and less waste, practised through continuous experimentation and guided by respect for people.
+**Six Sigma** is a data-driven quality improvement method introduced at Motorola in 1986. It runs structured improvement projects, usually through the Define, Measure, Analyse, Improve and Control (DMAIC) cycle described in ISO 13053-1, and judges success by measured reductions in defects and variation.
+Both aim at the same outcome, better value for the customer at lower cost, and both are delivered through improvement work that needs a sponsor, a scope and a plan. The choice between them is mostly a question of diagnosis: is the process slow and congested, or is it erratic and error-prone?
+
+### Lean vs Six Sigma at a glance
+| Aspect | Lean | Six Sigma |
 | --- | --- | --- |
-| Origin | Toyota Production System | Motorola, 1980s |
-| Focus | Waste and flow | Variation and defects |
-| Main method | Value stream mapping, kaizen | DMAIC |
-| Typical tools | 5S, kanban, VSM, pull | Statistics, control charts, root-cause analysis |
-| Results | Faster delivery, less waste | More consistent quality |
-| Approach to data | Visual and practical | Statistical and rigorous |
+| Core question | Where is time and effort wasted, and how do we make value flow? | Why do results vary, and how do we make them consistent? |
+| Main enemy | Waste (muda), unevenness (mura) and overburden (muri) | Variation and the defects it produces |
+| Origin | Toyota Production System; the word lean was coined by John Krafcik in 1988 | Motorola, 1986; scaled up by General Electric from 1995 |
+| Typical structure | Continuous improvement, often through short kaizen events and daily problem-solving | Defined projects following DMAIC (or DMADV for new designs) |
+| Typical duration | Kaizen and value stream mapping events of 2 to 5 days, according to the US EPA's Lean and Six Sigma guide | Projects of several months, up to a year or more for complex problems (same EPA guide) |
+| Key measures | Lead time, work in progress (WIP), throughput, process cycle efficiency | Defects per million opportunities (DPMO), sigma level, first-pass yield, Cp and Cpk |
+| Typical tools | Value stream mapping, 5S, pull and kanban, standard work, SMED, poka-yoke, visual management | SIPOC, measurement system analysis, Pareto charts, hypothesis tests, regression, design of experiments, control charts |
+| Use of statistics | Light: counting, timing and observing the work at the place it happens (the gemba) | Heavy: statistical tests decide whether a suspected cause is real |
+| Who does the work | Everyone in the process, coached by leaders | Trained Green Belts and Black Belts leading project teams |
+| Standards | Described mainly by practitioner bodies such as the Lean Enterprise Institute; ISO 18404:2015 sets competencies for Six Sigma and Lean practitioners | ISO 13053-1:2011 (DMAIC methodology) and ISO 13053-2 (tools) |
+| Typical result | Shorter lead times, less inventory and effort, problems made visible | Fewer defects, more predictable output, verified root causes |
+The table describes emphasis, not exclusive ownership. Lean teams use Pareto charts and the 5 whys; Six Sigma teams map processes and remove waste. The American Society for Quality (ASQ) notes that the line between the two has blurred, which is why many organisations now talk only about Lean Six Sigma.
 
-### Lean Six Sigma
-Lean Six Sigma combines Lean's speed and waste reduction with Six Sigma's statistical rigour. Projects typically follow DMAIC while using Lean tools to remove waste. Certification uses the same belt structure as Six Sigma.
+### What Lean sets out to fix
+Lean looks at a process from the customer's point of view and asks which steps the customer would pay for. Everything else is waste: waiting, hand-offs, rework, excess inventory, unnecessary approvals, searching for information. In many service and knowledge-work processes the value-adding time is a small share of the total, so Lean's biggest gains usually come from cutting the time work spends waiting rather than from making people work faster.
+Three Lean measures matter most for the comparison with Six Sigma:
+- **Lead time**: elapsed time from request to delivery, in working days or hours.
+- **Work in progress (WIP)**: the number of items started but not finished.
+- **Process cycle efficiency (PCE)**: value-adding time divided by total lead time, expressed as a percentage. Kanban teams call the same ratio [flow efficiency](https://neuralprojectinstitute.com/project-management/kanban/flow-efficiency/).
+Lead time, WIP and throughput are linked by Little's Law: average lead time = average WIP ÷ average throughput, provided the process is reasonably stable and the same units are used throughout. That relationship is why Lean limits work in progress; see [WIP limits](https://neuralprojectinstitute.com/project-management/kanban/wip-limits/) for how to set them.
+For the five Lean principles, the eight wastes and the Toyota tools in depth, see [Lean manufacturing](https://neuralprojectinstitute.com/project-management/kanban/lean-manufacturing/). For how the same ideas apply to project delivery, read [Lean project management](https://neuralprojectinstitute.com/project-management/lean-project-management/).
 
-### When to use which
-- **Lean:** work is slow, with long queues, handoffs and waiting.
-- **Six Sigma:** results are inconsistent or defect rates are high, and you have data to analyse.
-- **Lean Six Sigma:** both problems exist, which is common.
+### What Six Sigma sets out to fix
+Six Sigma treats every output as the result of inputs and process steps that vary. When the variation is large relative to what the customer will accept, some outputs land beyond the limit and become defects. The method defines the customer's critical-to-quality (CTQ) requirements, measures how often the process misses them, uses data to find the few causes that drive most of the misses, then fixes and controls those causes.
+Its core measures are **DPMO** (defects ÷ (units × opportunities per unit) × 1,000,000), the **sigma level** derived from it (conventionally including a 1.5 sigma shift, so 3.4 DPMO is reported as six sigma), **first-pass yield** (the share of units right first time) and the capability indices **Cp and Cpk**, which compare the process spread with the specification limits when output is a measurement such as a duration.
+The [Six Sigma guide](https://neuralprojectinstitute.com/project-management/six-sigma/) explains DMAIC phase by phase, shows how to calculate DPMO and sigma level, and works through an invoice-error project, so this page uses the measures without re-deriving them.
+
+### Key differences explained
+
+#### How each defines the problem
+Lean defines the problem as a gap between how the work flows now and how it could flow: too many steps, too much waiting, too much work in progress. Six Sigma defines the problem as a measurable gap between process performance and a customer requirement, such as an error rate of 5% against a target of 1%. A Lean problem statement often names a lead time; a Six Sigma problem statement names a defect rate or a capability index.
+
+#### What each measures
+Lean measures time and quantity: how long, how many waiting, how much effort. Six Sigma measures conformance and spread: how often the output is wrong and how far individual results scatter around the average. The two sets of measures can disagree. A process can have a short average lead time and still miss its promise for a large minority of customers, which a Lean average would hide and a Six Sigma capability study would expose.
+
+#### Method and pace
+Lean favours rapid, frequent experiments: walk the process, see the waste, try a countermeasure this week, standardise it if it works. Six Sigma favours a deliberate sequence with tollgate reviews, because it does not allow a solution until the root cause has been verified with data. The Lean approach risks fixing symptoms when the cause is subtle; the Six Sigma approach risks spending months analysing a problem whose fix was obvious.
+
+#### Data and statistics
+Lean needs data, but mostly simple counts and timings collected by observation. Six Sigma depends on enough reliable data to support hypothesis tests, regression or designed experiments, and starts by checking the measurement system itself. Where data is scarce, such as a process that runs a few times a year, Six Sigma statistics lose much of their power.
+
+### Mean or spread: a rule for choosing
+Start from one customer requirement with a clear limit, for example "settle claims within 10 working days" or "answer calls within 2 minutes". Then look at two things in your data: the average and the spread.
+| What the data shows | What it means | Start with | First tools |
+| --- | --- | --- | --- |
+| The average misses the requirement | The whole process is too slow or too wasteful; most cases fail | Lean | Value stream map, WIP limits, removing queues and batches |
+| The average meets the requirement, but a significant share of cases miss it | Variation is the problem; a minority of cases fail, often for identifiable reasons | Six Sigma | Stratification, Pareto chart, root cause analysis, capability study |
+| Defects send work back for rework and the rework loops make the process slow | The two problems feed each other | Lean Six Sigma | DMAIC with a value stream map in Measure and a Pareto of rework causes in Analyse |
+| Throughput is capped by one step and everything else waits for it | A constraint problem | Theory of constraints, then Lean or Six Sigma at the constraint | Five focusing steps |
+The rule mirrors what process capability indices express: Six Sigma's Cpk falls either because the mean sits too close to the limit or because the spread is too wide, and the two causes need different remedies. For time-based measures, moving the mean usually means removing delay or effort; narrowing the spread usually means finding and removing specific causes of variation. The rule is a starting heuristic, not a law: where the requirement is itself a defect rate, such as "no more than 1% of orders shipped wrong", the average already counts failures and Six Sigma's root cause analysis is the natural starting point.
+Tip
+Do not choose by preference or by which belt your organisation already trained. Write the requirement, plot the actual results against it, and let the shape of the data decide where to start.
+When a single bottleneck limits output, read the [theory of constraints guide](https://neuralprojectinstitute.com/project-management/kanban/theory-of-constraints/) before choosing either method.
+
+### Worked example: one claims process, two lenses
+This example is illustrative. The insurer, process and figures are invented to show how the two methods diagnose the same process differently, and all calculations have been checked.
+
+#### The process and the customer requirement
+A home-insurance claims team completes an average of **40 claims per working day**. The insurer promises customers that claims will be settled within **10 working days**. Each claim passes through five steps with about **120 minutes** of hands-on work in total. A working day is taken as 8 hours (480 minutes), so 120 minutes of touch time equals 0.25 working days. The team's current-state value stream map shows where the remaining time goes:
+| Step or queue | Touch time | Average wait (working days) | Why the work waits |
+| --- | --- | --- | --- |
+| Register claim | 10 min |  |  |
+| Queue for triage |  | 1.0 | Triage is done in a batch the following morning |
+| Triage and request evidence | 20 min |  |  |
+| Waiting for evidence |  | 3.0 | Customer sends photos, invoices and reports |
+| Queue for an assessor |  | 4.0 | Claims are batched by region; assessors clear one region at a time |
+| Assess claim | 60 min |  |  |
+| Queue for approval |  | 2.5 | All settlements go to a panel that meets twice a week |
+| Approve settlement | 10 min |  |  |
+| Queue for payment |  | 1.25 | Payments go out in two runs a week |
+| Pay | 20 min |  |  |
+| **Total** | **120 min (0.25 days)** | **11.75** |  |
+
+#### The Lean lens: lead time and flow
+Lead time is touch time plus waiting: 0.25 + 11.75 = **12.0 working days**. That is already the first finding: the average claim misses the 10-day promise, so on the rule above this is a Lean problem first.
+Two Lean measures confirm it:
+- **Little's Law cross-check.** WIP = throughput × lead time = 40 claims per day × 12.0 days = **480 open claims**. If the team's case system shows roughly 480 open claims, the map is credible.
+- **Process cycle efficiency.** PCE = value-adding time ÷ lead time = 0.25 ÷ 12.0 = **2.1%**. About 98% of a claim's life is spent waiting, so faster assessors would barely change the result.
+Most of the waiting is created by the process itself: batching by region, a twice-weekly panel, a next-day triage batch and twice-weekly payment runs. Only the 3-day evidence wait depends mainly on the customer.
+
+#### The Six Sigma lens: defects and capability
+The team samples **1,000 closed claims** and defines **four opportunities** for a defect on each: evidence complete at first request, correct cover decision, correct settlement amount, and correct payment details. It finds **210 defects** on **150 claims**:
+| Defect type | Count | Share of defects | Cumulative |
+| --- | --- | --- | --- |
+| Evidence incomplete, second request needed | 125 | 59.5% | 59.5% |
+| Settlement amount wrong | 45 | 21.4% | 81.0% |
+| Payment details wrong | 24 | 11.4% | 92.4% |
+| Cover decision wrong | 16 | 7.6% | 100% |
+- **DPMO** = 210 ÷ (1,000 × 4) × 1,000,000 = **52,500**.
+- **Sigma level** = NORM.S.INV(1 − 52,500 ÷ 1,000,000) + 1.5 = **about 3.1**.
+- **First-pass yield** = (1,000 − 150) ÷ 1,000 = **85%**.
+- **Rework load**: 15% of 40 claims a day is 6 claims, each needing about 45 extra minutes, so 6 × 45 = **270 minutes a day**, more than half of one person's 480-minute day.
+The Pareto chart points at one dominant defect. Claims with complete evidence wait about 2 days for it; claims that need a second request wait about 10 days. With 12.5% of claims needing a second request, the average evidence wait is 0.875 × 2 + 0.125 × 10 = **3.0 days**, the figure on the map. So the one wait the Lean lens attributed to the customer is partly a defect created by the triage step.
+
+#### Comparing three improvement options
+The team models three options. Lean changes are daily triage (wait 1.0 to 0.25 days), a single assessment queue pulled in order with a WIP limit per assessor (4.0 to 1.0), delegated approval with daily review of exceptions (2.5 to 0.5) and a daily payment run (1.25 to 0.5). The Six Sigma change, piloted after root cause analysis showed that triage used one generic evidence list for every type of claim, is a claim-type-specific evidence checklist that cuts second requests from 125 to 30 per 1,000.
+| Measure | Current state | Lean only | Six Sigma only | Lean and Six Sigma |
+| --- | --- | --- | --- | --- |
+| Average lead time (working days) | 12.0 | 5.5 | 11.24 | 4.74 |
+| Lead time, claim with complete evidence | 11.0 | 4.5 | 11.0 | 4.5 |
+| Lead time, claim needing a second request | 19.0 | 12.5 | 19.0 | 12.5 |
+| Claims meeting the 10-day promise | 0% on this model | 87.5% | 0% on this model | 97.0% |
+| Average WIP (40 a day × lead time) | 480 | 220 | about 450 | about 190 |
+| DPMO | 52,500 | 52,500 | 28,750 | 28,750 |
+| Sigma level | about 3.1 | about 3.1 | about 3.4 | about 3.4 |
+| Rework minutes per day | 270 | 270 | 99 | 99 |
+How the figures are derived: the Lean future-state waits total 0.25 + 3.0 + 1.0 + 0.5 + 0.5 = 5.25 days, plus 0.25 days of touch time, giving 5.5 days. Claims with complete evidence wait 2 days for it instead of the 3-day average (5.5 − 3.0 + 2 = 4.5 days) and claims needing a second request wait 10 (5.5 − 3.0 + 10 = 12.5 days). After the Six Sigma fix, the average evidence wait becomes 0.97 × 2 + 0.03 × 10 = 2.24 days. With 115 defects remaining, DPMO is 115 ÷ 4,000 × 1,000,000 = 28,750. The rework figure assumes the 95 removed defects were on claims with no other defect, so 55 of 1,000 claims (5.5%) still need rework: 40 × 5.5% × 45 = 99 minutes a day.
+The model treats each wait as fixed for every claim, which real processes never do; that is why it shows 0% on time where real data would show a few fast claims. It is good enough to rank the options, but the team should confirm the result with lead-time data from a pilot rather than rely on averages.
+
+#### What the project manager should do with the result
+1. **Sequence the work.** Lean alone fixes the typical claim (12.0 to 5.5 days); Six Sigma alone barely moves the average (12.0 to 11.24 days) because the process-made queues remain. Start with the Lean changes, which are quicker and need little analysis.
+2. **Run the Six Sigma analysis in parallel, not later.** After the Lean changes, the 12.5% of claims needing a second evidence request become the main cause of broken promises. Only adding the defect fix reaches 97% on time.
+3. **Set targets on both measures.** Report average lead time and the share of claims within 10 days, plus DPMO. Reporting only the average would have hidden the failing minority.
+4. **Redeploy the freed capacity openly.** The 171 rework minutes a day released by the fix (about 0.36 of a full-time person) should go to further improvement or growth, not quiet headcount cuts, or staff will stop proposing improvements.
+5. **Hand over with controls.** Agree a weekly chart of the share of claims needing a second request and the lead-time distribution, owned by the claims manager.
+
+### What is Lean Six Sigma?
+Lean Six Sigma is an improvement approach that uses Six Sigma's project structure and statistical rigour together with Lean's focus on flow and waste. In practice Lean Six Sigma projects typically follow DMAIC, add Lean measures such as lead time and process cycle efficiency in the Measure phase, and draw on Lean countermeasures in the Improve phase.
+The combined name was popularised in particular by Michael George's book Lean Six Sigma: Combining Six Sigma Quality with Lean Speed (McGraw-Hill, 2002), which argued that speed and quality are complementary measures of process performance. The convergence is now visible in certification content: ASQ's 2022 Body of Knowledge for its Certified Six Sigma Green Belt includes lean concepts, value stream mapping, pull, kanban, 5S, SMED, kaizen and visual controls alongside the statistical tools.
+The US EPA's guide to Lean and Six Sigma describes the same pattern from the Six Sigma side: Lean methods such as 5S, mistake-proofing and total productive maintenance are often identified as solutions within the Improve phase. ASQ describes the opposite sequence as common in practice: start with Lean to make the workplace more efficient, then apply Six Sigma's statistical tools if process problems remain.
+
+#### Lean and Six Sigma tools inside DMAIC
+| DMAIC phase | Lean contribution | Six Sigma contribution |
+| --- | --- | --- |
+| Define | Customer value, high-level value stream | Charter, CTQ requirements, SIPOC, problem statement with baseline |
+| Measure | Current-state value stream map, lead time, WIP, process cycle efficiency | Data collection plan, measurement system analysis, DPMO, sigma level, capability |
+| Analyse | Waste walk, bottleneck and queue analysis, spaghetti diagram | Stratification, Pareto, fishbone, hypothesis tests, regression |
+| Improve | Flow, pull, WIP limits, SMED, poka-yoke, standard work, kaizen events | Solution selection, pilots, design of experiments, FMEA |
+| Control | Visual management, standard work, daily huddles | Control plan, control charts, response plan |
+A clear [problem statement](https://neuralprojectinstitute.com/templates/problem-statement-template/) is the shared starting point, and the [root cause analysis template](https://neuralprojectinstitute.com/templates/root-cause-analysis-template/) records the evidence for each verified cause in the Analyse phase.
+
+### When each approach is unsuitable
+| Approach | Works well when | Struggles when | Alternatives to consider |
+| --- | --- | --- | --- |
+| Lean | Work is repeatable enough to map; delay, hand-offs and WIP dominate lead time; staff can be involved | Defects have subtle, interacting causes; the process is already fast but erratic; leaders treat it as headcount reduction | Six Sigma for variation; [theory of constraints](https://neuralprojectinstitute.com/project-management/kanban/theory-of-constraints/) for a single bottleneck |
+| Six Sigma | Output is measurable, volume produces enough data, the cause of a defect is genuinely unknown | Volumes are tiny or one-off; the fix is already obvious; data cannot be collected reliably; the work is exploratory innovation | Lean or simple root cause analysis for obvious problems; Agile iteration for new products |
+| Lean Six Sigma | Speed and quality problems coexist and the organisation can support trained practitioners | A small organisation needs one quick fix; the belt programme becomes an end in itself | A focused kaizen event or a single [fishbone diagram](https://neuralprojectinstitute.com/project-management/fishbone-diagram/) session |
+Both methods assume a process exists and repeats. For a unique project deliverable, such as a one-off building or a new product with unknown requirements, iterative and adaptive delivery approaches are usually a better primary method, with Lean and Six Sigma tools used inside them where quality or flow problems recur. Our comparison of [project management methodologies](https://neuralprojectinstitute.com/project-management/project-management-methodologies/) covers those options.
+
+### Lean and Six Sigma in project management and Agile
+A Six Sigma or Lean Six Sigma improvement is a project in the full sense: it needs a [project charter](https://neuralprojectinstitute.com/project-management/project-charter/), a sponsor, a bounded scope, a schedule built around tollgates and stakeholder management with the process owner. A Lean kaizen event is a very short project with the same needs compressed into a few days of preparation and a focused event. Within ordinary projects, both toolkits sit under [project quality management](https://neuralprojectinstitute.com/project-management/project-quality-management/): Lean thinking helps remove delay from approval and review cycles, and Six Sigma tools help when the same defect keeps recurring in deliverables.
+Agile approaches inherited a great deal from Lean. The Kanban Method applies pull, WIP limits and flow measures to knowledge work, as explained in [Lean Kanban](https://neuralprojectinstitute.com/project-management/kanban/lean-kanban/), and [Scrum vs Lean](https://neuralprojectinstitute.com/project-management/scrum/scrum-vs-lean/) shows how Lean thinking appears in the Scrum framework. Six Sigma's contribution to Agile teams is narrower but useful: measuring escaped defects, finding root causes and confirming that a fix worked before declaring victory.
+The same diagnosis carries across sectors: in [manufacturing project management](https://neuralprojectinstitute.com/project-management/industries/manufacturing-project-management/) and [healthcare project management](https://neuralprojectinstitute.com/project-management/industries/healthcare-project-management/), long waits between steps are a flow problem, while recurring errors such as wrong parts or missing test results are a variation problem.
+
+### Lean Six Sigma belts and certification
+Lean Six Sigma uses the same belt names as Six Sigma, from White and Yellow Belts for awareness to Green, Black and Master Black Belts who lead projects and coach others. No single body owns either method, so requirements vary. ASQ's Six Sigma certifications now include lean content in their bodies of knowledge, and IASSC Lean Six Sigma certifications are sold and administered through PeopleCert; as of November 2026 its Green Belt exam has no formal prerequisites and consists of 100 multiple-choice questions in 180 minutes with a 70% pass mark. Check current rules and fees with the certifying body, and see the [Six Sigma guide](https://neuralprojectinstitute.com/project-management/six-sigma/) for the belt roles and [project management certifications](https://neuralprojectinstitute.com/project-management/project-management-certification/) for how these credentials compare with project management qualifications.
+
+### Common mistakes when comparing or combining them
+- **Choosing the method before diagnosing the problem.** Write the customer requirement, look at the average and the spread, then choose.
+- **Reporting only averages.** An average lead time inside the promise can hide a large minority of failures, as the claims example shows after the Lean changes.
+- **Running Six Sigma statistics on an obvious problem.** If a twice-weekly approval panel is the queue, remove the batch; you do not need a regression to prove it.
+- **Cutting WIP in an unstable process.** Removing buffers before tackling the defects that interrupt flow can starve downstream steps; stabilise first, or fix both together.
+- **Treating Lean as a toolkit.** Painting floor lines or installing boards without changing how managers respond to problems rarely lasts.
+- **Counting opportunities generously.** Inflating opportunities per unit flatters the sigma level without improving anything for the customer.
+- **Using improvement to justify redundancies.** People stop exposing waste and defects once improvement costs jobs; redeploy freed capacity instead.
+- **Stopping at Improve.** Without a control plan and an owner, lead times and defect rates drift back within months.
+To map the current state before you choose, read our step-by-step guide to [value stream mapping](https://neuralprojectinstitute.com/project-management/kanban/value-stream-mapping/).
 
 ### Frequently asked questions
 
+**Q: What is the main difference between Lean and Six Sigma?**
+Lean removes waste and waiting so that work flows to the customer faster. Six Sigma reduces variation so that results consistently meet requirements and defects become rare. Lean mainly improves lead time and effort; Six Sigma mainly improves defect rates and predictability.
+
 **Q: Which is better, Lean or Six Sigma?**
-Neither in general. Lean is better for speed and flow; Six Sigma for consistency and defects.
-
-**Q: Is Lean Six Sigma worth learning for project managers?**
-It is valuable for project managers in operations, manufacturing, healthcare and process improvement roles.
-
-**Q: What is the difference between Lean and Six Sigma?**
-Lean removes waste and improves flow; Six Sigma reduces variation and defects using statistics.
+Neither in general. Use Lean when the average result misses the customer's requirement because of delays, queues and hand-offs. Use Six Sigma when the average is acceptable but too many individual cases miss the requirement for reasons you cannot yet explain. Many processes have both problems.
 
 **Q: What is Lean Six Sigma?**
-A combination of Lean's focus on speed and waste with Six Sigma's statistical rigour, typically following DMAIC and using Lean tools.
+An improvement approach that combines Six Sigma's DMAIC project structure and statistics with Lean's focus on flow and waste. The name was popularised in particular by Michael George's 2002 book Lean Six Sigma: Combining Six Sigma Quality with Lean Speed.
 
-**Q: Lean vs Six Sigma: when should I use Lean?**
-When work is slow, with long queues, handoffs and waiting, rather than inconsistent results.
+**Q: What is the difference between Six Sigma and Lean Six Sigma?**
+Six Sigma concentrates on variation and defects. Lean Six Sigma keeps that focus but adds Lean measures such as lead time and process cycle efficiency and Lean countermeasures such as pull, WIP limits and standard work. In practice many Six Sigma bodies of knowledge, including ASQ's 2022 Green Belt BoK, already include lean content.
 
-**Q: Lean vs Six Sigma: when should I use Six Sigma?**
-When results are inconsistent or defect rates are high and you have data to analyse.
+**Q: Should you apply Lean or Six Sigma first?**
+Often Lean first, because removing obvious queues and batches is quick and exposes the remaining problems; ASQ describes this sequence as common. If defects are what create the delays, as with rework loops, run the Six Sigma analysis alongside the Lean changes.
 
-**Q: Where did Lean and Six Sigma come from?**
-Lean came from the Toyota Production System; Six Sigma was developed at Motorola in the 1980s.
+**Q: Can Lean work without much data?**
+Lean needs data, but mostly simple timings and counts collected by observing the work, such as lead time, waiting time and work in progress. It does not usually require statistical testing, which makes it easier to start in low-volume or data-poor settings.
 
-**Q: Does Lean Six Sigma use belts?**
-Yes. It uses the same belt structure as Six Sigma: Yellow, Green, Black and Master Black Belt.
-
-**Q: Which Lean tools are used in Lean Six Sigma?**
-5S, kanban, value stream mapping, pull systems and kaizen events.
-
-**Q: Which Six Sigma tools are used in Lean Six Sigma?**
-Statistical tools such as control charts, hypothesis testing and regression, plus root-cause analysis. See [Six Sigma](https://neuralprojectinstitute.com/project-management/six-sigma/).
+**Q: How long does a Lean or Six Sigma improvement take?**
+According to the US EPA's Lean and Six Sigma guide, Lean kaizen and value stream mapping events typically last 2 to 5 days, while Six Sigma projects take several months and can run to a year or more. Follow-up work to sustain the gains takes longer in both cases.
 
 **Q: Can Lean and Six Sigma be used with Agile?**
-Yes. Lean ideas underpin Kanban, and Six Sigma's data-driven root-cause analysis can support quality improvement in any approach.
+Yes. Kanban and much of Agile thinking descend from Lean ideas such as pull and limiting work in progress. Six Sigma's root cause analysis and measurement help Agile teams tackle recurring defects and confirm that a fix worked.
+
+**Q: Where did Lean and Six Sigma come from?**
+Lean came from the Toyota Production System, developed in Japan mainly from the late 1940s; the word lean was coined by John Krafcik in 1988. Six Sigma was introduced at Motorola in 1986 and spread widely after General Electric adopted it in 1995.
 
 ### Related guides
 Six Sigma in Project Management: DMAIC, Belts and Tools
@@ -29428,8 +29574,8 @@ Yes, especially in manufacturing, healthcare, finance, logistics and shared serv
 Engineer Bill Smith introduced it at Motorola in 1986. General Electric popularised it from 1995 under Jack Welch.
 
 ### Related guides
-Lean vs Six Sigma (and Lean Six Sigma) Explained
-Lean vs Six Sigma compared: focus, methods, tools and results, plus how Lean Six Sigma combines them and when to use each.
+Lean vs Six Sigma: Key Differences and When to Use Each
+Lean vs Six Sigma compared: waste vs variation, tools, metrics and Lean Six Sigma, with a worked claims example and a simple rule for choosing.
 Project Quality Management: Plan, Assure and Control Quality
 How project quality management works: planning, assurance and control, cost of quality, quality tools, a quality plan template and a worked example.
 Fishbone Diagram: Steps, Categories and Examples
@@ -67663,8 +67809,8 @@ Gate adherence, budget variance, training completion, open clinical hazards, pos
 It depends on the vendor, plan and contract. If protected health information could be stored in the tool, confirm the vendor will sign a business associate agreement and configure the required controls. The safest approach is to keep patient data out of project tools.
 
 ### Related guides
-IT Project Management: Phases, Roles, Methods and Tools
-IT project management explained: phases from initiation to hypercare, roles, Agile, Waterfall and ITIL, key documents, KPIs, challenges and software.
+IT Project Management: Phases, Methods, Roles and KPIs
+IT project management explained: phases, delivery approaches, ITIL, roles, data migration and cutover with worked examples, KPIs, templates and tools.
 Pharmaceutical Project Management: Phases, Roles and Tools
 Pharmaceutical project management explained: drug development phases, GxP, stage-gates, roles, worked examples, KPIs, templates and software.
 Government Project Management: Phases, Roles & Examples
@@ -68546,104 +68692,215 @@ What is a Kanban board? Learn its parts, see examples for software, marketing an
 
 ---
 
-# IT Project Management: Phases, Roles, Methods and Tools
+# IT Project Management: Phases, Methods, Roles and KPIs
 
 URL: https://neuralprojectinstitute.com/project-management/industries/it-project-management/
 Section: Industry guides
-Summary: IT project management explained: phases from initiation to hypercare, roles, Agile, Waterfall and ITIL, key documents, KPIs, challenges and software.
+Summary: IT project management explained: phases, delivery approaches, ITIL, roles, data migration and cutover with worked examples, KPIs, templates and tools.
 
 
-## IT Project Management: Phases, Roles, Methods and Tools
-IT project management is the planning, delivery and control of technology changes inside an organisation, such as system implementations, cloud migrations, infrastructure upgrades, cybersecurity programmes and service rollouts. What sets it apart is that the work has to land safely in a live environment: users, data, security and day-to-day IT operations must all keep working while the change goes in.
+## IT Project Management: Phases, Methods, Roles and KPIs
+IT project management is the planning, delivery and control of technology changes, such as system implementations, migrations, integrations and infrastructure upgrades, so that they land safely in live environments and deliver the benefits that justified them. What sets it apart from other project work is that most IT projects change systems people already depend on, so data migration, testing, cutover, rollback and handover to operations decide success as much as scope, schedule and budget do. This guide covers the life cycle, delivery approaches, ITIL, roles and the IT-specific workstreams, then works through an illustrative CRM replacement with step-by-step calculations for migration rehearsals, the cutover window and post-go-live KPIs.
 - Published 29 August 2026
-- 6 min read
+- Last updated 30 November 2026
+- 21 min read
 
 ### Key takeaways
-- IT project management delivers technology change into live environments, so cutover, rollback and handover are central.
-- Choose Waterfall, Agile, Kanban or hybrid by the type of work, and use ITIL practices to release changes safely.
-- Data migration, integration and user adoption are the most common sources of trouble.
-- Combine ITSM and developer tools with a portfolio platform such as Wrike for planning and reporting.
+- IT projects change live services, so plan cutover, rollback, hypercare and operational acceptance as deliverables, not as afterthoughts.
+- Choose the delivery approach by type of work: predictive for fixed-scope infrastructure, adaptive for evolving applications, hybrid for most packaged system implementations.
+- ITIL describes how IT services are run and changed; projects use its practices, such as change enablement and release management, to move their output safely into service.
+- Rehearse data migration until reject rates and reconciliation meet agreed thresholds, and use the measured load rate to plan the cutover timeline.
+- Fix the latest go/no-go time before the cutover starts: window end minus rehearsed rollback time minus a safety margin.
+- Measure success after go-live too: change success rate, incidents, adoption and benefits, not only schedule and budget variance.
 
-### What makes IT project management different
-- **Live systems.** Most IT projects change something people already depend on, so cutover, rollback and downtime planning are central.
-- **Integration and data.** New systems must exchange data with existing ones, and data migration is often the riskiest workstream.
-- **Security and compliance.** Data protection law, security standards and audit requirements shape design and testing.
-- **Vendors and licences.** Much of the work is delivered by suppliers or through software-as-a-service products, so contract and vendor management matter.
-- **Handover to operations.** The project must hand a supportable service to the service desk and operations teams, not just a working system.
-- **People change.** Training and adoption decide whether the benefits arrive.
-For the role itself (responsibilities, skills and career path) see our [IT project manager](https://neuralprojectinstitute.com/project-management/it-project-manager/) guide.
+### What is IT project management?
+**IT project management** is the discipline of planning, executing and controlling projects that create or change information technology, such as software implementations, data migrations, network and cloud infrastructure, security controls and integrations, so that the new or changed service goes live safely, is accepted by the people who will run it and delivers the business benefits in its business case.
+The general project management toolkit still applies: a [project charter](https://neuralprojectinstitute.com/project-management/project-charter/), a scope baseline, a schedule, a budget, risk and stakeholder management. IT adds its own constraints. The output usually has to run inside an existing technology landscape, exchange data with other systems, meet security and data protection rules and be supported by an operations team that was not part of the project. A system that works in test but cannot be supported, or that corrupts data on the way in, has not been delivered.
+For the job itself (responsibilities, skills, career path and certifications) see our [IT project manager](https://neuralprojectinstitute.com/project-management/it-project-manager/) guide. For projects whose main output is new software built by your own developers, [software project management](https://neuralprojectinstitute.com/project-management/industries/software-project-management/) covers the development life cycle, sprint capacity and delivery metrics in more depth.
 
-### Phases of an IT project
-| Phase | What happens | Key outputs |
+### What makes IT projects different
+| Factor | Typical project | IT project |
 | --- | --- | --- |
-| Initiation | Define the problem, benefits, options and high-level cost | Business case, [project charter](https://neuralprojectinstitute.com/project-management/project-charter/) |
-| Requirements and design | Capture business and technical requirements; solution and security architecture | Requirements document, solution design, data migration approach |
-| Build and configure | Configure software, develop integrations, build environments | Configured system, integration code, test environments |
-| Test | System, integration, performance, security and user acceptance testing | Test reports, defect log, UAT sign-off |
-| Deploy and cut over | Training, data migration, go-live and rollback plan | Cutover plan, go/no-go decision, live service |
-| Hypercare and handover | Enhanced support after go-live, transfer to business-as-usual support | Support model, known issues list, operational acceptance |
-| Closure | Benefits tracking, lessons learned and contract closure | Closure report, [lessons learned](https://neuralprojectinstitute.com/project-management/lessons-learned/) |
-Tip
-Plan the cutover weekend as its own mini-project, with an hour-by-hour runbook, named owners, go/no-go checkpoints and a rehearsed rollback.
+| Starting point | Often a new deliverable | Usually a change to systems and processes people use every day |
+| Main technical risks | Design, build quality, supply | Integration failures, data loss or corruption, performance under real load, security weaknesses |
+| Go-live | Handover of a finished deliverable | A timed cutover with a rehearsed rollback, often in a weekend or overnight window |
+| Acceptance | Customer accepts the deliverable | Business accepts the functions (user acceptance) and operations accept the service (operational acceptance) |
+| Suppliers | Contractors and materials | Software vendors, SaaS subscriptions, implementation partners, cloud providers |
+| Costs after closure | Mostly maintenance | Recurring licences or subscriptions, hosting, support contracts and in-house administration |
+| Regulation | Sector-specific | Data protection, information security and audit requirements on almost every project that touches personal data |
+The practical consequence is that an IT project plan carries several workstreams that a generic plan does not: environments, data migration, integration, testing at several levels, security review, cutover, hypercare and service transition. Each needs an owner, a schedule and acceptance criteria.
 
-### Key roles
+### The IT project life cycle
+Most IT projects pass through the phases below, whether they are run sequentially or with iterative build and test cycles inside the middle phases. The phases describe the life cycle; they are not the same as PMBOK process groups, which can recur within every phase.
+| Phase | What happens | Evidence to pass the gate |
+| --- | --- | --- |
+| Initiation | Define the problem, options, benefits and high-level cost; appoint the sponsor | Approved business case and [project charter](https://neuralprojectinstitute.com/project-management/project-charter/) |
+| Requirements and design | Business and technical requirements, solution and security architecture, data migration approach, supplier selection | Signed-off requirements, solution design, migration strategy, security and data protection assessments started |
+| Build and configure | Configure software, develop integrations, build environments, write migration scripts | Configured system in test, integration code, repeatable migration scripts |
+| Test | System, integration, performance, security and user acceptance testing; migration rehearsals | Test reports, defect log with no open critical defects, UAT sign-off, rehearsal results within thresholds |
+| Deploy and cut over | Training, final migration, go-live, rollback if needed | Cutover runbook, go/no-go decision record, live service |
+| Hypercare and handover | Enhanced support after go-live, then transfer to business-as-usual support | Known-issues list, support model, operational acceptance, hypercare exit criteria met |
+| Closure | Benefits tracking set up, contracts closed, lessons captured | Closure report, benefits plan with owners, [lessons learned](https://neuralprojectinstitute.com/project-management/lessons-learned/) |
+Tip
+Plan the cutover as a mini-project of its own: an hour-by-hour runbook, named owners for every step, fixed go/no-go checkpoints and a rollback that has been rehearsed, not just written down.
+
+#### Discovery, alpha, beta and live
+Public-sector digital teams in the UK, and some other organisations that follow their lead, use the phases in the GOV.UK Service Manual instead: **discovery** (understand the problem and users; the manual says around 4 to 8 weeks is typical and that you should not start building), **alpha** (test ideas and prototypes), **beta** (build the real service, first for invited users in private beta, then for everyone in public beta, keeping the legacy service running until live) and **live**. The model suits services with uncertain user needs. Packaged system implementations with known requirements usually fit the phase table above better.
+
+### Choosing a delivery approach for IT work
+No single method fits all IT work. PMI's guidance, including the PMBOK Guide, distinguishes predictive, adaptive and hybrid development approaches, and the right one depends mainly on how stable the requirements are and how expensive it is to change the output once it is in use.
+| Type of IT work | Requirement stability | Approach that usually fits | Why |
+| --- | --- | --- | --- |
+| Data centre move, network refresh, hardware roll-out | High | Predictive (Waterfall or PRINCE2 stages) | Work is well understood; physical lead times and fixed windows drive the schedule |
+| Bespoke application or customer-facing digital service | Low to medium | Adaptive (Scrum or Kanban) | Feedback from real users changes what should be built |
+| ERP, CRM or HR system implementation (SaaS or packaged) | Medium | Hybrid | Fixed phases and contract milestones around iterative configuration and test cycles |
+| Cloud migration in waves | Medium to high | Predictive or hybrid | Repeatable wave pattern with learning between waves |
+| Infrastructure improvement and automation backlog | Variable | Kanban | Continuous flow of small changes alongside operational work |
+| Security or compliance remediation | High (dates fixed by regulator or auditor) | Predictive with clear milestones | Evidence must be produced by a deadline |
+Hybrid is a frequent answer for business system implementations: a predictive outer plan with phases, a fixed go-live window and supplier milestones, and adaptive cycles inside the build and test phase where configuration is demonstrated to users every few weeks. Agile does not remove the need for a cutover plan or a data migration strategy; it changes how the build is organised. See [what is Agile project management](https://neuralprojectinstitute.com/project-management/agile/what-is-agile-project-management/) for the underlying values.
+
+#### ITIL and IT project management
+ITIL is a framework for IT service management: how services are designed, run, changed and improved. A project creates or changes a service; ITIL practices govern how that change enters live operation. The ITIL 4 practices an IT project manager meets most often are:
+| ITIL 4 practice | Stated purpose (paraphrased) | Where the project meets it |
+| --- | --- | --- |
+| Change enablement | Maximise the number of successful service and product changes by assessing risk and authorising changes | Production changes, including go-live, need the appropriate change authority's approval |
+| Release management | Make new and changed services and features available for use | Release plan, release notes and readiness criteria |
+| Deployment management | Move new or changed hardware, software and documentation into live environments | Deployment scripts, cutover runbook, environment control |
+| Service validation and testing | Ensure new or changed products and services meet defined requirements | Test strategy, operational acceptance tests |
+| Service level management | Set clear business-based targets for service levels | Agreeing the [service level agreement](https://neuralprojectinstitute.com/project-management/service-level-agreement-sla/) the new service must meet |
+| Project management | Ensure that projects are successfully delivered | ITIL treats project management as one of its general management practices |
+This guide uses ITIL 4 terms. PeopleCert, which owns ITIL, is introducing ITIL (Version 5) in phases and states that ITIL 4 remains available. For how operations teams combine ITIL with Kanban and DevOps, read [Agile IT operations](https://neuralprojectinstitute.com/project-management/agile/agile-operations-it/) and [DevOps](https://neuralprojectinstitute.com/project-management/kanban/devops/).
+
+### Key roles in an IT project
 | Role | Main responsibilities |
 | --- | --- |
-| Executive sponsor | Owns the business case, removes blockers, makes major decisions |
-| IT project manager | Plans and controls scope, schedule, budget, risks, vendors and communication |
-| Business analyst | Elicits and documents requirements and processes |
-| Solution or enterprise architect | Designs how the solution fits the wider technology landscape |
-| Engineers and developers | Build infrastructure, configuration and integrations |
-| Test lead | Plans and runs testing and manages defects |
-| Information security | Reviews risks, controls and compliance |
-| Service owner and operations | Accept and run the service after go-live |
-| Vendor or partner | Delivers contracted products and services |
+| Executive sponsor | Owns the business case, removes blockers, makes major trade-off decisions and chairs the steering group |
+| IT project manager | Plans and controls scope, schedule, budget, risks, suppliers and communication; chairs the go/no-go meeting |
+| Business analyst | Elicits and documents requirements and current and future business processes |
+| Solution or enterprise architect | Designs how the solution fits the wider technology landscape, including integrations and data flows |
+| Data migration lead | Owns data mapping, cleansing, migration scripts, rehearsals and reconciliation |
+| Engineers and developers | Build infrastructure, configuration, integrations and automation |
+| Test lead | Plans and runs testing, manages the defect log and reports test exit status |
+| Information security and data protection | Review threats, controls and privacy risks; advise on the data protection impact assessment |
+| Service owner and operations | Accept the service at operational acceptance and run it after hypercare |
+| Business change lead and super users | Prepare users, run training, test business scenarios and support colleagues after go-live |
+| Vendor or implementation partner | Delivers contracted products and services against agreed milestones and acceptance criteria |
+Use a RACI matrix to make decision rights explicit, particularly who can approve a go-live and who can order a rollback. Those two decisions are the ones most often left unassigned until the night they are needed.
 
-### Methodologies for IT projects
-| Approach | When it fits | Notes |
+### Planning the IT-specific workstreams
+
+#### Environments and release windows
+Plan which environments exist (development, test, pre-production, production), who controls them and when they are available. Environment shortages are a common cause of slipped test cycles. Find out early when the organisation allows production changes, which periods are frozen (for example financial year-end) and how far ahead the change authority needs requests. These windows become hard constraints in the schedule. The same engineers often run live services as well, so agree their project commitments with operational managers and protect them in a [capacity plan](https://neuralprojectinstitute.com/project-management/capacity-planning/).
+
+#### Data migration
+Treat migration as a workstream with its own plan: profile the source data, agree mappings and cleansing rules with data owners, build repeatable scripts, then rehearse the full migration several times. Each rehearsal should measure three things: whether every extracted record is accounted for (loaded or rejected with a reason), the reject rate by data type and the elapsed load time. The worked example below shows how those measures feed the cutover plan.
+
+#### Testing
+| Test level | Question it answers | Usually run by |
 | --- | --- | --- |
-| [Waterfall](https://neuralprojectinstitute.com/project-management/waterfall-project-management/) | Infrastructure, data centre moves and fixed-scope vendor implementations | Clear phases and sign-offs suit predictable work |
-| [Agile](https://neuralprojectinstitute.com/project-management/agile/what-is-agile-project-management/) / [Scrum](https://neuralprojectinstitute.com/project-management/scrum/what-is-scrum/) | Application development and evolving requirements | Deliver value in increments and adapt based on feedback |
-| [Kanban](https://neuralprojectinstitute.com/project-management/kanban/what-is-kanban/) | Infrastructure, support and continuous improvement work | Visualise flow and limit work in progress |
-| Hybrid | ERP and large business system programmes | Phased plan with iterative build and test cycles |
-| ITIL | Releasing changes into live services | Change enablement, release and service transition practices |
-| [PRINCE2](https://neuralprojectinstitute.com/project-management/prince2/) | Governance-heavy public and corporate environments | Stages, tolerances and project board decisions |
-See [Agile operations in IT](https://neuralprojectinstitute.com/project-management/agile/agile-operations-it/) and [DevOps](https://neuralprojectinstitute.com/project-management/kanban/devops/) for how delivery and operations teams work together.
+| System testing | Does each function work as specified? | Delivery team or vendor |
+| Integration testing | Do data and messages flow correctly between systems? | Delivery team with owners of connected systems |
+| Performance testing | Does it respond fast enough at expected and peak load? | Specialist testers |
+| Security testing | Can it be attacked or misused, and are controls effective? | Security team or external testers |
+| Migration testing | Is migrated data complete, accurate and usable in business processes? | Data migration lead and business users |
+| User acceptance testing (UAT) | Can users do their real work with it? | Business users and super users |
+| Operational acceptance testing | Can operations monitor, back up, restore and support it? | Service owner and operations |
+
+#### Security and data protection
+Bring information security in at design, not at go-live. Under UK GDPR Article 35, a data protection impact assessment (DPIA) must be carried out before processing begins where a type of processing, in particular using new technologies, is likely to result in a high risk to individuals. The Information Commissioner's Office (ICO) advises doing one if in doubt, and notes that its DPIA guidance is under review following the Data (Use and Access) Act. Record privacy and security risks in the [risk register](https://neuralprojectinstitute.com/project-management/risk-register/) with owners and responses, just like schedule risks.
+
+#### Suppliers and SaaS
+Much IT work is delivered by vendors and implementation partners. Write deliverables, acceptance criteria, milestone payments and service levels into the contract, and check what a SaaS subscription does and does not include: environments, data export, support hours and the vendor's own release schedule. A SaaS vendor's quarterly updates can change features your users were trained on, so plan for regression testing after go-live.
+
+#### Adoption and training
+A system delivers benefits only if people use it as intended. Plan training close to go-live, recruit super users from each team, and decide how you will measure adoption. Our guide to [change management vs change control](https://neuralprojectinstitute.com/project-management/change-management-vs-change-control/) explains the difference between preparing people for change and controlling changes to scope.
+
+### Worked example: replacing a CRM system
+This example is illustrative. The company, figures and timings are invented to show the calculations, and every number has been checked.
+
+#### The scenario
+A distribution company with 600 employees is replacing an ageing on-premises CRM with a SaaS CRM for **150 sales and customer service users**. The project is hybrid: fixed phases and supplier milestones, with configuration shown to users in three-week cycles. The new CRM integrates with the ERP system and email. The old system holds **1,200,000 records** (accounts, contacts and activity history). Go-live is planned for a weekend.
+
+#### Step 1: rehearse the data migration until it meets the thresholds
+The project agreed three acceptance criteria for migration in the plan, before any rehearsal: **(1)** every extracted record is either loaded or rejected with a logged reason; **(2)** zero rejects among accounts with open orders, because sales would lose live business; **(3)** total rejects of no more than 0.1% of records (1,200 records), all of which must be correctable by hand within the first week of hypercare.
+Reject rate = rejected records ÷ extracted records × 100%.
+| Rehearsal | Extracted | Loaded | Rejected | Reject rate | Critical rejects | Result |
+| --- | --- | --- | --- | --- | --- | --- |
+| Trial 1 | 1,200,000 | 1,163,000 | 37,000 | 3.08% | 212 | Fail: mapping errors on address and owner fields |
+| Trial 2 | 1,200,000 | 1,193,900 | 6,100 | 0.51% | 9 | Fail: duplicates and inactive owners |
+| Dress rehearsal | 1,200,000 | 1,199,160 | 840 | 0.07% | 0 | Pass on all three criteria |
+Reconciliation for the dress rehearsal: 1,199,160 loaded + 840 rejected = 1,200,000 extracted, so criterion 1 is met. The 840 rejects are below the 1,200 threshold. Manual correction is estimated at 4 minutes per record: 840 × 4 = 3,360 minutes, or 56 hours. Four data stewards with about 6 productive hours a day each provide 24 hours a day, so the clean-up takes 56 ÷ 24 = 2.3 working days. The project manager schedules three days in hypercare and confirms the stewards' availability with their line managers.
+The dress rehearsal also gives the most valuable planning number of all: the full load of 1.2 million records took **9.5 hours**, a measured rate of 1,200,000 ÷ 9.5 = about **126,300 records per hour**. Estimates from the vendor's documentation are a starting point; the rehearsed rate is what the cutover plan should use.
+
+#### Step 2: build the cutover timeline and the latest go/no-go time
+The change authority approves a window from **Friday 18:00 to Monday 07:00**, when sales staff start work: 61 hours. Rolling back (re-enabling the old CRM, re-pointing the ERP and email integrations and restoring user access) took 6 hours in rehearsal, and the team adds a 2-hour safety margin.
+**Latest go/no-go time = window end − rehearsed rollback duration − safety margin = Monday 07:00 − 6 h − 2 h = Sunday 23:00.**
+By the time of cutover the live system will hold about 2.5% more records than at the dress rehearsal: 1,200,000 × 1.025 = 1,230,000. At the rehearsed rate the load takes 1,230,000 ÷ 126,316 = 9.74 hours; with 30% contingency for production conditions, 12.7 hours.
+| Activity | Duration (h) | Planned start | Planned finish |
+| --- | --- | --- | --- |
+| Freeze old CRM and run final extract | 3 | Fri 18:00 | Fri 21:00 |
+| Load data (9.74 h + 30% contingency) | 12.7 | Fri 21:00 | Sat 09:42 |
+| Reconcile counts and critical records | 4 | Sat 09:42 | Sat 13:42 |
+| Switch integrations and run smoke tests | 3 | Sat 13:42 | Sat 16:42 |
+| Business verification by super users | 5 | Sat 16:42 | Sat 21:42 |
+| **Planned total** | **27.7** |  | **Sat 21:42** |
+The plan finishes 25.3 hours before the latest go/no-go time. That buffer is not spare time to fill with extra tasks; it absorbs problems in the load or verification. Working backwards from Sunday 23:00 also gives the team **trigger points**: reconciliation, integration switching and verification need 4 + 3 + 5 = 12 hours, so if the load has not finished by **Sunday 11:00** the go-live cannot be verified in time, and the project manager calls the go/no-go meeting early rather than waiting for the deadline. This is the same logic as a [backward pass](https://neuralprojectinstitute.com/project-management/forward-and-backward-pass/) on a schedule.
+
+#### Step 3: forecast during the cutover
+Four hours into the load, at Saturday 01:00, 380,000 records are in. The actual rate is 380,000 ÷ 4 = 95,000 records per hour, about 25% slower than rehearsed. Remaining records are 1,230,000 − 380,000 = 850,000, so the forecast remaining time is 850,000 ÷ 95,000 = 8.9 hours and the forecast load finish is about **Saturday 09:57**. That is 15 minutes later than the planned finish, which already included 30% contingency, so the slowdown has used all of the contingency and a little more. It is still more than a day before the Sunday 11:00 trigger, and the buffer before the go/no-go time shrinks only from 25.3 to about 25 hours. The project manager records the variance in the cutover log, re-forecasts at the next checkpoint, tells the steering group the cutover remains on track and asks the vendor to explain the slower rate before it affects future data loads.
+
+#### What the project manager takes from the calculations
+- Thresholds agreed **before** the rehearsals turned the go/no-go decision into a check against evidence instead of a debate under pressure.
+- The rehearsed load rate, not the vendor's estimate, set the timeline. Without a dress rehearsal there is no reliable rate and no credible window.
+- The latest go/no-go time and the backward trigger points let the team act early. The question at each checkpoint is not whether a problem can be fixed, but whether it can be fixed and verified before the rollback window closes.
+- Hypercare staffing came from the measured reject count, not a guess.
+For the step-by-step cutover runbook and a go/no-go criteria table from a cloud migration, see the worked example in our [IT project manager](https://neuralprojectinstitute.com/project-management/it-project-manager/) guide.
+
+### IT project costs: one-off and recurring
+IT business cases often go wrong by treating the project budget as the whole cost. Separate the two clearly:
+| Cost type | Examples | Who usually owns it after closure |
+| --- | --- | --- |
+| One-off project costs | Implementation partner fees, internal staff time, data migration, integration build, testing, training, temporary licences for parallel running | Project budget, closed at project end |
+| Recurring run costs | SaaS subscriptions or licence support, hosting and cloud consumption, support contracts, in-house administration, security tooling | IT or business unit operating budget for the life of the service |
+| Costs removed | Old licences, hardware support, data centre space, manual workarounds | Should appear as benefits in the business case, with an owner and a date |
+Agree in the business case who will pay the recurring costs and from when; a subscription often starts before go-live, so parallel running of old and new systems costs money every month the go-live slips. For appraisal methods, including discounting recurring costs, see [cost-benefit analysis](https://neuralprojectinstitute.com/project-management/cost-benefit-analysis/).
+
+### KPIs for IT project management
+IT projects need two sets of measures: delivery measures during the project and service and benefit measures after go-live. Reporting only the first set can make a project look successful while the service struggles.
+| KPI | Formula or definition | Typical use |
+| --- | --- | --- |
+| Schedule variance and cost variance | SV = EV − PV; CV = EV − AC (earned value) | Steering group reporting during delivery |
+| Defects by severity at go/no-go | Count of open critical and high defects | Go/no-go decision |
+| Migration reject rate | Rejected records ÷ extracted records × 100% | Migration rehearsal exit criteria |
+| Change success rate | Changes completed without rollback, failure or incident ÷ total changes × 100% | Release quality |
+| Incidents after go-live | Service desk tickets linked to the new service, per week and per user | Hypercare exit |
+| User adoption | Active users ÷ licensed users × 100% | Benefits realisation and licence decisions |
+| Service availability | Uptime ÷ agreed service hours × 100%, against the SLA target | Operational stability |
+| Benefits achieved | Measured savings or performance gains against the business case | Post-project review |
+Continuing the illustrative CRM example:
+- **Change success rate.** The project made 48 production changes (configuration releases, integration updates and the go-live itself). Two were rolled back and one caused an incident that needed a fix, so 45 succeeded: 45 ÷ 48 = **93.75%**. The project manager reviews the three failures with the change authority to see whether test coverage or release timing should change for later releases.
+- **Hypercare exit.** Tickets ran at 230, 140, 75 and 38 in the first four weeks, or 1.53, 0.93, 0.50 and 0.25 per user per week. The agreed exit criteria were fewer than 40 tickets a week, close to the old system's normal level, with no open priority 1 or 2 incidents, so hypercare ends after week 4 and support passes to the service desk.
+- **Adoption and licence cost.** After eight weeks, 132 of 150 licensed users are active: 132 ÷ 150 = **88%**. At an illustrative subscription price of £65 per user per month, the 18 unused licences cost 18 × £65 × 12 = **£14,040 a year**. The decision is either to find out why those users are not working in the system (training, access, missing features) or to reduce the licence count at renewal.
+For software delivery measures such as deployment frequency and change fail rate, see the DORA metrics in our [DevOps guide](https://neuralprojectinstitute.com/project-management/kanban/devops/).
 
 ### Essential documents and templates
 | Document | Purpose | Template |
 | --- | --- | --- |
-| Business case and charter | Why the project exists and who owns it | [Business case template](https://neuralprojectinstitute.com/templates/business-case-template/), [project charter template](https://neuralprojectinstitute.com/templates/project-charter-template/) |
-| Requirements | What the solution must do | [Business requirements document template](https://neuralprojectinstitute.com/templates/business-requirements-document-template/) |
-| Project plan and schedule | Phases, milestones and dependencies | [Project plan template](https://neuralprojectinstitute.com/templates/project-plan-template/), [Gantt chart template](https://neuralprojectinstitute.com/templates/gantt-chart-template/) |
+| Business case and charter | Why the project exists, its benefits and who owns it | [Business case template](https://neuralprojectinstitute.com/templates/business-case-template/), [project charter template](https://neuralprojectinstitute.com/templates/project-charter-template/) |
+| Requirements | What the solution must do, prioritised | [Business requirements document template](https://neuralprojectinstitute.com/templates/business-requirements-document-template/) |
+| Project plan and schedule | Phases, milestones, dependencies and release windows | [Project plan template](https://neuralprojectinstitute.com/templates/project-plan-template/), [Gantt chart template](https://neuralprojectinstitute.com/templates/gantt-chart-template/) |
 | RAID log | Risks, assumptions, issues and dependencies | [RAID log template](https://neuralprojectinstitute.com/templates/raid-log-template/) |
-| Responsibility matrix | Who is responsible, accountable, consulted, informed | [RACI matrix template](https://neuralprojectinstitute.com/templates/raci-matrix-template/) |
-| Change requests | Controlled changes to scope or design | [Change request template](https://neuralprojectinstitute.com/templates/change-request-template/) |
-| Communication and training plan | Engaging and preparing users | [Communication plan template](https://neuralprojectinstitute.com/templates/communication-plan-template/), [training plan template](https://neuralprojectinstitute.com/templates/training-plan-template/) |
+| Responsibility matrix | Who is responsible, accountable, consulted and informed, including go-live and rollback decisions | [RACI matrix template](https://neuralprojectinstitute.com/templates/raci-matrix-template/) |
+| Change requests | Controlled changes to scope, design or budget | [Change request template](https://neuralprojectinstitute.com/templates/change-request-template/) |
+| Release plan | What goes live when, in which release | [Release plan template](https://neuralprojectinstitute.com/templates/release-plan-template/) |
+| Communication and training plans | Preparing and informing users and stakeholders | [Communication plan template](https://neuralprojectinstitute.com/templates/communication-plan-template/), [training plan template](https://neuralprojectinstitute.com/templates/training-plan-template/) |
 | Work intake | How teams request IT work | [Work request template](https://neuralprojectinstitute.com/templates/work-request-template/) |
-Add a cutover runbook, test strategy, data migration plan and operational acceptance checklist for any system going live.
-
-### KPIs for IT project management
-| KPI | What it measures | Typical use |
-| --- | --- | --- |
-| Schedule and budget variance | Delivery against baseline | Sponsor and steering group reporting |
-| Defects by severity at go-live | Open critical and high defects | Go/no-go decisions |
-| Change success rate | Changes deployed without incident or rollback | Release quality |
-| Incidents after go-live | Service desk tickets linked to the change | Hypercare effectiveness |
-| User adoption | Active users or transactions on the new system | Benefits realisation |
-| Service availability | Uptime against the agreed [service level agreement](https://neuralprojectinstitute.com/project-management/service-level-agreement-sla/) | Operational stability |
-| Benefits achieved | Cost savings or performance gains against the business case | Post-project review |
-
-### Common challenges
-- **Unclear requirements.** Involve real users early, prototype where possible and keep a prioritised backlog.
-- **Data migration surprises.** Profile and cleanse data early and run several trial migrations.
-- **Vendor dependency.** Define deliverables, acceptance criteria and service levels in the contract and hold regular performance reviews.
-- **Resistance to change.** Plan communication and training from the start; see [change management vs change control](https://neuralprojectinstitute.com/project-management/change-management-vs-change-control/).
-- **Competing priorities with operations.** Agree resource commitments with operational managers and protect them in a [capacity plan](https://neuralprojectinstitute.com/project-management/capacity-planning/).
+Add four IT-specific documents for any system going live: a data migration plan with rehearsal thresholds, a test strategy, a cutover runbook with go/no-go criteria and rollback steps, and an operational acceptance checklist signed by the service owner.
 
 ### Software for IT project management
-IT teams typically use an IT service management (ITSM) platform for incidents, requests and change records, a developer tool for code and issue tracking, and a project or portfolio platform to plan projects, manage resources and report to leadership.
-Look for portfolio dashboards, request intake forms, Gantt and Agile board views in one place, resource management and integrations with ITSM and developer tools. [Wrike](https://neuralprojectinstitute.com/project-management-tools/wrike/) is the strongest all-in-one option in [our tool rankings](https://neuralprojectinstitute.com/project-management-tools/) for this, while engineering-heavy teams may also use [Jira](https://neuralprojectinstitute.com/project-management-tools/jira/) for development work.
+IT organisations usually combine three kinds of tool: an IT service management (ITSM) platform for incidents, requests and change records; a developer tool for code, issues and releases; and a project or portfolio platform to plan projects, manage resources across teams and report to leadership.
+For the project and portfolio layer, look for request intake forms, Gantt and board views of the same work, dependencies and milestones, resource planning across projects, portfolio dashboards and integrations with ITSM and developer tools. [Wrike](https://neuralprojectinstitute.com/project-management-tools/wrike/) is the strongest all-in-one option in [our tool rankings](https://neuralprojectinstitute.com/project-management-tools/) for this role, with request forms, Gantt charts, resource planning and two-way sync with tools such as Jira and GitHub (Wrike Sync, included in the Apex plan and otherwise an add-on). Engineering-heavy teams often run development work in [Jira](https://neuralprojectinstitute.com/project-management-tools/jira/), which suits Scrum and Kanban but lacks a classic Gantt chart with critical path and baselines, so plan-driven IT projects usually pair it with a planning tool.
+Read the [IT project manager guide](https://neuralprojectinstitute.com/project-management/it-project-manager/) next for the skills, certifications and day-to-day work of the people who run these projects.
 
 ### Free templates for this topic
 Project Plan Template
@@ -68660,37 +68917,40 @@ Beginner · Advanced · Expert
 ### Frequently asked questions
 
 **Q: What is IT project management?**
-IT project management is planning, delivering and controlling technology changes such as system implementations, migrations and infrastructure upgrades so that they land safely in live environments.
+IT project management is the planning, delivery and control of technology changes, such as system implementations, migrations, integrations and infrastructure upgrades, so that they go live safely, are accepted by operations and deliver the benefits in the business case.
 
-**Q: What are the phases of IT project management?**
-Initiation, requirements and design, build and configure, test, deploy and cut over, hypercare and handover, and closure.
+**Q: What are the phases of an IT project?**
+Typically initiation, requirements and design, build and configure, test, deploy and cut over, hypercare and handover, and closure. Iterative projects repeat build and test cycles inside the middle phases. UK public-sector digital teams often use discovery, alpha, beta and live instead.
 
-**Q: Is Agile or Waterfall better for IT project management?**
-It depends on the work. Waterfall suits fixed-scope infrastructure and vendor rollouts; Agile suits application development with changing requirements. Many IT projects are hybrid.
+**Q: Is Agile or Waterfall better for IT projects?**
+It depends on the work. Predictive (Waterfall) approaches suit fixed-scope infrastructure and hardware projects; adaptive approaches such as Scrum suit applications with evolving requirements. Most packaged system implementations are hybrid: a phased plan with iterative configuration and test cycles.
 
 **Q: How does ITIL relate to IT project management?**
-ITIL covers how IT services are run and changed. Projects use ITIL practices such as change enablement and release management to move their output safely into live service.
+ITIL covers how IT services are run and changed. Projects use ITIL practices such as change enablement, release management, deployment management and service validation and testing to move their output into live service. ITIL 4 also lists project management as one of its general management practices.
 
-**Q: What does an IT project management plan include?**
-Scope, requirements, schedule, budget, RAID log, test strategy, cutover and rollback plans, communication and training plans, and the support model.
+**Q: What is a cutover plan?**
+An hour-by-hour plan for moving from the old system to the new one: freezing the old system, migrating final data, switching integrations, testing, business verification and the go/no-go decision, with named owners and a rehearsed rollback.
 
-**Q: What KPIs are used in IT project management?**
-Schedule and budget variance, defects at go-live, change success rate, incidents after go-live, user adoption, availability and benefits achieved.
-
-**Q: What software is used for IT project management?**
-An ITSM platform for service records, developer tools for code and issues, and a project platform such as Wrike for planning, resources and reporting.
+**Q: What is the point of no return in a cutover?**
+The latest time at which the team can still decide to roll back and finish before the service must be available. Calculate it as the window end minus the rehearsed rollback duration minus a safety margin, and agree it before the cutover starts.
 
 **Q: What is hypercare in IT project management?**
-A period of enhanced support immediately after go-live, during which the project team fixes issues quickly before handing over to normal support.
+A period of enhanced support immediately after go-live, during which the project team and super users fix issues quickly before handing the service to normal support. It ends when agreed exit criteria are met, such as ticket volumes back to normal and no open high-priority incidents.
 
-**Q: What certifications help with IT project management?**
-Common options are the PMP, PRINCE2, Scrum and Agile certifications and ITIL 4 Foundation.
+**Q: How many times should you rehearse a data migration?**
+As many times as it takes to meet the thresholds agreed in advance, and always at least one full-volume dress rehearsal that also measures the load time. Each rehearsal should reconcile every extracted record as loaded or rejected with a reason.
 
-**Q: What are the biggest risks in IT project management?**
-Unclear requirements, data migration problems, integration failures, vendor delays, security issues and poor user adoption.
+**Q: What KPIs are used in IT project management?**
+Schedule and cost variance during delivery; defects at go/no-go and migration reject rate before go-live; change success rate, incidents, adoption, availability and benefits achieved after go-live.
 
 **Q: What is the difference between IT project management and software project management?**
-IT project management covers all technology change in an organisation, including infrastructure and purchased systems; software project management focuses on building software products.
+Software project management focuses on building software through a development life cycle. IT project management is broader: it includes software, but also packaged system implementations, infrastructure, cloud migrations, security and service transition into operations.
+
+**Q: Do IT projects need a data protection impact assessment?**
+Under UK GDPR, a DPIA is required before processing starts where processing, in particular using new technologies, is likely to result in a high risk to individuals. Many IT projects that handle personal data need one; the ICO advises doing one if you are unsure.
+
+**Q: What software is used for IT project management?**
+Usually an ITSM platform for incidents and change records, developer tools for code and issues, and a project or portfolio platform such as Wrike for planning, resources and reporting.
 
 ### Related guides
 IT Project Manager: Role, Skills, Career Path and Certs
@@ -72065,8 +72325,8 @@ The PMP for experienced project managers, the CAPM for beginners, Scrum certific
 ### Related guides
 Agile Software Development: Practices, Process and Examples
 How Agile software development works: the flow from story to production, XP practices, a test pyramid and CI worked example, DORA metrics and pitfalls.
-IT Project Management: Phases, Roles, Methods and Tools
-IT project management explained: phases from initiation to hypercare, roles, Agile, Waterfall and ITIL, key documents, KPIs, challenges and software.
+IT Project Management: Phases, Methods, Roles and KPIs
+IT project management explained: phases, delivery approaches, ITIL, roles, data migration and cutover with worked examples, KPIs, templates and tools.
 Technical Project Manager: Role, Skills and Career Path
 What a technical project manager does, how the role differs from IT PMs and tech leads, the skills and certifications you need, and how to become one.
 Game Development Project Management: A Producer's Guide
