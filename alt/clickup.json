@@ -1,0 +1,38 @@
+{
+ "Wrike": {
+  "lead": "Wrike answers the AI-cost reason most clearly: AI Essentials is included from the $10 Team plan, and Business at $25 per user/month adds a pooled allowance of AI Elite actions for Copilot and agents, although heavy agent use draws that allowance down. It also offers more mature resource, financial and portfolio controls than ClickUp on its quote-based Pinnacle plan. It is not a cure for setup fatigue, since configuring Wrike well also takes time, and some long-term users report frustration when features change or are retired.",
+  "best_for": "Growing organisations and PMOs that want ClickUp's breadth with deeper resource and portfolio management and AI included in the plan, and that will invest in setup."
+ },
+ "monday.com": {
+  "lead": "monday.com addresses the overwhelm reason best: new users understand a board in minutes, templates give a working start, and it scores 9/10 for ease of use in our review against ClickUp's 7/10. AI is included in paid plans through a monthly pool of credits (at least 1,000 on Basic, rising to 3,000 on Pro), though heavy agent use means buying more. It is not free of performance complaints, as Capterra reviewers report slowdowns on very large boards, and seat buckets with a three-seat minimum can leave small teams paying for unused seats.",
+  "best_for": "Non-technical teams that found ClickUp too dense and want a visual tool they can adopt quickly, with AI credits included in the plan."
+ },
+ "Asana": {
+  "lead": "Asana answers the setup and overwhelm reasons with a clean, consistent interface and rules that are quick to set up, and its paid plans include AI Teammates, Dash and AI Studio rather than selling AI as a separate add-on. That AI is metered, with allowances per account and paid top-ups for heavier use. Asana does not escape the performance complaints that push teams away from ClickUp, as some Capterra reviewers report slow loading and glitches on very large projects, and goals, portfolios and workload require the $24.99 Advanced plan.",
+  "best_for": "Cross-functional teams that want a calmer, easier task tool than ClickUp, with goals and portfolios available as they grow."
+ },
+ "Jira": {
+  "lead": "Jira suits teams leaving ClickUp because they want specialist Agile tooling rather than less of it: backlogs, sprints, story points and burndown and velocity reports are mature and available on every plan, and Rovo AI is included on all paid plans rather than sold as an add-on. It does not solve the setup or performance reasons, because Jira needs an administrator, has a steep learning curve, and Capterra reviewers report slowness on large sites. Its Free plan covers up to 10 users.",
+  "best_for": "Software and IT teams that used ClickUp for sprints and now want dedicated Scrum and Kanban tooling linked to their code."
+ },
+ "Notion": {
+  "lead": "Notion appeals to ClickUp users whose main use was Docs and wikis, and it packages AI differently: Notion AI, including Notion Agent, AI Meeting Notes and Enterprise Search, is included on the $20 Business plan, with only Custom Agents running on paid credits. It does not remove the setup reason, because project systems in Notion are built from databases you design yourself, and Capterra reviewers describe it as sluggish with large content. It also lacks the native time tracking and workload view that ClickUp offers.",
+  "best_for": "Docs-first product and content teams that want writing, wikis and lightweight project tracking in one workspace, with AI included on Business."
+ },
+ "Smartsheet": {
+  "lead": "Smartsheet reduces the learning burden for spreadsheet users, because its grid looks and behaves like Excel, and its pricing page lists core AI tools such as Smart Assist, Smart Columns and formula generation on every plan rather than as an add-on. It is a different kind of tool from ClickUp, with no free plan, a less visual interface than board-first tools and limited sprint tooling. Users also report performance concerns on large, formula-heavy sheets, so test it with realistic data before moving off ClickUp for speed.",
+  "best_for": "Operations, finance and PMO teams that think in rows and columns and want structured plans and roll-up reporting without a separate AI add-on."
+ },
+ "Microsoft Planner": {
+  "lead": "Microsoft Planner answers the overwhelm reason for Microsoft 365 organisations: basic task boards are included in most business subscriptions, take minutes to set up inside Teams, and score 4.5/5 for ease of use on Capterra. It does not help on AI cost, since AI requires a Microsoft 365 Copilot licence at $30 per user/month, and Microsoft's frequent product changes can unsettle familiar workflows much as ClickUp's updates do. Reporting is basic without Power BI, and automation depends on Power Automate.",
+  "best_for": "Microsoft 365 organisations that want simpler task management inside Teams and Outlook, with premium scheduling available when a project needs it."
+ },
+ "Trello": {
+  "lead": "Trello is the most direct answer to ClickUp's complexity: it scores 10/10 for ease of use in our review, most small teams are running within an hour, and AI features such as board creation, checklists and summaries are included from the $5 Standard plan. The cost is depth, since there are no native task dependencies, resource management or portfolio reporting, and filling those gaps with third-party Power-Ups adds cost and complexity. Boards can also become cluttered as projects grow.",
+  "best_for": "Small teams that used only a fraction of ClickUp and want simple, inexpensive Kanban boards with almost no setup."
+ },
+ "Basecamp": {
+  "lead": "Basecamp removes ClickUp's configuration work almost entirely: setup takes minutes, there are no custom fields or workflow engine to design, and every project page works the same way. It does not answer the AI reason by including AI, because it has no built-in AI features as of October 2026, only API and CLI access for agents you run yourself. Paid plans charge a flat monthly price with no per-user fees, but task dependencies, sprints and resource management are not part of the product.",
+  "best_for": "Agencies and small teams that want calm, communication-centred projects with clients rather than ClickUp's breadth, at a flat monthly price."
+ }
+}

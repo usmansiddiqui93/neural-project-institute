@@ -1,0 +1,38 @@
+{
+ "Wrike": {
+  "lead": "Wrike is the strongest answer here to Asana's lighter resource and financial tracking: its Pinnacle plan adds advanced resource and capacity planning, budgeting and financial tracking, and its workload view and time tracking with approved timesheets help managers rebalance work. Interactive Gantt charts with critical path and baselines start on the $10 Team plan, filling a gap our Asana review notes in its Gantt view. The limits are cost and effort: Pinnacle is quote-based, setup takes time, and Capterra reviewers also describe Wrike's notifications as excessive, so switching will not on its own cure notification volume.",
+  "best_for": "Growing teams, PMOs and professional services firms that have outgrown Asana's resource and financial controls and are willing to invest time in setup."
+ },
+ "monday.com": {
+  "lead": "monday.com partly answers the Advanced-plan reason: time tracking and the workload view arrive on Pro at $19 per seat/month billed annually, below Asana Advanced at $24.99 per user, although full portfolio and resource management needs Enterprise. It does not fix the free-plan limit, because its Free plan is also capped at two seats, and paid seats are sold in buckets with a three-seat minimum. Capterra reviewers report notification overload too, so agree notification habits early whichever tool you pick.",
+  "best_for": "Non-technical teams that want a more visual, customisable alternative to Asana and can budget for Pro to get time tracking and workload views."
+ },
+ "ClickUp": {
+  "lead": "ClickUp tackles two of the main reasons for leaving Asana head-on: its Free Forever plan allows unlimited members, and native time tracking, Goals and Portfolios start on the $7 Unlimited plan rather than a higher tier. Portfolio-level workload management and unlimited dashboards come with Business at $12 per user/month billed annually, still well below Asana Advanced. The trade-offs are a denser interface, a 60MB storage limit on the free plan, AI sold as a separate add-on, and notification volume that reviewers complain about here as well.",
+  "best_for": "Budget-conscious teams that want time tracking, goals and portfolios without paying for an advanced tier, and have someone to design the setup."
+ },
+ "Notion": {
+  "lead": "Notion suits teams leaving Asana because their briefs, specs and meeting notes sit in a separate tool, not because they need more resource control: it has no native time tracking, workload view or resource management, so it does not address the Advanced-plan or resource-tracking reasons. What it offers instead is documents, wikis and project databases with board, timeline and sprint views in one workspace, at $10 per member/month on Plus. Its Free plan limits blocks once a workspace has two or more members, and Notion AI requires the $20 Business plan.",
+  "best_for": "Docs-heavy product, content and start-up teams that want specs, wikis and lightweight project tracking together and do not rely on time tracking or workload views."
+ },
+ "Trello": {
+  "lead": "Trello answers Asana's free-plan and price reasons rather than its feature ones: the Free plan supports up to 10 collaborators per Workspace with unlimited cards and Power-Ups, and Standard costs $5 per user/month billed annually. It has no native task dependencies, workload, portfolio or resource management, so teams leaving Asana for deeper resource tracking will find less, not more. Timeline, table, calendar and dashboard views also need Premium at $10 per user/month.",
+  "best_for": "Small teams whose work fits on a Kanban board and who want a larger free plan and lower paid prices than Asana offers."
+ },
+ "Smartsheet": {
+  "lead": "Smartsheet responds to Asana's lighter resource and financial tracking with workload tracking from the $19 Business plan, a Resource Management add-on covering capacity planning, time tracking and project budgets, and Portfolios on Enterprise. Gantt charts with dependencies and critical path are included on every plan, starting with Pro at $9 per member/month billed yearly. It does not help with the free-plan reason, because there is no free plan, and the add-ons and quote-based portfolio tools raise the total cost.",
+  "best_for": "Spreadsheet-minded operations, finance and PMO teams that need more scheduling, roll-up reporting and resource control than Asana provides."
+ },
+ "Jira": {
+  "lead": "Jira answers the free-plan reason for software teams: its Free plan covers up to 10 users with Scrum and Kanban boards, backlogs, the timeline, reports and basic automation, against Asana Personal's limit of two seats per project and team. Premium adds Plans for cross-team dependencies and capacity, but Jira has no classic Gantt chart with critical path and no built-in financial tracking, so it is not a stronger choice for resource or budget control. Notifications can also become noisy on busy spaces, and non-technical staff usually find it harder to learn than Asana.",
+  "best_for": "Software, IT and product teams that coordinate in Asana today but need full Scrum and Kanban tooling linked to their code."
+ },
+ "Microsoft Planner": {
+  "lead": "Microsoft Planner addresses Asana's pricing reasons for organisations already on Microsoft 365: basic Planner is included in most business subscriptions, and Plan 1 at $10 per user/month (paid yearly) adds timelines, dependencies, sprints, goals and the People view for spotting over-allocation. Plan 3 at $30 adds baselines, critical path and the Assignments view for setting effort by person. The limits are reporting that stays basic without Power BI, no built-in rules engine, and no stand-alone free plan for anyone outside Microsoft 365.",
+  "best_for": "Microsoft 365 and Teams organisations that want simple task boards plus affordable scheduling without adding another vendor."
+ },
+ "Basecamp": {
+  "lead": "Basecamp takes the opposite route to Asana's tiered per-user plans: paid plans have a flat monthly price with no per-user fees, from $25 for Freelancer to $299 a month billed annually for Unlimited, so adding clients does not raise the bill. It does not answer the resource and financial reasons, as it has no workload, capacity or budget management and no task dependencies. Notification volume is a common complaint about Basecamp as well, and its Free plan is limited to one project and five users.",
+  "best_for": "Agencies and small businesses that mainly need calm project communication with clients and prefer a predictable flat price to per-user plans."
+ }
+}

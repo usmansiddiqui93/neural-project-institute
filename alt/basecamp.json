@@ -1,0 +1,38 @@
+{
+ "Wrike": {
+  "lead": "Wrike closes most of the gaps that push teams off Basecamp: interactive Gantt charts with all four dependency types start on the $10 Team plan, and the platform adds workload views, shareable dashboards, custom fields, built-in AI and Slack and Microsoft Teams integrations, while guest access keeps clients involved. The trade-off is cost and complexity at scale. Team is capped at 15 users, so a 40-person team on Business would pay about $1,000 a month against Basecamp Studio's flat $59, and a good setup takes far longer.",
+  "best_for": "Agencies, marketing teams and PMOs that have outgrown Basecamp and now need scheduling, workload planning, approvals and reporting with clients still involved."
+ },
+ "monday.com": {
+  "lead": "monday.com adds the structure Basecamp deliberately leaves out while keeping much of its approachability: custom columns, timeline and Gantt views with dependencies from the $12 Standard plan, dashboards that combine several boards, and integrations with Slack and Microsoft Teams. Paid plans include AI credits and unlimited free viewers, and guests can join from Standard. The trade-off is pricing, because seats are sold in buckets with a three-seat minimum, automations are capped by plan, and workload views and time tracking need Pro at $19 per seat/month.",
+  "best_for": "Agencies and small businesses that want Basecamp's ease of adoption with structured boards, timelines and dashboards, and can manage per-seat pricing."
+ },
+ "Asana": {
+  "lead": "Asana fills Basecamp's structure and scheduling gaps from the Starter plan, with custom fields, task dependencies, timeline and Gantt views, dashboards, forms and unlimited automations, and it integrates with Slack and Microsoft Teams. Unlimited free guests on paid plans keep client collaboration affordable, and AI Teammates and AI Studio are included on paid plans. Workload views and portfolios need the $24.99 Advanced plan, and Asana does not describe critical path analysis for its Gantt view.",
+  "best_for": "Teams that need Basecamp-style client collaboration with structured tasks, timelines and goals, and are comfortable with per-user pricing."
+ },
+ "Notion": {
+  "lead": "Notion answers the custom-structure and AI reasons better than the planning ones: databases take whatever properties you need, timeline views show dependencies, and Notion AI is included on the $20 Business plan. It suits teams whose Basecamp use centred on Docs & Files and message boards, since pages, wikis and projects share one workspace. Resource and workload planning are still missing, as Notion has no native time tracking or workload view, and dashboards must be assembled by hand.",
+  "best_for": "Remote and document-led teams that want Basecamp's written, asynchronous style with richer docs, wikis and customisable project databases."
+ },
+ "Trello": {
+  "lead": "Trello addresses only some of Basecamp's gaps: custom fields and AI features arrive on the $5 Standard plan, built-in automation runs on every plan, and it connects with Slack and Microsoft Teams. It still has no task dependencies, resource management or portfolio reporting, so it does not solve the scheduling and workload reasons. Teams that rely on Basecamp's message boards, check-ins and docs will need to pair it with other tools.",
+  "best_for": "Small teams that mostly used Basecamp's Card Table and want low-cost, per-user Kanban boards with automation."
+ },
+ "ClickUp": {
+  "lead": "ClickUp covers almost every reason on Basecamp's list at a low per-user price: Gantt charts with dependencies and critical path, custom fields, native time tracking and resource management from the $7 Unlimited plan, sprints for Agile work, and native Slack and Microsoft Teams integrations. Unlimited dashboards and sprint points need Business at $12 per user/month billed annually. The trade-offs are complexity that runs against Basecamp's calm design, and AI that costs $9 to $28 per user/month extra.",
+  "best_for": "Budget-conscious teams that need scheduling, sprints, time tracking and docs in one tool and have someone to design the setup."
+ },
+ "Smartsheet": {
+  "lead": "Smartsheet answers Basecamp's scheduling and reporting gaps most directly: Gantt charts with dependencies and critical path are on every plan, cross-sheet reports roll many projects up into dashboards, and typed columns give the custom structure Basecamp lacks. Workload tracking starts on Business at $19 per member/month billed yearly, core AI tools are listed on every plan, and it integrates with Slack and Microsoft Teams. Its grid-first interface is less inviting for clients than Basecamp, and there is no free plan.",
+  "best_for": "Operations, construction and PMO teams leaving Basecamp for date-driven schedules, roll-up reporting and governance, with stakeholders comfortable in a spreadsheet grid."
+ },
+ "Jira": {
+  "lead": "Jira answers the Agile reason that Basecamp does not try to address: backlogs, sprints, story points and Agile reports such as burndown and velocity are on every plan, including the Free plan for up to 10 users. It integrates with Slack and Microsoft Teams, and Rovo AI is included on paid plans. It is not a replacement for Basecamp's client communication, though, because it is complex to administer, has no built-in documents and offers no classic Gantt chart with critical path.",
+  "best_for": "Software teams that ran development work in Basecamp and now need proper Scrum and Kanban tooling, with client communication handled elsewhere."
+ },
+ "Microsoft Planner": {
+  "lead": "Microsoft Planner fixes Basecamp's missing Teams integration by working inside Teams and Outlook, and Plan 1 at $10 per user/month (paid yearly) adds a Timeline (Gantt) view with dependencies, milestones, sprints and up to ten custom fields per plan. Plan 3 at $30 adds baselines and critical path. It is built for internal teams rather than client work, since external people must be set up as guests in your Microsoft 365 tenant, and AI needs a separate $30 Copilot licence.",
+  "best_for": "Microsoft 365 organisations whose Basecamp projects are mainly internal and that want scheduling inside Teams and Outlook."
+ }
+}
