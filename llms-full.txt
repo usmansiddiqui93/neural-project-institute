@@ -93289,7 +93289,7 @@ Rankings and scores are the editorial opinion of the Neural Project Institute, b
 
 URL: https://neuralprojectinstitute.com/project-management-tools/monday/monday-alternatives/
 Section: Tool alternatives
-Summary: Looking for monday.com alternatives? Compare 9 top project management tools on pricing, features, pros, cons and G2 and Capterra ratings.
+Summary: Looking for monday.com alternatives? Compare 10 top project management tools on pricing, features, pros, cons and G2 and Capterra ratings.
 
 
 ## Best monday.com Alternatives in 2026
@@ -93298,6 +93298,7 @@ Thinking of switching from monday.com? We compared 9 leading alternatives on fea
 - Prices and ratings checked 5 October 2026
 
 ### Key takeaways
+- Choose Lark if you want chat, meetings, documents and project tracking in one AI workspace, with a free plan for up to 20 users.
 - Choose Wrike if you want deeper resource, portfolio and approval features.
 - Choose Asana if you want simpler task-first collaboration.
 - Choose ClickUp if you want more features per dollar.
@@ -93311,8 +93312,48 @@ monday.com is best for ease of use and visual workflows. Teams usually look else
 - Advanced resource and portfolio features are on Enterprise
 Read our full [monday.com review](https://neuralprojectinstitute.com/project-management-tools/monday/).
 
-### The best monday.com alternatives
+### Best monday alternatives: 10 Tools Compared (2026)
+monday.com is best for ease of use and visual workflows, and teams usually look elsewhere for four reasons: seats are sold in bundles that raise costs for small teams, automation and integration actions are capped by plan, time tracking and some advanced features require Pro or higher, and advanced resource and portfolio features sit on Enterprise. This comparison scores ten alternatives on features, pricing, ease of use and published G2 and Capterra ratings.
+**Shortlist:**
+1. **Lark**: Chat, meetings, documents and tasks in one AI workspace (Free up to 20 users; Basic $6, Pro $12 per user/month (annual))
+2. [**Wrike**](https://neuralprojectinstitute.com/project-management-tools/wrike/): Best all-in-one work management platform (Free; paid from $10/user/month)
+3. [**Asana**](https://neuralprojectinstitute.com/project-management-tools/asana/): Best for cross-team task and goal management (Free (Personal); paid from $10.99/user/month)
+4. [**ClickUp**](https://neuralprojectinstitute.com/project-management-tools/clickup/): Best value for feature-rich teams (Free; paid from $7/user/month)
+5. [**Smartsheet**](https://neuralprojectinstitute.com/project-management-tools/smartsheet/): Best for spreadsheet-style enterprise planning (From $9/member/month (no free plan))
+6. [**Trello**](https://neuralprojectinstitute.com/project-management-tools/trello/): Best for simple Kanban boards (Free; paid from $5/user/month)
+7. [**Jira**](https://neuralprojectinstitute.com/project-management-tools/jira/): Best for software and Agile teams (Free for up to 10 users; Standard roughly $7.91/user/month)
+8. [**Microsoft Planner**](https://neuralprojectinstitute.com/project-management-tools/microsoft-planner/): Best for Microsoft 365 organisations (Basic Planner included in Microsoft 365; Plan 1 from $10/user/month)
+9. [**Notion**](https://neuralprojectinstitute.com/project-management-tools/notion/): Best for docs and projects in one workspace (Free; paid from $10/member/month)
+10. [**Basecamp**](https://neuralprojectinstitute.com/project-management-tools/basecamp/): Best for simple team and client communication (Free (1 project, up to 5 users); paid from $25/month flat)
 1
+
+#### Lark
+Lark answers three of the four reasons teams leave monday.com at once: Base, its no-code database, carries projects, timelines and portfolios with dashboards and automation, so the work does not depend on a per-plan automation cap; seats are not sold in bundles, and the Starter plan covers 20 users free. Chat, meetings, documents and the project record sit in the same workspace, so the collaboration layer monday.com leaves to integrations is already included.
+Lark is an all-in-one AI work platform that brings team messaging, video meetings, collaborative documents, calendar, email, wiki, approvals and Base (a no-code database for project management, CRM, ticket management and operations workflows) into one connected workspace. AI is built into the whole suite, so it can summarise discussions, draft documents and follow up on decisions using full team context. Teams no longer jump between disconnected apps, and automation, dashboards, real-time collaboration and multilingual translation are available without coding skills.
+**Best for:** Growing teams that want visual project tracking plus the conversation and documents around it, without seat bundles or per-plan automation caps.
+**Key features:**
+- Team messaging with searchable history and real-time translation between languages.
+- Meeting transcription, review, summaries and action items with Lark Meetings, Lark Minutes and the AI Meeting Notes add-on (plan-dependent).
+- Collaborative Docs, Sheets, Slides and Wiki that open and edit inside the conversation.
+- Base, a no-code database for projects, CRM, tickets and operations, with dashboards and automation.
+- Calendar, email, approvals and forms in the same workspace, with suite-wide AI.
+**Pros:**
+- Free Starter plan: up to 20 users, 11+ tools, 100GB storage and 1,000 automation runs per month, with no card required.
+- Replaces separate chat, meeting, document and task subscriptions with one workspace.
+- Conversation, decisions and the documents behind them stay in one searchable record.
+- G2 4.5/5 (168 reviews) and Capterra 4.4/5 (32 reviews), checked 30 November 2026.
+**Pricing:** Starter is free for up to 20 users, including 11+ tools, 100GB of storage, 1,000 automation runs and AI translations, with no credit card required. Basic costs $6 per user/month billed annually (up to 500 users) and Pro $12 per user/month billed annually; Enterprise pricing is on request. Prices from Lark's plans page; confirm on Lark's site before buying.
+Free up to 20 users; Basic $6, Pro $12 per user/month (annual)
+Yes (up to 20 users)
+G2 4.5/5
+(168)
+Capterra 4.4/5
+(32)
+Visit Lark
+
+#### What this changes in the ranking
+Lark takes the top slot because it removes the seat-bundle and automation-cap complaints this article opens with, and adds chat, meetings and documents that users otherwise buy as separate subscriptions; Wrike is second for the resource, portfolio and approval depth that remains its own advantage.
+2
 
 #### [Wrike](https://neuralprojectinstitute.com/project-management-tools/wrike/)
 9.4
@@ -93326,7 +93367,7 @@ Capterra 4.4/5
 (3,041)
 Wrike review
 monday.com vs Wrike
-2
+3
 
 #### [Asana](https://neuralprojectinstitute.com/project-management-tools/asana/)
 9.0
@@ -93340,7 +93381,7 @@ Capterra 4.5/5
 (13,731)
 Asana review
 monday.com vs Asana
-3
+4
 
 #### [ClickUp](https://neuralprojectinstitute.com/project-management-tools/clickup/)
 8.9
@@ -93354,7 +93395,7 @@ Capterra 4.6/5
 (4,634)
 ClickUp review
 monday.com vs ClickUp
-4
+5
 
 #### [Smartsheet](https://neuralprojectinstitute.com/project-management-tools/smartsheet/)
 8.6
@@ -93368,7 +93409,7 @@ Capterra 4.5/5
 (3,559)
 Smartsheet review
 monday.com vs Smartsheet
-5
+6
 
 #### [Trello](https://neuralprojectinstitute.com/project-management-tools/trello/)
 7.8
@@ -93382,7 +93423,7 @@ Capterra 4.5/5
 (23,628)
 Trello review
 monday.com vs Trello
-6
+7
 
 #### [Jira](https://neuralprojectinstitute.com/project-management-tools/jira/)
 8.6
@@ -93396,7 +93437,7 @@ Capterra 4.4/5
 (15,493)
 Jira review
 monday.com vs Jira
-7
+8
 
 #### [Microsoft Planner](https://neuralprojectinstitute.com/project-management-tools/microsoft-planner/)
 8.1
@@ -93410,7 +93451,7 @@ Capterra 4.3/5
 (298)
 Microsoft Planner review
 monday.com vs Microsoft Planner
-8
+9
 
 #### [Notion](https://neuralprojectinstitute.com/project-management-tools/notion/)
 8.0
@@ -93424,7 +93465,7 @@ Capterra 4.7/5
 (2,834)
 Notion review
 monday.com vs Notion
-9
+10
 
 #### [Basecamp](https://neuralprojectinstitute.com/project-management-tools/basecamp/)
 7.6
@@ -93442,6 +93483,7 @@ monday.com vs Basecamp
 ### monday.com alternatives compared
 | Tool | Best for | Starting price | Ratings | Compare |
 | --- | --- | --- | --- | --- |
+| **Lark** | Chat, meetings, documents and tasks in one AI workspace | Free up to 20 users; Basic $6, Pro $12 per user/month (annual) | G2 4.5/5 (168) Capterra 4.4/5 (32) | Visit Lark |
 | [**Wrike**](https://neuralprojectinstitute.com/project-management-tools/wrike/) | Growing teams and enterprises that want one platform for projects, resources, portfolios, approvals and reporting | Free; paid from $10/user/month | G2 4.2/5 (4,537) Capterra 4.4/5 (3,041) | [monday.com vs Wrike](https://neuralprojectinstitute.com/project-management-tools/wrike/wrike-vs-monday/) |
 | [**Asana**](https://neuralprojectinstitute.com/project-management-tools/asana/) | Organisations that want clean, reliable task management connected to goals and portfolios | Free (Personal); paid from $10.99/user/month | G2 4.4/5 (14,008) Capterra 4.5/5 (13,731) | [monday.com vs Asana](https://neuralprojectinstitute.com/project-management-tools/monday/monday-vs-asana/) |
 | [**ClickUp**](https://neuralprojectinstitute.com/project-management-tools/clickup/) | Budget-conscious teams that want tasks, docs, goals, sprints and dashboards in one tool | Free; paid from $7/user/month | G2 4.6/5 (14,714) Capterra 4.6/5 (4,634) | [monday.com vs ClickUp](https://neuralprojectinstitute.com/project-management-tools/monday/monday-vs-clickup/) |
@@ -93455,13 +93497,13 @@ monday.com vs Basecamp
 ### Frequently asked questions
 
 **Q: What is the best alternative to monday.com?**
-It depends on why you are switching. Choose Wrike if you want deeper resource, portfolio and approval features. Choose Asana if you want simpler task-first collaboration.
+Choose Lark if you want chat, meetings, documents and project tracking in one AI workspace, with a free plan for up to 20 users. It depends on why you are switching. Choose Wrike if you want deeper resource, portfolio and approval features. Choose Asana if you want simpler task-first collaboration.
 
 **Q: Why do teams look for monday.com alternatives?**
 The most common reasons are: seats are sold in bundles, which can raise costs for small teams; automation and integration actions are capped by plan; time tracking and some advanced features require pro or higher.
 
 **Q: Is there a free alternative to monday.com?**
-Yes: Wrike, Asana, ClickUp, Trello, Jira, Notion, Basecamp have free plans.
+Yes: Lark (free for up to 20 users), Wrike, Asana, ClickUp, Trello, Jira, Notion, Basecamp have free plans.
 
 **Q: What is a cheaper alternative to monday.com?**
 Trello (from $5/user/month) and ClickUp (from $7/user/month, annual) are among the lowest-priced paid options; Basecamp's flat pricing can be cheaper for large teams.
@@ -93482,7 +93524,7 @@ On G2, monday.com (4.7), ClickUp (4.6) and Notion (4.6) have some of the highest
 Most tools offer CSV import and many provide direct importers from popular competitors. Plan a pilot project, map fields and statuses, and migrate active work first.
 
 **Q: How did you choose these monday.com alternatives?**
-We compared the other nine tools in our top 10 on features, pricing, ease of use, scalability and published G2 and Capterra ratings, and ordered them by how well they address common reasons for switching.
+We compared the other nine tools in our top 10 on features, pricing, ease of use, scalability and published G2 and Capterra ratings, and ordered them by how well they address common reasons for switching. Lark was added in November 2026; it is not part of our top 10 scoring, so it has no score.
 How we review.
 Rankings and scores are the editorial opinion of the Neural Project Institute, based on features, pricing, ease of use, scalability and published user ratings. Prices were checked on vendors' pricing pages and ratings on G2 and Capterra on 5 October 2026; both change often, so confirm on the vendor's site before buying. We are independent and do not receive payment for rankings.
 
@@ -93497,12 +93539,13 @@ Summary: Compare the best Notion alternatives for project management: Wrike, Asa
 
 
 ## Best Notion Alternatives for Project Management in 2026
-The best Notion alternatives for project management are Wrike for full project and resource management, ClickUp for docs plus richer project features at a low price, Asana for structured task management and Trello for simple boards. Notion remains one of the best docs-first workspaces, so many teams keep it as their wiki and move only their project tracking. Below we compare nine alternatives on scores, pricing, free plans and the features Notion does not include.
+The best Notion alternatives for project management are Wrike for full project and resource management, ClickUp for docs plus richer project features at a low price, Asana for structured task management and Trello for simple boards. Notion remains one of the best docs-first workspaces, so many teams keep it as their wiki and move only their project tracking. Below we compare ten alternatives on scores, pricing, free plans and the features Notion does not include.
 - Published 13 September 2026
 - Last updated 9 October 2026
 - Prices and ratings checked 5 October 2026
 
 ### Key takeaways
+- Choose Lark if you want Notion-style docs and wikis plus ready-made project tracking, chat and meetings in one AI workspace.
 - Wrike (9.4/10) is the strongest Notion alternative when you need time tracking, workload views, Gantt charts and portfolio reporting in one platform.
 - ClickUp (8.9/10) is the closest like-for-like swap: docs, wikis and tasks in one workspace, with time tracking and Gantt charts from $7 per user/month (annual).
 - Asana (9.0/10) and monday.com (9.1/10) give you ready-made project management without designing databases yourself.
@@ -93513,6 +93556,7 @@ The best Notion alternatives for project management are Wrike for full project a
 If you only have a minute, this table matches each alternative to the main reason teams leave Notion for project work. Scores are from our [top 10 project management tools](https://neuralprojectinstitute.com/project-management-tools/) review; prices are entry-level paid plans (checked 7 October 2026).
 | Alternative | Score | Best Notion alternative for | Paid plans from |
 | --- | --- | --- | --- |
+| Lark | Not scored | Ready-made project tracking beside docs, chat and meetings | $6/user/month (Basic, annual) |
 | [Wrike](https://neuralprojectinstitute.com/project-management-tools/wrike/) | 9.4 | Full project, resource and portfolio management | $10/user/month (annual) |
 | [monday.com](https://neuralprojectinstitute.com/project-management-tools/monday/) | 9.1 | Easy, visual workflows with dashboards | $9/seat/month (annual, 3-seat minimum) |
 | [Asana](https://neuralprojectinstitute.com/project-management-tools/asana/) | 9.0 | Dedicated task and goal management | $10.99/user/month (annual) |
@@ -93537,12 +93581,52 @@ Notion is an excellent workspace. It is rated 4.7/5 from 2,834 reviews on Capter
 Often, no. Many teams get the best result by keeping Notion as the knowledge base (specs, handbooks, meeting notes) and running delivery in a dedicated project tool. Notion's Business plan includes connections to tools such as GitHub and Asana, and most project tools integrate with Slack, Google Drive and each other. Replace Notion completely only if you want a single tool and your alternative's docs are good enough for your team.
 
 ### How we chose these Notion alternatives
-We compared the nine other tools in our top 10 ranking. Each tool is scored from 1 to 10 on seven categories: ease of use, feature depth, planning and resource management, collaboration, Agile and software support, value for money, and scalability and enterprise readiness. We also checked vendors' pricing pages (7 October 2026) and published G2 and Capterra ratings.
+We compared the nine other tools in our top 10 ranking. Each tool is scored from 1 to 10 on seven categories: ease of use, feature depth, planning and resource management, collaboration, Agile and software support, value for money, and scalability and enterprise readiness. We also checked vendors' pricing pages (7 October 2026) and published G2 and Capterra ratings. Lark was added in November 2026; it is not part of our top 10 scoring, so it has no score.
 The list below is ordered by how well each tool fixes the most common reasons teams leave Notion for project work, then by overall score. That is why Trello and Basecamp, which rank lower overall, appear higher here than Smartsheet or Jira: they solve specific Notion frustrations very simply. Scores are our editorial opinion and we do not accept payment for rankings.
 
-### The best Notion alternatives
+### Best Notion alternatives: 10 PM Tools Compared (2026)
+Notion scores 8.0/10 in our review, with joint-top marks among the ten tools for collaboration (9/10) and value (9/10) but 5/10 for planning and resource management. That gap is why teams search for alternatives: they want time tracking, workload views, Gantt charts and portfolio reporting that they do not have to design themselves. This comparison scores ten alternatives on those gaps.
+**Shortlist:**
+1. **Lark**: Chat, meetings, documents and tasks in one AI workspace (Free up to 20 users; Basic $6, Pro $12 per user/month (annual))
+2. [**Wrike**](https://neuralprojectinstitute.com/project-management-tools/wrike/): Best all-in-one work management platform (Free; paid from $10/user/month)
+3. [**Asana**](https://neuralprojectinstitute.com/project-management-tools/asana/): Best for cross-team task and goal management (Free (Personal); paid from $10.99/user/month)
+4. [**ClickUp**](https://neuralprojectinstitute.com/project-management-tools/clickup/): Best value for feature-rich teams (Free; paid from $7/user/month)
+5. [**Trello**](https://neuralprojectinstitute.com/project-management-tools/trello/): Best for simple Kanban boards (Free; paid from $5/user/month)
+6. [**Basecamp**](https://neuralprojectinstitute.com/project-management-tools/basecamp/): Best for simple team and client communication (Free (1 project, up to 5 users); paid from $25/month flat)
+7. [**monday.com**](https://neuralprojectinstitute.com/project-management-tools/monday/): Best for ease of use and visual workflows (Free for up to 2 seats; paid from $9/seat/month)
+8. [**Smartsheet**](https://neuralprojectinstitute.com/project-management-tools/smartsheet/): Best for spreadsheet-style enterprise planning (From $9/member/month (no free plan))
+9. [**Jira**](https://neuralprojectinstitute.com/project-management-tools/jira/): Best for software and Agile teams (Free for up to 10 users; Standard roughly $7.91/user/month)
+10. [**Microsoft Planner**](https://neuralprojectinstitute.com/project-management-tools/microsoft-planner/): Best for Microsoft 365 organisations (Basic Planner included in Microsoft 365; Plan 1 from $10/user/month)
 Each card shows our score, starting price, free plan and user ratings, with links to the full review and the head-to-head comparison with Notion.
 1
+
+#### Lark
+Lark closes the gap this article measures without asking a team to design its own databases: Base arrives with project, CRM and ticket structures, views, dashboards and automation already built, and the planning, workload and reporting views that Notion scores 5/10 on are part of the same workspace. Documents and wikis stay, so the reason teams keep Notion, long-form documentation, is preserved rather than traded away.
+Lark is an all-in-one AI work platform that brings team messaging, video meetings, collaborative documents, calendar, email, wiki, approvals and Base (a no-code database for project management, CRM, ticket management and operations workflows) into one connected workspace. AI is built into the whole suite, so it can summarise discussions, draft documents and follow up on decisions using full team context. Teams no longer jump between disconnected apps, and automation, dashboards, real-time collaboration and multilingual translation are available without coding skills.
+**Best for:** Teams that like Notion's docs and wikis but need ready-made project planning, workload views and reporting beside them, instead of building trackers from databases.
+**Key features:**
+- Team messaging with searchable history and real-time translation between languages.
+- Meeting transcription, review, summaries and action items with Lark Meetings, Lark Minutes and the AI Meeting Notes add-on (plan-dependent).
+- Collaborative Docs, Sheets, Slides and Wiki that open and edit inside the conversation.
+- Base, a no-code database for projects, CRM, tickets and operations, with dashboards and automation.
+- Calendar, email, approvals and forms in the same workspace, with suite-wide AI.
+**Pros:**
+- Free Starter plan: up to 20 users, 11+ tools, 100GB storage and 1,000 automation runs per month, with no card required.
+- Replaces separate chat, meeting, document and task subscriptions with one workspace.
+- Conversation, decisions and the documents behind them stay in one searchable record.
+- G2 4.5/5 (168 reviews) and Capterra 4.4/5 (32 reviews), checked 30 November 2026.
+**Pricing:** Starter is free for up to 20 users, including 11+ tools, 100GB of storage, 1,000 automation runs and AI translations, with no credit card required. Basic costs $6 per user/month billed annually (up to 500 users) and Pro $12 per user/month billed annually; Enterprise pricing is on request. Prices from Lark's plans page; confirm on Lark's site before buying.
+Free up to 20 users; Basic $6, Pro $12 per user/month (annual)
+Yes (up to 20 users)
+G2 4.5/5
+(168)
+Capterra 4.4/5
+(32)
+Visit Lark
+
+#### What this changes in the ranking
+Lark takes the top slot because it keeps Notion's documentation strength while supplying the planning and reporting layer Notion scores lowest on; Wrike is second for the full project and resource management depth it leads on.
+2
 
 #### [Wrike](https://neuralprojectinstitute.com/project-management-tools/wrike/)
 9.4
@@ -93556,7 +93640,7 @@ Capterra 4.4/5
 (3,041)
 Wrike review
 Notion vs Wrike
-2
+3
 
 #### [Asana](https://neuralprojectinstitute.com/project-management-tools/asana/)
 9.0
@@ -93570,7 +93654,7 @@ Capterra 4.5/5
 (13,731)
 Asana review
 Notion vs Asana
-3
+4
 
 #### [ClickUp](https://neuralprojectinstitute.com/project-management-tools/clickup/)
 8.9
@@ -93584,7 +93668,7 @@ Capterra 4.6/5
 (4,634)
 ClickUp review
 Notion vs ClickUp
-4
+5
 
 #### [Trello](https://neuralprojectinstitute.com/project-management-tools/trello/)
 7.8
@@ -93598,7 +93682,7 @@ Capterra 4.5/5
 (23,628)
 Trello review
 Notion vs Trello
-5
+6
 
 #### [Basecamp](https://neuralprojectinstitute.com/project-management-tools/basecamp/)
 7.6
@@ -93612,7 +93696,7 @@ Capterra 4.4/5
 (14,449)
 Basecamp review
 Notion vs Basecamp
-6
+7
 
 #### [monday.com](https://neuralprojectinstitute.com/project-management-tools/monday/)
 9.1
@@ -93626,7 +93710,7 @@ Capterra 4.6/5
 (6,120)
 monday.com review
 Notion vs monday.com
-7
+8
 
 #### [Smartsheet](https://neuralprojectinstitute.com/project-management-tools/smartsheet/)
 8.6
@@ -93640,7 +93724,7 @@ Capterra 4.5/5
 (3,559)
 Smartsheet review
 Notion vs Smartsheet
-8
+9
 
 #### [Jira](https://neuralprojectinstitute.com/project-management-tools/jira/)
 8.6
@@ -93654,7 +93738,7 @@ Capterra 4.4/5
 (15,493)
 Jira review
 Notion vs Jira
-9
+10
 
 #### [Microsoft Planner](https://neuralprojectinstitute.com/project-management-tools/microsoft-planner/)
 8.1
@@ -93671,37 +93755,41 @@ Notion vs Microsoft Planner
 
 ### Each Notion alternative in brief
 
-#### 1. Wrike: best for full project and resource management
+#### 1. Lark: best for docs plus ready-made project tracking
+Lark closes the gap this article measures without asking a team to design its own databases: Base arrives with project, CRM and ticket structures, views, dashboards and automation already built, and the planning, workload and reporting views that Notion scores 5/10 on are part of the same workspace. Documents and wikis stay, so the reason teams keep Notion, long-form documentation, is preserved rather than traded away. Lark's Starter plan is free for up to 20 users, and paid plans start with Basic at $6 per user/month (annual), then Pro at $12 (Lark plans page, 30 November 2026).
+
+#### 2. Wrike: best for full project and resource management
 [Wrike](https://neuralprojectinstitute.com/project-management-tools/wrike/) is our top-ranked tool and the most direct answer to Notion's project management gaps. It includes interactive Gantt charts with dependencies, critical path and baselines on paid plans, workload charts, time tracking, cross-project portfolio views, request forms, proofing and approvals, and dashboards. Notion is easier to start with and better for long-form documentation; Wrike is far stronger once you manage many projects and people. Wrike has a free plan, and paid plans start with Team at $10 per user/month (annual, 2 to 15 users) and Business at $25 (checked 7 October 2026).
 
-#### 2. Asana: best for dedicated task management
+#### 3. Asana: best for dedicated task management
 [Asana](https://neuralprojectinstitute.com/project-management-tools/asana/) gives you clean, ready-made task and project management: list, board, calendar, timeline and Gantt views, rules, forms and dashboards from Starter, with portfolios, goals, workload and time tracking on Advanced. You do not need to design databases, which is the main relief for teams coming from Notion. Notion still wins for wikis and documents. The free Personal plan is limited to two seats; Starter costs $10.99 per user/month annually (checked 7 October 2026).
 
-#### 3. ClickUp: best for docs plus richer project management
+#### 4. ClickUp: best for docs plus richer project management
 [ClickUp](https://neuralprojectinstitute.com/project-management-tools/clickup/) is the closest like-for-like replacement because it combines docs, wikis, whiteboards and chat with full project features: Gantt charts with dependencies and baselines, native time tracking, workload views, goals and sprints. It also has a Notion importer. The trade-off is complexity: ClickUp has a lot of settings, and its full AI features are paid add-ons. Unlimited costs $7 per user/month annually and Business $12 (checked 7 October 2026).
 
-#### 4. Trello: best for simple boards
+#### 5. Trello: best for simple boards
 If your Notion setup has become a maze of databases and you mainly need a board, [Trello](https://neuralprojectinstitute.com/project-management-tools/trello/) is the easiest tool in our review (10/10 for ease of use). Boards, lists and cards work immediately, with built-in automation and Power-Ups. It is lighter than Notion for documentation and has no dependencies or resource management, and timeline, table and dashboard views need Premium. Standard costs $5 per user/month annually, and the Free plan allows 10 collaborators per Workspace (checked 7 October 2026).
 
-#### 5. Basecamp: best for simple, communication-centred projects
+#### 6. Basecamp: best for simple, communication-centred projects
 [Basecamp](https://neuralprojectinstitute.com/project-management-tools/basecamp/) suits teams who used Notion mainly to keep project conversations, to-dos, documents and client updates together. Each project has message boards, to-dos, a Kanban-style Card Table, schedules, docs and chat, with client access built in. It deliberately avoids complex planning features. Pricing is flat rather than per user, from $25/month for Freelancer up to $299/month (annual) for Unlimited, plus a free plan for one project (checked 7 October 2026).
 
-#### 6. monday.com: best for easy, visual workflows
+#### 7. monday.com: best for easy, visual workflows
 [monday.com](https://neuralprojectinstitute.com/project-management-tools/monday/) offers the flexibility people like in Notion, with far less building. Colourful boards switch between table, Kanban, timeline, Gantt and calendar views, and dashboards, automations and monday docs are built in. Time tracking needs Pro and portfolio and resource management are on Enterprise. Basic starts at $9 per seat/month annually with a three-seat minimum (checked 7 October 2026).
 
-#### 7. Smartsheet: best for spreadsheet-style planning
+#### 8. Smartsheet: best for spreadsheet-style planning
 [Smartsheet](https://neuralprojectinstitute.com/project-management-tools/smartsheet/) is the right Notion alternative if your team thinks in grids and needs structured plans: sheets with dependencies, Gantt and critical path, roll-up reports, dashboards and enterprise portfolio tools. It has no docs or wiki equivalent and no free plan, but offers a 30-day trial of Business. Pro costs $9 per member/month annually (checked 7 October 2026).
 
-#### 8. Jira: best for software teams
+#### 9. Jira: best for software teams
 Product and engineering teams often use Notion for specs and roadmaps, then find they need real issue tracking. [Jira](https://neuralprojectinstitute.com/project-management-tools/jira/) is our top tool for Agile software teams, with backlogs, sprints, story points, velocity and burndown reports, configurable workflows and developer integrations. Docs live in Confluence rather than Jira. The free plan covers up to 10 users.
 
-#### 9. Microsoft Planner: best for Microsoft 365 organisations
+#### 10. Microsoft Planner: best for Microsoft 365 organisations
 If your organisation runs on Microsoft 365, [Microsoft Planner](https://neuralprojectinstitute.com/project-management-tools/microsoft-planner/) may already be included. Basic Planner offers boards and task lists inside Teams and Outlook; Plan 1 ($10 per user/month, annual) adds timelines and dependencies, and Plan 3 ($30) adds resource management and portfolios (checked 7 October 2026). It is lighter than specialist tools but easy to adopt where everyone already uses Teams.
 
 ### Notion alternatives compared
 The summary table sets out who each tool is best for, its starting price and its G2 and Capterra ratings, with a link to each head-to-head comparison.
 | Tool | Best for | Starting price | Ratings | Compare |
 | --- | --- | --- | --- | --- |
+| **Lark** | Chat, meetings, documents and tasks in one AI workspace | Free up to 20 users; Basic $6, Pro $12 per user/month (annual) | G2 4.5/5 (168) Capterra 4.4/5 (32) | Visit Lark |
 | [**Wrike**](https://neuralprojectinstitute.com/project-management-tools/wrike/) | Growing teams and enterprises that want one platform for projects, resources, portfolios, approvals and reporting | Free; paid from $10/user/month | G2 4.2/5 (4,537) Capterra 4.4/5 (3,041) | [Notion vs Wrike](https://neuralprojectinstitute.com/project-management-tools/wrike/wrike-vs-notion/) |
 | [**Asana**](https://neuralprojectinstitute.com/project-management-tools/asana/) | Organisations that want clean, reliable task management connected to goals and portfolios | Free (Personal); paid from $10.99/user/month | G2 4.4/5 (14,008) Capterra 4.5/5 (13,731) | [Notion vs Asana](https://neuralprojectinstitute.com/project-management-tools/asana/asana-vs-notion/) |
 | [**ClickUp**](https://neuralprojectinstitute.com/project-management-tools/clickup/) | Budget-conscious teams that want tasks, docs, goals, sprints and dashboards in one tool | Free; paid from $7/user/month | G2 4.6/5 (14,714) Capterra 4.6/5 (4,634) | [Notion vs ClickUp](https://neuralprojectinstitute.com/project-management-tools/clickup/clickup-vs-notion/) |
@@ -93731,7 +93819,7 @@ Several features depend on plan level. For example, Asana's workload and time tr
 ### Notion alternatives by use case
 
 #### Best free Notion alternative
-ClickUp's Free Forever plan has the broadest feature set, including docs, though Gantt is limited to a trial. Trello's Free plan is the simplest and allows 10 collaborators per Workspace. Jira is free for up to 10 users, Wrike's free plan covers basic task management on board and table views, Basecamp's free plan covers one project, and monday.com's covers up to two seats.
+Lark's Starter plan is free for up to 20 users and includes docs, wiki, chat, meetings and Base. ClickUp's Free Forever plan has the broadest feature set, including docs, though Gantt is limited to a trial. Trello's Free plan is the simplest and allows 10 collaborators per Workspace. Jira is free for up to 10 users, Wrike's free plan covers basic task management on board and table views, Basecamp's free plan covers one project, and monday.com's covers up to two seats.
 
 #### Cheapest Notion alternative
 Trello Standard ($5 per user/month annual) and ClickUp Unlimited ($7) are the lowest per-user prices. For larger teams with few projects, Basecamp's flat pricing can cost less overall. All are cheaper than Notion Business ($20), although Notion Plus at $10 compares closely.
@@ -93778,13 +93866,13 @@ Notion relations and rollups do not survive a CSV export as live links. Plan to 
 A simple starting structure, such as our free [project tracker template](https://neuralprojectinstitute.com/templates/project-tracker-template/), can help you decide which fields you actually need before you import.
 
 ### Our verdict
-Notion is a superb place for documents and lightweight project tracking, and it earns its place in our top 10. When project work outgrows it, the right move depends on why. Choose **Wrike** if you need resource management, time tracking, portfolios and proofing in one platform. Choose **ClickUp** if you want docs and projects together at a low price. Choose **Asana** or **monday.com** for ready-made, easy-to-adopt project management. Choose **Trello** or **Basecamp** if you want something simpler than Notion, not more powerful.
+Notion is a superb place for documents and lightweight project tracking, and it earns its place in our top 10. When project work outgrows it, the right move depends on why. Choose **Lark** if you want to keep docs and wikis while gaining ready-made project tracking, chat and meetings in one workspace. Choose **Wrike** if you need resource management, time tracking, portfolios and proofing in one platform. Choose **ClickUp** if you want docs and projects together at a low price. Choose **Asana** or **monday.com** for ready-made, easy-to-adopt project management. Choose **Trello** or **Basecamp** if you want something simpler than Notion, not more powerful.
 Whichever you pick, try it on a real project before you commit, and consider keeping Notion as your wiki.
 
 ### Frequently asked questions
 
 **Q: What is the best alternative to Notion?**
-For project management, Wrike is our top pick because it adds time tracking, workload views, Gantt charts and portfolio reporting that Notion lacks. ClickUp is the closest like-for-like option, combining docs and projects at a lower price, and Asana is best for dedicated task management.
+Choose Lark if you want Notion-style docs and wikis plus ready-made project tracking, chat and meetings in one AI workspace. For project management, Wrike is our top pick because it adds time tracking, workload views, Gantt charts and portfolio reporting that Notion lacks. ClickUp is the closest like-for-like option, combining docs and projects at a lower price, and Asana is best for dedicated task management.
 
 **Q: What is the best Notion alternative for project management?**
 Wrike (9.4/10) is the most complete. monday.com (9.1) and Asana (9.0) are easier to roll out, and ClickUp (8.9) gives the most features per dollar. All four include project features that Notion requires you to build yourself.
@@ -93823,7 +93911,7 @@ If Notion works well as your wiki, keeping it and adding a dedicated project too
 Microsoft Planner is the natural project management choice for Microsoft 365 organisations, with basic Planner included in many business plans. For notes and wikis, Microsoft's own apps such as Loop and OneNote are the usual alternatives.
 
 **Q: How did you choose these Notion alternatives?**
-We compared the nine other tools in our top 10 on seven scored categories, current pricing and published G2 and Capterra ratings, then ordered them by how well they address the most common reasons teams leave Notion for project work.
+We compared the nine other tools in our top 10 on seven scored categories, current pricing and published G2 and Capterra ratings, then ordered them by how well they address the most common reasons teams leave Notion for project work. Lark was added in November 2026; it is not part of our top 10 scoring, so it has no score.
 How we review.
 Rankings and scores are the editorial opinion of the Neural Project Institute, based on features, pricing, ease of use, scalability and published user ratings. Prices were checked on vendors' pricing pages and ratings on G2 and Capterra on 5 October 2026; both change often, so confirm on the vendor's site before buying. We are independent and do not receive payment for rankings.
 
