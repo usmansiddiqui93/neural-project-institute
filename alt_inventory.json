@@ -1,0 +1,195 @@
+{
+ "asana": {
+  "url": "/project-management-tools/asana/asana-alternatives/",
+  "tools": [
+   "Wrike",
+   "monday.com",
+   "ClickUp",
+   "Notion",
+   "Trello",
+   "Smartsheet",
+   "Jira",
+   "Microsoft Planner",
+   "Basecamp"
+  ],
+  "reasons": [
+   "Portfolios, workload and time tracking require Advanced",
+   "Free plan is limited",
+   "Less suited to complex resource and financial tracking than Wrike",
+   "Notification volume can be high"
+  ],
+  "list_id": "list"
+ },
+ "basecamp": {
+  "url": "/project-management-tools/basecamp/basecamp-alternatives/",
+  "tools": [
+   "Wrike",
+   "monday.com",
+   "Asana",
+   "Notion",
+   "Trello",
+   "ClickUp",
+   "Smartsheet",
+   "Jira",
+   "Microsoft Planner"
+  ],
+  "reasons": [],
+  "list_id": "the-best-basecamp-alternatives"
+ },
+ "clickup": {
+  "url": "/project-management-tools/clickup/clickup-alternatives/",
+  "tools": [
+   "Lark",
+   "Wrike",
+   "monday.com",
+   "Asana",
+   "Jira",
+   "Notion",
+   "Smartsheet",
+   "Microsoft Planner",
+   "Trello",
+   "Basecamp"
+  ],
+  "reasons": [
+   "Can feel overwhelming; setup takes effort",
+   "Some users report performance lags",
+   "Best AI features cost extra",
+   "Frequent updates can change familiar workflows"
+  ],
+  "list_id": "list"
+ },
+ "jira": {
+  "url": "/project-management-tools/jira/jira-alternatives/",
+  "tools": [
+   "Wrike",
+   "monday.com",
+   "Asana",
+   "ClickUp",
+   "Trello",
+   "Smartsheet",
+   "Microsoft Planner",
+   "Notion",
+   "Basecamp"
+  ],
+  "reasons": [
+   "Steep learning curve and complex admin",
+   "Not designed for non-technical teams",
+   "Docs require Confluence",
+   "No proofing or creative workflows"
+  ],
+  "list_id": "list"
+ },
+ "microsoft-planner": {
+  "url": "/project-management-tools/microsoft-planner/microsoft-planner-alternatives/",
+  "tools": [
+   "Wrike",
+   "monday.com",
+   "Asana",
+   "Smartsheet",
+   "Trello",
+   "ClickUp",
+   "Jira",
+   "Notion",
+   "Basecamp"
+  ],
+  "reasons": [
+   "Lighter feature set than specialist platforms",
+   "Product changes and retirements can confuse buyers",
+   "Limited customisation and reporting without Power BI",
+   "Best features require paid plans or Copilot"
+  ],
+  "list_id": "list"
+ },
+ "monday": {
+  "url": "/project-management-tools/monday/monday-alternatives/",
+  "tools": [
+   "Lark",
+   "Wrike",
+   "Asana",
+   "ClickUp",
+   "Smartsheet",
+   "Trello",
+   "Jira",
+   "Microsoft Planner",
+   "Notion",
+   "Basecamp"
+  ],
+  "reasons": [
+   "Seats are sold in bundles, which can raise costs for small teams",
+   "Automation and integration actions are capped by plan",
+   "Time tracking and some advanced features require Pro or higher",
+   "Advanced resource and portfolio features are on Enterprise"
+  ],
+  "list_id": "list"
+ },
+ "notion": {
+  "url": "/project-management-tools/notion/notion-alternatives/",
+  "tools": [
+   "Lark",
+   "Wrike",
+   "Asana",
+   "ClickUp",
+   "Trello",
+   "Basecamp",
+   "monday.com",
+   "Smartsheet",
+   "Jira",
+   "Microsoft Planner"
+  ],
+  "reasons": [],
+  "list_id": "the-best-notion-alternatives"
+ },
+ "smartsheet": {
+  "url": "/project-management-tools/smartsheet/smartsheet-alternatives/",
+  "tools": [
+   "Wrike",
+   "monday.com",
+   "Asana",
+   "ClickUp",
+   "Microsoft Planner",
+   "Jira",
+   "Notion",
+   "Trello",
+   "Basecamp"
+  ],
+  "reasons": [],
+  "list_id": "the-best-smartsheet-alternatives"
+ },
+ "trello": {
+  "url": "/project-management-tools/trello/trello-alternatives/",
+  "tools": [
+   "Wrike",
+   "monday.com",
+   "Asana",
+   "ClickUp",
+   "Notion",
+   "Smartsheet",
+   "Jira",
+   "Microsoft Planner",
+   "Basecamp"
+  ],
+  "reasons": [],
+  "list_id": "the-best-trello-alternatives"
+ },
+ "wrike": {
+  "url": "/project-management-tools/wrike/wrike-alternatives/",
+  "tools": [
+   "monday.com",
+   "Asana",
+   "ClickUp",
+   "Smartsheet",
+   "Jira",
+   "Microsoft Planner",
+   "Notion",
+   "Trello",
+   "Basecamp"
+  ],
+  "reasons": [
+   "Steeper learning curve than simpler tools",
+   "Interface can feel dense for new users",
+   "Advanced resource, budgeting and BI features sit on higher, quote-based tiers",
+   "Team plan is capped at 15 users"
+  ],
+  "list_id": "list"
+ }
+}

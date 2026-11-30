@@ -1,0 +1,192 @@
+{
+ "Wrike": {
+  "slug": "wrike",
+  "about": "Wrike is cloud-based project and work management software that combines classic planning, such as dependencies, Gantt charts and milestones, with request intake, repeatable workflows, resource tracking and reporting across a portfolio of work. Teams can see the same work as a list, board, table, Gantt chart or dashboard, and its depth in customisable workflows, cross-project visibility and resource management is why it ranks first in our top 10.",
+  "features": [
+   "Interactive Gantt charts from the Team plan, with all four dependency types, lead and lag, automatic rescheduling, the critical path and baselines.",
+   "Request forms with conditional logic that map each answer to a task field and route new work automatically; external forms let clients submit by link.",
+   "Custom statuses and workflows for each team, combined with rule-based automation that assigns people, changes statuses and sends notifications.",
+   "Workload and capacity views with time tracking and approved timesheets, with advanced resource planning, budgeting and BI reporting on Pinnacle.",
+   "AI Essentials from Team (content creation, comment summaries and natural-language rule creation) and AI Elite from Business, which adds Copilot and configurable AI agents drawing on a monthly action allowance."
+  ],
+  "pros": [
+   "Highly customisable workflows, statuses and fields let marketing, IT and client services each work their own way inside one platform.",
+   "Shareable dashboards and portfolio views show status, overdue work and workload across many projects without opening each one.",
+   "Formal approvals with named approvers, and comments kept on the task, record decisions where the work lives.",
+   "Rated 4.2/5 on G2 (4,537 reviews, checked 5 October 2026) and 4.4/5 on Capterra (3,041 reviews, checked 7 October 2026)."
+  ],
+  "pricing": "Wrike's Free plan costs $0 and covers basic task and project management with board and table views on web, desktop and mobile; Gantt charts, shareable dashboards and most workflow, reporting and resource features need a paid plan. Team costs $10 per user/month (2 to 15 users) and Business $25 per user/month (5 to 200 users), both monthly equivalents billed annually, and Business and higher plans are annual subscriptions only. Pinnacle and Apex are priced on request, Wrike Whiteboard is a $15 per user/month add-on, and a 14-day free trial needs no credit card. Prices from our Wrike review (checked 7 October 2026); confirm on the vendor's site before buying.",
+  "source_notes": "About: 'What Is Wrike?' and verdict. Features: 'Gantt Charts', 'Request Forms', 'Custom Workflows', 'Wrike Automation', 'Resource and Capacity Management', 'Wrike Pinnacle', 'Wrike AI Features'. Pros: 'Custom Workflows', 'Dashboards', 'Wrike Collaboration Features'; ratings from the quick verdict table and 'What Do Wrike Customers Say?' (G2 checked 5 Oct, Capterra 7 Oct 2026). Pricing: 'Wrike Pricing', plan sections, 'Wrike Free Trial' (pricing checked 7 October 2026). Note: the review's 'Alternatives and Comparisons' intro calls Wrike 'easy to adopt, even for beginners', which sits awkwardly with the verdict and cons (learning curve, setup time); I followed the verdict and cons."
+ },
+ "monday.com": {
+  "slug": "monday",
+  "about": "monday.com is cloud-based work management software built on boards: spreadsheet-like tables where each row is a piece of work and each column holds its owner, status, date, budget or other data. The same board can be shown as a table, Kanban board, timeline, Gantt chart or calendar, and its colour-coded design is why non-technical teams adopt it so quickly.",
+  "features": [
+   "Flexible boards with status, people, date, timeline, dependency, formula and many other column types, plus more than 200 templates.",
+   "Kanban, calendar, timeline and Gantt views of the same board, with timeline and Gantt from Standard and milestones and the critical path added on Pro.",
+   "WorkForms with conditional questions and branding that turn each submission into a board item, plus an AI form builder.",
+   "No-code automation recipes and integrations, metered at 250 automation and 250 integration actions a month on Standard and 25,000 of each on Pro.",
+   "monday sidekick, prebuilt and custom AI agents, AI blocks and the Notetaker (from Standard), all drawing on a monthly pool of AI credits."
+  ],
+  "pros": [
+   "Very easy to learn: a new user can understand a board in minutes, and small teams can run real work on the first day.",
+   "Dashboards turn board data into charts, progress and workload widgets, combining up to 20 boards on Pro and 50 on Enterprise.",
+   "Every paid plan includes unlimited free read-only viewers, and guests can be invited from Standard.",
+   "Rated 4.7/5 on G2 (17,248 reviews, checked 5 October 2026) and 4.6/5 on Capterra (6,120 reviews, checked 7 October 2026)."
+  ],
+  "pricing": "The Free plan costs $0 for up to 2 seats, with up to 3 boards, 3 docs, 200+ templates and 8 column types, but no timeline or Gantt view and no automations. Basic costs $9, Standard $12 and Pro $19 per seat/month, billed annually, and Enterprise is quote-based; every paid plan has a 3-seat minimum, and seats are sold in groups that then rise in multiples of 5. monday.com says yearly billing includes an 18% discount compared with monthly billing, and new sign-ups get a 14-day Pro trial with no credit card needed. Prices from our monday.com review (checked 7 October 2026); confirm on the vendor's site before buying.",
+  "source_notes": "About: 'What Is monday.com?' and 'Boards, Items and Columns'. Features: 'Boards, Items and Columns', 'Board Views and Kanban', 'Timeline and Gantt Charts', 'WorkForms and Request Intake', 'Automations and Workflows', 'monday.com AI Features'. Pros: 'Getting Started', 'Dashboards', 'Collaboration Features'; ratings from the quick verdict table and customer section. Pricing: 'monday.com Pricing', 'Seat Minimums and Buckets', 'Free Plan', 'Free Trial' (checked 7 October 2026). Minor: the feature checklist marks portfolio management 'Yes' although the review places it on Enterprise only; not used."
+ },
+ "Asana": {
+  "slug": "asana",
+  "about": "Asana is cloud-based work management software that links tasks and projects to the portfolios and goals above them, so completed work can update progress on a portfolio or goal. It is one of the easier platforms in its class to roll out, with a clean interface and a deliberate one-assignee-per-task rule that keeps ownership clear when several teams share a project.",
+  "features": [
+   "List, board and calendar views on every plan, with timeline and Gantt views from Starter that show dependencies and compare progress with a target schedule.",
+   "Forms and unlimited rule-based automations from Starter, with forms branching on Advanced.",
+   "Goals and unlimited portfolios on Advanced, rolling up status, progress, time and budget across many projects.",
+   "Workload view and time tracking that compares estimated with actual effort on Advanced, with organisation-wide capacity planning on Enterprise.",
+   "AI Teammates (prebuilt and custom AI agents), Asana Dash and the no-code AI Studio builder on paid plans, with metered usage."
+  ],
+  "pros": [
+   "Clean, intuitive interface that most people learn quickly, reflected in a 4.4/5 ease-of-use sub-score on Capterra.",
+   "One task can live in several projects at once, so cross-team work is tracked without duplication.",
+   "Unlimited free guests on paid plans make it straightforward to work with clients, agencies and freelancers in the same projects.",
+   "Rated 4.4/5 on G2 (14,008 reviews, checked 5 October 2026) and 4.5/5 on Capterra (13,731 reviews, checked 7 October 2026)."
+  ],
+  "pricing": "The free Personal plan costs $0 and includes unlimited tasks and projects with list, board and calendar views, but it is limited to 2 seats per project and team, and timelines, dashboards, forms, rules and AI need a paid plan. Starter costs $10.99 and Advanced $24.99 per user/month billed annually ($13.49 and $30.49 billed monthly), and Enterprise and Enterprise+ are priced on request. A free Advanced trial can be started from the pricing page with no credit card. Prices from our Asana review (checked 7 October 2026); confirm on the vendor's site before buying.",
+  "source_notes": "About: 'What Is Asana?', 'How Does Asana Work?', 'Tasks, Subtasks and My Tasks'. Features: 'Project Views', 'Timeline and Gantt Views', 'Forms', 'Rules and Automation', 'Goals', 'Portfolios', 'Workload, Capacity and Time Tracking', 'Asana AI Features'. Pros: 'Learning Curve', 'How Does Asana Work?', 'Collaboration Features'; ratings from the quick verdict table. Pricing: 'Asana Pricing', 'Personal (Free) Plan', 'Free Trial' (checked 7 October 2026). Not confirmed: trial length (the review says the pricing page does not state it; a referral page mentions 30 days), so I left the length out. Minor wording difference: the quick verdict says 'Free Personal plan (2 users)' while the plan section says '2 seats per project and team'; I used the plan section's wording."
+ },
+ "ClickUp": {
+  "slug": "clickup",
+  "about": "ClickUp is project and work management software that puts tasks, Docs and wikis, Chat, whiteboards, sprints and dashboards in one Workspace, with more than 15 views over the same tasks. Its breadth and low per-user prices give teams more features for the money than most mainstream tools, provided someone designs the setup with care.",
+  "features": [
+   "Gantt charts with all four dependency types, automatic rescheduling, the critical path, slack time, milestones and baselines (a trial on Free Forever, unlimited from Unlimited).",
+   "Docs with nested pages, real-time co-editing and inline comments that can be turned into tasks; any Doc can be marked as a wiki.",
+   "Sprints with automatic spillover, burndown and burnup charts, velocity and cumulative flow, with sprint points and sprint reporting on Business.",
+   "Native time tracking, timesheets with approvals, Goals and Portfolios from the Unlimited plan.",
+   "Forms with conditional logic, and trigger-condition-action automations with an AI builder, metered by plan (5,000 a month on Business)."
+  ],
+  "pros": [
+   "Strong value: Unlimited at $7 per user/month billed annually adds unlimited Gantt charts, integrations, custom fields and native time tracking.",
+   "Board view supports WIP limits per column, which is unusual at this price.",
+   "Importers from Asana, Trello, Jira, monday.com, Wrike, Basecamp, Confluence and Todoist make migration easier.",
+   "Rated 4.6/5 on G2 (14,714 reviews, checked 5 October 2026) and 4.6/5 on Capterra (4,634 reviews, checked 7 October 2026)."
+  ],
+  "pricing": "Free Forever costs $0 with unlimited members and tasks, but only 60MB of storage, one Form, three whiteboards, up to five Spaces and 100 automation executions; Gantt charts, Dashboards and time tracking are available only as trials. Unlimited costs $7 and Business $12 per user/month billed annually ($10 and $19 billed monthly), Enterprise is quote-based, and upgrades apply to the whole Workspace. AI is extra: Brain AI costs $9 and Everything AI $28 per user/month. Prices from our ClickUp review (checked 7 October 2026); confirm on the vendor's site before buying.",
+  "source_notes": "About: 'What Is ClickUp?' and verdict. Features: 'Gantt Charts', 'ClickUp Docs and Wikis', 'Sprints and Agile Tools', 'Time Tracking, Goals and Workload', 'Forms', 'ClickUp Automations'. Pros: 'ClickUp Unlimited Plan', 'Kanban Boards', 'ClickUp Integrations'; ratings from the quick verdict table. Pricing: 'ClickUp Pricing', 'Free Forever Plan', 'How ClickUp AI Is Priced' (checked 7 October 2026). Not stated: whether the 100 (Free) and 1,000 (Unlimited) automation execution limits are monthly; the review gives a period only for Business and Enterprise, so I quoted the Business figure only. No fixed-length trial exists; the money-back guarantee's conditions are not stated, so I left it out."
+ },
+ "Smartsheet": {
+  "slug": "smartsheet",
+  "about": "Smartsheet is work and project management software built around the sheet, a spreadsheet-like grid where each row can be a task with an owner, dates, dependencies, a status and a discussion thread. On top of sheets it adds Gantt charts, forms, automated workflows, cross-sheet reports and dashboards, and it scales further than most rivals into enterprise portfolio management.",
+  "features": [
+   "A familiar grid with typed columns, conditional formatting, formulas and links between cells in different sheets.",
+   "Gantt view on every plan, with task dependencies, milestones and critical path highlighting on the same rows as the grid.",
+   "Cross-sheet reports and dashboards that roll up rows from many projects, with Portfolios on Enterprise and Control Center on Advanced Work Management.",
+   "Forms with conditional logic and no-code automated workflows for reminders, approvals and row updates (250 a month on Pro, unlimited from Business).",
+   "AI tools on all plans, including Smart Assist, Smart Columns, an AI dashboard builder and formula generation, with MCP connections to external AI assistants from Business."
+  ],
+  "pros": [
+   "Excel users pick up the grid quickly, and the data becomes shared, permissioned and live.",
+   "Control Center blueprints provision standardised project sheets, reports and dashboards and push changes across every project at once.",
+   "Free Contributors on every plan and free Guests from Business keep costs down for stakeholders who mainly view and comment.",
+   "Rated 4.4/5 on G2 (22,768 reviews, checked 5 October 2026) and 4.5/5 on Capterra (3,559 reviews, checked 7 October 2026)."
+  ],
+  "pricing": "Smartsheet has no free plan. Pro costs $9 per member/month billed yearly ($12 billed monthly) for 1 to 10 members, and Business costs $19 per member/month billed yearly ($24 billed monthly) with a minimum of 3 members; Enterprise and Advanced Work Management are priced on request, and Resource Management, Dynamic View, Data Shuttle and Premium Support are sold as add-ons. A 30-day trial gives access to the Business plan with no credit card required. Prices from our Smartsheet review (checked 7 October 2026); confirm on the vendor's site before buying.",
+  "source_notes": "About: 'What Is Smartsheet?' and verdict. Features: 'Grid View and Formulas', 'Gantt Charts and Dependencies', 'Reports', 'Smartsheet Reporting and Dashboards', 'Portfolio Management', 'Forms', 'Automation', 'Smartsheet AI Features'. Pros: 'Learning Curve', 'Portfolio Management: Portfolios and Control Center', 'Collaboration Features'/'Smartsheet Pricing'. Pricing: 'Smartsheet Pricing', plan sections, 'Add-ons', 'Free Trial' (checked 7 October 2026). CONFLICT: the G2 review count is 22,766 in the quick verdict and the customer-section text, but 22,768 in the G2 ratings widget and on every alternatives page; I used 22,768 to match the cards, and one of the two should be corrected."
+ },
+ "Trello": {
+  "slug": "trello",
+  "about": "Trello is visual work management software based on Kanban: work sits on boards split into lists, and each piece of work is a card that moves from list to list as it progresses. It is one of the easiest project management tools to adopt, and further capability comes from paid views, built-in automation and Power-Ups.",
+  "features": [
+   "Boards, lists and cards on every plan, with checklists, labels, due dates and board and card templates.",
+   "Custom fields, advanced checklists, card mirroring and Planner from the Standard plan.",
+   "Timeline, Table, Calendar, Dashboard and Map views on Premium, plus Workspace-level Table and Calendar views across several boards.",
+   "Built-in no-code automation (long known as Butler) with rules, buttons and scheduled commands: 250 runs a month on Free, 1,000 on Standard and unlimited on Premium and Enterprise.",
+   "AI features from Standard, such as creating a board from a description, AI-generated checklists and Rovo writing tools; the Trello MCP server is available on every plan."
+  ],
+  "pros": [
+   "One of the shortest learning curves of any project tool: most small teams are running within an hour.",
+   "A useful Free plan with unlimited cards and unlimited Power-Ups per board.",
+   "Close links with Jira and Confluence let business teams work in Trello while engineering stays in Jira.",
+   "Rated 4.4/5 on G2 (14,063 reviews, checked 5 October 2026) and 4.5/5 on Capterra (23,628 reviews, checked 7 October 2026)."
+  ],
+  "pricing": "The Free plan costs $0 for up to 10 collaborators and 10 boards per Workspace, with unlimited cards, 250 automation command runs a month and a 10MB file limit. Standard costs $5 per user/month billed annually ($6 monthly) and Premium $10 per user/month billed annually ($12.50 monthly); Enterprise costs $17.50 per user/month, billed annually only, and is aimed at organisations with 50 seats or more. A 14-day Premium trial needs no credit card. Prices from our Trello review (checked 7 October 2026); confirm on the vendor's site before buying.",
+  "source_notes": "About: 'What Is Trello?' and verdict. Features: 'Boards, Lists and Cards', 'Card Details and Custom Fields', 'Trello Views', 'Inbox and Planner', 'Butler Automation', 'Trello AI Features'. Pros: 'Initial Setup', 'Learning Curve', 'Trello Free Plan', 'Trello Integrations'; ratings from the quick verdict table. Pricing: 'Trello Pricing', plan sections, 'Free Trial' (checked 7 October 2026). Enterprise's $10k minimum spend is mentioned in the review but omitted here for brevity."
+ },
+ "Jira": {
+  "slug": "jira",
+  "about": "Jira is Atlassian's cloud software for planning, tracking and releasing work, and the default Agile tool for many software organisations. Backlogs, sprints, Scrum and Kanban boards, configurable workflows, JQL search and developer integrations are all mature, and since Jira Work Management was folded in, business teams can also use forms, list and calendar views.",
+  "features": [
+   "Scrum boards and backlogs with epics, story points and sprint planning on every plan, including Free.",
+   "Kanban boards with WIP limits, swimlanes by assignee, epic or priority, and quick filters.",
+   "Configurable work types, fields and workflows, with conditions, validators and post-functions in company-managed spaces.",
+   "JQL search that drives boards, dashboards, reports and automation, with Rovo turning plain-language requests into JQL on paid plans.",
+   "Sprint reports, burndown, burnup, velocity, cumulative flow and control charts, with cross-team Plans for dependencies and capacity on Premium and Enterprise."
+  ],
+  "pros": [
+   "Best-in-class Scrum and Kanban tooling, which scores 10/10 for Agile in our methodology.",
+   "A free plan that is genuinely usable for up to 10 users.",
+   "Work items show branches, commits, pull requests and deployments through Bitbucket, with GitHub and GitLab connected through Marketplace apps.",
+   "Rated 4.3/5 on G2 (7,988 reviews, checked 5 October 2026) and 4.4/5 on Capterra (15,493 reviews, checked 7 October 2026)."
+  ],
+  "pricing": "The Free plan covers up to 10 users with Scrum and Kanban boards, backlogs, the timeline, reports, basic automation and 2 GB of storage, but no Rovo AI. Standard costs about $7.91 and Premium about $14.54 per user/month on monthly billing for small teams, with the per-user rate falling as the team grows; Enterprise is quote-based and billed annually only. Atlassian offers free trials of Standard and Premium with no credit card needed to start. Prices from our Jira review (checked 7 October 2026); confirm on the vendor's site before buying.",
+  "source_notes": "About: 'What Is Jira?' and verdict. Features: 'Scrum Boards and Backlogs', 'Kanban Boards', 'Custom Workflows', 'Work Items, Issue Types and Custom Fields', 'JQL and Filters', 'Jira Reporting and Dashboards', 'Timeline and Plans'. Pros: Pros list, verdict (10/10 Agile score), 'Jira Integrations'; ratings from the quick verdict table. Pricing: 'Jira Pricing', 'Free Plan', 'Free Trial' (checked 7 October 2026). Jira prices are approximate ('about') because Atlassian prices progressively; the review gives no fixed list price. Trial length is not confirmed (14 days for Standard and 30 for Premium per Atlassian's FAQ, but some pages mention 7 days), so I left it out."
+ },
+ "Microsoft Planner": {
+  "slug": "microsoft-planner",
+  "about": "Microsoft Planner is the task and work management app inside Microsoft 365, running in the browser, in Microsoft Teams and on iOS and Android. Basic plans are Kanban-style boards included with Microsoft 365 business, enterprise and education subscriptions, while premium plans (formerly Project for the web) add timelines, dependencies, sprints and goals.",
+  "features": [
+   "Board, Grid, Schedule and Charts views in basic plans, with filtering, grouping and export to Excel.",
+   "My Day and My Tasks, which gather a person's tasks from every plan together with Microsoft To Do items and flagged Outlook emails.",
+   "A Timeline (Gantt) view with four dependency types, milestones, subtasks, backlogs, sprints, goals and up to ten custom fields per plan on Plan 1.",
+   "Baselines, the critical path, lead and lag, the Assignments view and the Project desktop app on Planner and Project Plan 3.",
+   "Copilot in Planner and the Planner agent, which require a separate Microsoft 365 Copilot licence."
+  ],
+  "pros": [
+   "Basic Planner is included with Microsoft 365 business, enterprise and education subscriptions, so many organisations already have it.",
+   "Works inside Teams, Outlook, To Do and Loop, using the organisation's existing Microsoft 365 identity, security and administration.",
+   "Plan 1 adds Gantt scheduling, dependencies, sprints and goals for $10 per user/month, paid yearly.",
+   "Rated 4.2/5 on G2 (237 reviews, checked 5 October 2026) and 4.3/5 on Capterra (298 reviews, checked 7 October 2026)."
+  ],
+  "pricing": "Planner has no stand-alone free plan: basic Planner is included with Microsoft 365 business, enterprise and education subscriptions, with Board, Grid, Schedule and Charts views and up to 9,000 tasks per plan. Planner Plan 1 costs $10 per user/month and Planner and Project Plan 3 $30 per user/month, both paid yearly, and Microsoft 365 Copilot, needed for AI features, is a $30 per user/month add-on, paid yearly. Microsoft offers a one-month trial of Plan 1 or Plan 3 and says a credit card is required. Prices from our Microsoft Planner review (checked 7 October 2026); confirm on the vendor's site before buying.",
+  "source_notes": "About: 'What Is Microsoft Planner?'. Features: 'Board, Grid, Schedule and Charts Views', 'My Day, My Tasks and To Do', 'Timeline (Gantt), Dependencies and Milestones', 'Backlogs and Sprints', 'Custom Fields', 'Baselines, Critical Path and Lead and Lag', 'Microsoft Planner AI Features'. Pros: Pros list and 'Integrations'; ratings from the quick verdict table. Pricing: 'Microsoft Planner Pricing', 'Is Microsoft Planner Free?', 'Free Trial' (checked 7 October 2026); Microsoft does not show monthly-billing prices. CONFLICT: the review's feature checklist marks 'Free plan: Yes', but the pricing section and FAQ say there is no stand-alone free plan; I followed the pricing section. Capterra still lists a Plan 5 at $55, which the review says is not on Microsoft's page; not used."
+ },
+ "Notion": {
+  "slug": "notion",
+  "about": "Notion is a cloud workspace of pages and databases: pages hold documents and wikis, and databases hold structured items such as projects and tasks that can be shown as boards, timelines, calendars or tables. It is strongest when a team wants specs, meeting notes and tasks connected in one place, and it is flexible enough for lightweight to moderately complex project tracking.",
+  "features": [
+   "Docs and wikis with nested pages and embeds, plus verified pages on Business so readers know which documents are current.",
+   "Databases with properties, formulas, relations and rollups that link projects, tasks and clients.",
+   "Board view on every plan and a timeline view that shows dependencies, suited to roadmaps and high-level plans.",
+   "Sprints with Current sprint, Sprint planning and Backlog views, sprints of one to eight weeks and a choice of what happens to unfinished tasks.",
+   "Notion AI on Business and Enterprise (Notion Agent, AI Meeting Notes and Enterprise Search), plus Custom Agents that run on Notion credits."
+  ],
+  "pros": [
+   "Excellent documentation: the brief, requirements and decisions stay next to the tasks they explain.",
+   "Strong real-time collaboration, with comments on any block and unlimited guests from the Plus plan.",
+   "Very flexible databases and views that a team can shape to its own process.",
+   "Rated 4.6/5 on G2 (13,862 reviews, checked 5 October 2026) and 4.7/5 on Capterra (2,834 reviews, checked 7 October 2026)."
+  ],
+  "pricing": "The Free plan costs $0 and is aimed at individuals: blocks are limited once a workspace has two or more members, uploads are capped at 5 MB per file, page history lasts 7 days, and it allows 10 guests and one chart. Plus costs $10 and Business $20 per member/month at the yearly rate, and Enterprise is quote-based; Notion says paying yearly saves up to 20%. Notion AI is only a limited trial below Business, and Notion credits for Custom Agents are an add-on for Business and Enterprise. Prices from our Notion review (checked 7 October 2026); confirm on the vendor's site before buying.",
+  "source_notes": "About: 'What Is Notion?' and verdict. Features: 'Docs and Wikis', 'Databases and Properties', 'Board (Kanban) View', 'Timeline View', 'Sprints', 'Notion AI Features'. Pros: 'Docs and Wikis', 'Notion Collaboration Features', 'Databases and Properties'; ratings from the quick verdict table. Pricing: 'Notion Pricing', 'Free Plan', 'Plus Plan', 'Free Trial' (checked 7 October 2026). Monthly-billed rates ($12 Plus, $24 Business) come from Capterra per the review, not Notion's page, so I left them out. Oddity: the review lists Notion credits at $10 per 1,000 monthly but $13 per 1,000 on annual terms (annual dearer than monthly); I did not quote these figures and the review owner may want to check them."
+ },
+ "Basecamp": {
+  "slug": "basecamp",
+  "about": "Basecamp, made by 37signals, is project management and team communication software that organises everything around projects: each project page carries a message board, to-dos, a Card Table, docs and files, Campfire chat, a schedule and automatic check-ins. Its focus is calm, well-organised communication that clients can join, sold at a flat monthly price rather than per user.",
+  "features": [
+   "Message Boards with threaded comments for announcements, proposals and decisions, kept on the project for anyone who joins later.",
+   "To-do lists with assignees, due dates, notes, files and, since Basecamp 5, subtasks.",
+   "Card Table, a Kanban-style board with a Triage section, custom coloured columns, a Not Now column and On Hold sections.",
+   "Hill Charts that show whether each to-do list is still being worked out or is being executed, with every update saved as a snapshot.",
+   "Automatic Check-ins that ask a recurring question on a schedule and collect everyone's answers in one place."
+  ],
+  "pros": [
+   "Flat pricing with no per-user fees, so adding staff or clients does not raise the bill on paid plans.",
+   "Clients can be invited into a project and shown only the messages, to-dos, files and events you choose.",
+   "Setup takes minutes, and non-technical staff and clients usually need little or no training.",
+   "Rated 4.1/5 on G2 (5,489 reviews, checked 5 October 2026) and 4.4/5 on Capterra (14,449 reviews, checked 7 October 2026)."
+  ],
+  "pricing": "The Free plan costs $0 for one project, up to five users and 1 GB of storage, with no time limit. Paid plans are priced per account, not per user: Freelancer costs $25 per month (up to 3 active projects and 20 users), Studio $59 per month (10 active projects, unlimited users), Pro $99 per month (25 active projects, unlimited users) and Unlimited $299 per month billed annually (no project cap). Free trials run for 30 days on Freelancer, Studio and Pro and 45 days on Unlimited, with no credit card required. Prices from our Basecamp review (checked 7 October 2026); confirm on the vendor's site before buying.",
+  "source_notes": "About: 'What Is Basecamp?' and 'How Does Basecamp Work?'. Features: 'Message Boards', 'To-dos and Subtasks', 'Card Table (Kanban)', 'Hill Charts', 'Automatic Check-ins'. Pros: 'Collaboration and Client Features', 'Initial Setup', 'Learning Curve'; ratings from the quick verdict table. Pricing: 'Basecamp Pricing' table, plan sections and 'Free Trial' (checked 7 October 2026). Freelancer, Studio and Pro offer annual billing but the review shows no separate annual price, so their prices are given as monthly. The review's feature checklist marks Automations 'No' although Automatic Check-ins exist; no conflict with the card text."
+ }
+}
