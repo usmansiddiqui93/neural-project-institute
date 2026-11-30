@@ -3,7 +3,7 @@ from core import S, L, OL, T, TIP, H3
 URL = "/project-management/project-management-software-features/"
 
 RW = dict(
-    title="Project Management Software Features: 2026 Checklist",
+    title="Project Management Software Features: 2027 Checklist",
     desc="Project management software features explained: the essential and advanced features, what good looks like, which plans have them and a scoring checklist.",
     intro=(
         "The key project management software features are task management, multiple views, scheduling with dependencies, collaboration, dashboards and reporting, with resource management, automation, integrations and AI on top. "
