@@ -5,7 +5,7 @@ SITE = "/home/claude/neural-project-institute"
 CHECKED = "30 November 2026"
 G2 = ('<a href="https://www.g2.com/products/lark-lark/reviews" rel="nofollow noopener" target="_blank">G2 4.5/5</a> <span class="muted">(168)</span>'
       '<br><a href="https://www.capterra.com/p/183358/Lark/" rel="nofollow noopener" target="_blank">Capterra 4.4/5</a> <span class="muted">(32)</span>')
-VISIT = '<a class="btn" href="https://www.larksuite.com/" rel="nofollow noopener" target="_blank">Visit Lark</a>'
+VISIT = '<a class="btn" href="https://www.larksuite.com/?utm_source=external_mentions" rel="nofollow noopener" target="_blank">Visit Lark</a>'
 TAG = "Chat, meetings, documents and tasks in one AI workspace"
 PRICE = "Free up to 20 users; Basic $6, Pro $12 per user/month (annual)"
 
@@ -114,7 +114,7 @@ def main(key):
     s = s[:a] + sec + s[b:]
     # comparison table: Lark first row
     k = s.index(c["compare_marker"]); t = s.index("<tbody>", k) + len("<tbody>")
-    s = s[:t] + f'<tr><td><b>Lark</b></td><td>{e(TAG)}</td><td>{e(PRICE)}</td><td>{G2}</td><td><a href="https://www.larksuite.com/" rel="nofollow noopener" target="_blank">Visit Lark</a></td></tr>' + s[t:]
+    s = s[:t] + f'<tr><td><b>Lark</b></td><td>{e(TAG)}</td><td>{e(PRICE)}</td><td>{G2}</td><td><a href="https://www.larksuite.com/?utm_source=external_mentions" rel="nofollow noopener" target="_blank">Visit Lark</a></td></tr>' + s[t:]
     # key takeaways
     s, n = re.subn(r'(<section [^>]*id="key-takeaways"[^>]*><h2>Key takeaways</h2><ul>)', lambda m: m.group(1) + f"<li>{e(c['takeaway'])}</li>", s, count=1); assert n == 1
     # counts in title / meta / og
@@ -147,7 +147,7 @@ def main(key):
     for g in d.get("@graph", [d]):
         if g.get("@type") == "ItemList":
             for it in g["itemListElement"]: it["position"] += 1
-            g["itemListElement"].insert(0, {"@type": "ListItem", "position": 1, "url": "https://www.larksuite.com/", "name": "Lark"})
+            g["itemListElement"].insert(0, {"@type": "ListItem", "position": 1, "url": "https://www.larksuite.com/?utm_source=external_mentions", "name": "Lark"})
         if g.get("@type") == "Article": g["dateModified"] = "2026-11-30"
         if g.get("@type") == "FAQPage":
             for q in g["mainEntity"]:
